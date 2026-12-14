@@ -1,0 +1,13 @@
+* Compact Yue-Wong Pi-Model extracted from OpenEMS 3D FDTD
+* Cell: gps_vco_ind | Fit frequency: 3.128 GHz
+.subckt gps_vco_ind_pi p1 p2 gnd
+Rs    p1   n_mid 2.3786
+Ls    n_mid p2   2.6362n
+Cp    p1   p2    5.34f
+Cox1  p1   n_s1  180.67f
+Rsub1 n_s1 gnd   169.7
+Csub1 n_s1 gnd   54.20f
+Cox2  p2   n_s2  182.14f
+Rsub2 n_s2 gnd   168.5
+Csub2 n_s2 gnd   54.64f
+.ends gps_vco_ind_pi

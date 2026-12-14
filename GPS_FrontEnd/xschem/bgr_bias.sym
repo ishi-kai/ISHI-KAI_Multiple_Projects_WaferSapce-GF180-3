@@ -1,0 +1,48 @@
+v {xschem version=3.4.5 file_version=1.2}
+G {}
+K {type=subcircuit
+format="@name @pinlist @symname"
+template="name=x1"
+}
+V {}
+S {}
+E {}
+B 4 -90 -130 90 130 {}
+B 5 107.5 -112.5 112.5 -107.5 {name=I_LNA dir=out}
+B 5 107.5 -92.5 112.5 -87.5 {name=I_GM dir=out}
+B 5 107.5 -72.5 112.5 -67.5 {name=I_TIA dir=out}
+B 5 107.5 -52.5 112.5 -47.5 {name=I_CBPF dir=out}
+B 5 107.5 -32.5 112.5 -27.5 {name=I_VGA dir=out}
+B 5 107.5 -12.5 112.5 -7.5 {name=I_VCO dir=out}
+B 5 107.5 7.5 112.5 12.5 {name=I_CP dir=out}
+B 5 107.5 27.5 112.5 32.5 {name=I_AUX dir=out}
+B 5 107.5 47.5 112.5 52.5 {name=VCM_BG dir=out}
+B 5 107.5 67.5 112.5 72.5 {name=VBG_MON dir=out}
+B 5 107.5 87.5 112.5 92.5 {name=VDD dir=inout}
+B 5 107.5 107.5 112.5 112.5 {name=VSS dir=inout}
+L 4 110 -110 90 -110 {}
+T {I_LNA} 85 -116 0 1 0.2 0.2 {}
+L 4 110 -90 90 -90 {}
+T {I_GM} 85 -96 0 1 0.2 0.2 {}
+L 4 110 -70 90 -70 {}
+T {I_TIA} 85 -76 0 1 0.2 0.2 {}
+L 4 110 -50 90 -50 {}
+T {I_CBPF} 85 -56 0 1 0.2 0.2 {}
+L 4 110 -30 90 -30 {}
+T {I_VGA} 85 -36 0 1 0.2 0.2 {}
+L 4 110 -10 90 -10 {}
+T {I_VCO} 85 -16 0 1 0.2 0.2 {}
+L 4 110 10 90 10 {}
+T {I_CP} 85 4 0 1 0.2 0.2 {}
+L 4 110 30 90 30 {}
+T {I_AUX} 85 24 0 1 0.2 0.2 {}
+L 4 110 50 90 50 {}
+T {VCM_BG} 85 44 0 1 0.2 0.2 {}
+L 4 110 70 90 70 {}
+T {VBG_MON} 85 64 0 1 0.2 0.2 {}
+L 4 110 90 90 90 {}
+T {VDD} 85 84 0 1 0.2 0.2 {}
+L 4 110 110 90 110 {}
+T {VSS} 85 104 0 1 0.2 0.2 {}
+T {@symname} 0 -160 0 0 0.25 0.25 {hcenter=true}
+T {@name} 0 135 0 0 0.25 0.25 {hcenter=true}

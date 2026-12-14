@@ -1,0 +1,241 @@
+meta:
+  version: 3
+  flow: Classic
+  substituting_steps:
+    +OpenROAD.ResizerTimingPostGRT: OpenROAD.RepairDesignPostGRT
+DESIGN_NAME: megabytebeat_macro
+VERILOG_FILES:
+- dir::src/adc_ramp_8b.v
+- dir::src/clk_div.v
+- dir::src/input_sync.v
+- dir::src/xls_fifo_wrapper.v
+- dir::src/megabytebeat.v
+- dir::src/sc_r2r_dac_8bit.v
+- dir::src/megabytebeat_macro.sv
+PNR_SDC_FILE: dir::megabytebeat_macro.sdc
+SIGNOFF_SDC_FILE: dir::megabytebeat_macro.sdc
+VDD_NETS:
+- VDD_BB
+GND_NETS:
+- VSS
+CLOCK_PORT: clk
+CLOCK_PERIOD: 125.0
+FP_SIZING: absolute
+DIE_AREA:
+- 0
+- 0
+- 896.0
+- 760.48
+CORE_AREA:
+- 30
+- 30
+- 866.0
+- 730.48
+FP_PIN_ORDER_CFG: dir::pin_order.cfg
+FP_MACRO_HORIZONTAL_HALO: 4.8
+FP_MACRO_VERTICAL_HALO: 4.0
+MACROS:
+  sc_adc_ramp_1ch_8b:
+    gds:
+    - dir::macros/adc/sc_adc_ramp_1ch_8b.gds
+    lef:
+    - dir::macros/adc/sc_adc_ramp_1ch_8b.lef
+    vh:
+    - dir::src/sc_adc_ramp_1ch_8b.v
+    lib:
+      '*':
+      - dir::macros/adc/sc_adc_ramp_1ch_8b.lib
+    spice:
+    - dir::macros/adc/sc_adc_ramp_1ch_8b.spice
+    instances:
+      u_adc_ramp_8b.__adc_ramp__AdcRamp__8_1_5_next_inst.__adc_ramp__adc_ramp_1ch_8b_bit__5_inst:
+        location:
+        - 706.16
+        - 47.04
+        orientation: N
+      u_adc_ramp_8b.__adc_ramp__AdcRamp__8_1_5_next_inst.__adc_ramp__adc_ramp_1ch_8b_bit__6_inst:
+        location:
+        - 557.2
+        - 47.04
+        orientation: N
+      u_adc_ramp_8b.__adc_ramp__AdcRamp__8_1_5_next_inst.__adc_ramp__adc_ramp_1ch_8b_bit__7_inst:
+        location:
+        - 408.24
+        - 47.04
+        orientation: N
+      u_adc_ramp_8b.__adc_ramp__AdcRamp__8_1_5_next_inst.__adc_ramp__adc_ramp_1ch_8b_bit__8_inst:
+        location:
+        - 259.28
+        - 47.04
+        orientation: N
+      u_adc_ramp_8b.__adc_ramp__AdcRamp__8_1_5_next_inst.__adc_ramp__adc_ramp_1ch_8b_bit__9_inst:
+        location:
+        - 120.96
+        - 47.04
+        orientation: N
+  r2r_ladder_8bit:
+    gds:
+    - dir::macros/dac/r2r_ladder_8bit.gds
+    lef:
+    - dir::macros/dac/r2r_ladder_8bit.lef
+    vh:
+    - dir::src/r2r_ladder_8bit.v
+    lib:
+      '*':
+      - dir::macros/dac/r2r_ladder_8bit.lib
+    spice:
+    - dir::macros/dac/r2r_ladder_8bit.lvs.spice
+    instances:
+      u_megabytebeat.__dac__r2r_dac_8bit_map_r2r_dac_8bit_call_inst.u_r2r:
+        location:
+        - 37.52
+        - 47.04
+        orientation: N
+RT_MAX_LAYER: Metal4
+PDN_CFG: dir::pdn_cfg.tcl
+PDN_HORIZONTAL_HALO: 4.8
+PDN_VERTICAL_HALO: 4.0
+PDN_CORE_RING: true
+PDN_CORE_RING_VWIDTH: 8
+PDN_CORE_RING_HWIDTH: 8
+PDN_CORE_RING_VSPACING: 2
+PDN_CORE_RING_HSPACING: 2
+PDN_CORE_RING_VOFFSET: 4
+PDN_CORE_RING_HOFFSET: 4
+PDN_VERTICAL_LAYER: Metal4
+PDN_HORIZONTAL_LAYER: Metal5
+PDN_VWIDTH: 4
+PDN_HWIDTH: 4
+PDN_VSPACING: 2
+PDN_HSPACING: 2
+PDN_VPITCH: 60
+PDN_HPITCH: 60
+PDN_ENABLE_PINS: true
+IGNORE_DISCONNECTED_MODULES:
+- r2r_ladder_8bit
+- sc_adc_ramp_1ch_8b
+RSZ_DONT_TOUCH_RX: .*(u_tiel|u_tieh|u_bufh|u_bufl|u_term|u_buf|u_r2r|term_tie|term_drv|in_drv|^ua\[).*
+DESIGN_REPAIR_BUFFER_OUTPUT_PORTS: false
+EXTRA_EXCLUDED_CELLS:
+- gf180mcu_fd_sc_mcu7t5v0__dlya_1
+- gf180mcu_fd_sc_mcu7t5v0__dlya_2
+- gf180mcu_fd_sc_mcu7t5v0__dlya_4
+- gf180mcu_fd_sc_mcu7t5v0__dlyb_1
+- gf180mcu_fd_sc_mcu7t5v0__dlyb_2
+- gf180mcu_fd_sc_mcu7t5v0__dlyb_4
+- gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+- gf180mcu_fd_sc_mcu7t5v0__dlyc_2
+- gf180mcu_fd_sc_mcu7t5v0__dlyc_4
+- gf180mcu_fd_sc_mcu7t5v0__dlyd_1
+- gf180mcu_fd_sc_mcu7t5v0__dlyd_2
+- gf180mcu_fd_sc_mcu7t5v0__dlyd_4
+- gf180mcu_fd_sc_mcu7t5v0__oai33_1
+- gf180mcu_fd_sc_mcu7t5v0__oai33_2
+- gf180mcu_fd_sc_mcu7t5v0__oai33_4
+- gf180mcu_fd_sc_mcu7t5v0__oai32_1
+- gf180mcu_fd_sc_mcu7t5v0__oai32_2
+- gf180mcu_fd_sc_mcu7t5v0__oai32_4
+- gf180mcu_fd_sc_mcu7t5v0__nor4_1
+- gf180mcu_fd_sc_mcu7t5v0__nor4_2
+- gf180mcu_fd_sc_mcu7t5v0__nor4_4
+- gf180mcu_fd_sc_mcu7t5v0__oai222_1
+- gf180mcu_fd_sc_mcu7t5v0__oai222_2
+- gf180mcu_fd_sc_mcu7t5v0__oai222_4
+- gf180mcu_fd_sc_mcu7t5v0__aoi222_1
+- gf180mcu_fd_sc_mcu7t5v0__aoi222_2
+- gf180mcu_fd_sc_mcu7t5v0__aoi222_4
+- gf180mcu_fd_sc_mcu7t5v0__oai221_1
+- gf180mcu_fd_sc_mcu7t5v0__oai221_2
+- gf180mcu_fd_sc_mcu7t5v0__oai221_4
+- gf180mcu_fd_sc_mcu7t5v0__aoi221_1
+- gf180mcu_fd_sc_mcu7t5v0__aoi221_2
+- gf180mcu_fd_sc_mcu7t5v0__aoi221_4
+- gf180mcu_fd_sc_mcu7t5v0__oai31_1
+- gf180mcu_fd_sc_mcu7t5v0__oai31_2
+- gf180mcu_fd_sc_mcu7t5v0__oai31_4
+- gf180mcu_fd_sc_mcu7t5v0__aoi211_1
+- gf180mcu_fd_sc_mcu7t5v0__aoi211_2
+- gf180mcu_fd_sc_mcu7t5v0__aoi211_4
+- gf180mcu_fd_sc_mcu7t5v0__oai211_1
+- gf180mcu_fd_sc_mcu7t5v0__oai211_2
+- gf180mcu_fd_sc_mcu7t5v0__oai211_4
+- gf180mcu_fd_sc_mcu7t5v0__clkbuf_3
+SYNTH_STRATEGY: AREA 2
+GPL_CELL_PADDING: 0
+DPL_CELL_PADDING: 0
+SIGNAL_WIRE_RC_LAYERS:
+- Metal2
+- Metal3
+- Metal4
+CLOCK_WIRE_RC_LAYERS:
+- Metal2
+- Metal3
+- Metal4
+MAX_CAPACITANCE_CONSTRAINT: 0.5
+DEFAULT_CORNER: nom_ss_125C_4v50
+DESIGN_REPAIR_MAX_SLEW_PCT: 25
+DESIGN_REPAIR_MAX_CAP_PCT: 15
+RUN_POST_GRT_DESIGN_REPAIR: true
+RUN_POST_GRT_RESIZER_TIMING: true
+GRT_DESIGN_REPAIR_MAX_SLEW_PCT: 35
+GRT_DESIGN_REPAIR_MAX_CAP_PCT: 20
+CTS_DISTANCE_BETWEEN_BUFFERS: 80
+CTS_SINK_CLUSTERING_SIZE: 8
+CTS_SINK_CLUSTERING_MAX_DIAMETER: 100
+CTS_APPLY_NDR: none
+LAYERS_RC:
+  min_*:
+    Metal2:
+      res: 0.212
+      cap: 0.000194
+    Metal3:
+      res: 0.212
+      cap: 0.000194
+    Metal4:
+      res: 0.212
+      cap: 0.000194
+    Metal5:
+      res: 0.055
+      cap: 0.000194
+  nom_*:
+    Metal2:
+      res: 0.225636
+      cap: 0.00022
+    Metal3:
+      res: 0.225636
+      cap: 0.00022
+    Metal4:
+      res: 0.225636
+      cap: 0.00022
+    Metal5:
+      res: 0.0585545
+      cap: 0.00022
+  max_*:
+    Metal2:
+      res: 0.25
+      cap: 0.00026
+    Metal3:
+      res: 0.25
+      cap: 0.00026
+    Metal4:
+      res: 0.25
+      cap: 0.00026
+    Metal5:
+      res: 0.065
+      cap: 0.00026
+PL_TARGET_DENSITY_PCT: 55
+GRT_ALLOW_CONGESTION: true
+PL_RESIZER_HOLD_SLACK_MARGIN: 0.5
+GRT_RESIZER_HOLD_SLACK_MARGIN: 0.2
+RUN_HEURISTIC_DIODE_INSERTION: false
+DRT_ANTENNA_REPAIR_ITERS: 10
+DRT_ANTENNA_REPAIR_MARGIN: 10
+PRIMARY_GDSII_STREAMOUT_TOOL: klayout
+ERROR_ON_MAGIC_DRC: true
+LINTER_INCLUDE_PDK_MODELS: true
+RUN_KLAYOUT_XOR: true
+RUN_KLAYOUT_DRC: true
+RUN_LVS: true
+VSRC_LOC_FILES:
+  VDD_BB: dir::vsrc_vdd_bb.loc
+  VSS: dir::vsrc_vss.loc

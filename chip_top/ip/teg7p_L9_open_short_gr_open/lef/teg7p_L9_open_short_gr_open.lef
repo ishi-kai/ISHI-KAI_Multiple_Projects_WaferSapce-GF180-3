@@ -1,0 +1,52 @@
+VERSION 5.7 ;
+  NOWIREEXTENSIONATPIN ON ;
+  DIVIDERCHAR "/" ;
+  BUSBITCHARS "[]" ;
+MACRO teg7p_L9_open_short_gr_open
+  CLASS BLOCK ;
+  FOREIGN teg7p_L9_open_short_gr_open ;
+  ORIGIN 0.000 0.000 ;
+  SIZE 696.000 BY 541.300 ;
+  SYMMETRY X Y R90 ;
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    PORT
+      LAYER Metal5 ;
+        RECT 40.000 47.300 54.000 50.300 ;
+    END
+  END VSS
+  PIN L9_P1
+    DIRECTION INOUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal5 ;
+        RECT 122.000 47.300 136.000 50.300 ;
+    END
+  END L9_P1
+  PIN L9_P2
+    DIRECTION INOUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal5 ;
+        RECT 242.000 47.300 256.000 50.300 ;
+    END
+  END L9_P2
+  OBS
+    LAYER Metal1 ;
+      RECT 0.000 0.000 696.000 541.300 ;
+    LAYER Metal2 ;
+      RECT 0.000 0.000 696.000 541.300 ;
+    LAYER Metal3 ;
+      RECT 0.000 0.000 696.000 541.300 ;
+    LAYER Metal4 ;
+      RECT 0.000 0.000 696.000 541.300 ;
+    LAYER Metal5 ;
+      RECT 0.000 50.300 696.000 541.300 ;
+      RECT 0.000 0.000 39.000 50.300 ;
+      RECT 55.000 0.000 121.000 50.300 ;
+      RECT 137.000 0.000 241.000 50.300 ;
+      RECT 257.000 0.000 696.000 50.300 ;
+  END
+END teg7p_L9_open_short_gr_open
+END LIBRARY

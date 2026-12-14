@@ -1,0 +1,42 @@
+* 555 timer core -- netgen LVS schematic (magic format)
+* True NE555 pinout + internal divider:
+*   vdd(VCC) vss(GND) thresh(6) trig(2) ctrl(5) reset(4) disch(7) out(3) vbias
+.subckt ne555_core vdd vss thresh trig ctrl reset disch out
+* --- comparator A (THRESH)
+X1  na      thresh  taila vss nfet_03v3 w=3u l=1u
+X2  outa    ctrl    taila vss nfet_03v3 w=3u l=1u
+X3  taila   n13     vss   vss nfet_03v3 w=5u l=2u
+X4  na      na      vdd   vdd pfet_03v3 w=5u l=1u
+X5  outa    na      vdd   vdd pfet_03v3 w=5u l=1u
+X6  reset_n outa    vss   vss nfet_03v3 w=3u l=1u
+X7  reset_n outa    vdd   vdd pfet_03v3 w=8u l=1u
+* --- comparator B (TRIG)
+X8  nb      n13     tailb vss nfet_03v3 w=3u l=1u
+X9  outb    trig    tailb vss nfet_03v3 w=3u l=1u
+X10 tailb   n13     vss   vss nfet_03v3 w=5u l=2u
+X11 nb      nb      vdd   vdd pfet_03v3 w=5u l=1u
+X12 outb    nb      vdd   vdd pfet_03v3 w=5u l=1u
+X13 set_n   outb    vss   vss nfet_03v3 w=3u l=1u
+X14 set_n   outb    vdd   vdd pfet_03v3 w=8u l=1u
+* --- SR latch (NAND2 x2)
+X15 q       set_n   vdd   vdd pfet_03v3 w=4u l=1u
+X16 q       q_n     vdd   vdd pfet_03v3 w=4u l=1u
+X17 q       set_n   mid1  vss nfet_03v3 w=4u l=1u
+X18 mid1    q_n     vss   vss nfet_03v3 w=4u l=1u
+X19 q_n     q       vdd   vdd pfet_03v3 w=4u l=1u
+X20 q_n     reset_n vdd   vdd pfet_03v3 w=4u l=1u
+X21 q_n     q       mid2  vss nfet_03v3 w=4u l=1u
+X22 mid2    reset_n vss   vss nfet_03v3 w=4u l=1u
+* --- RESET (pin 4): parallel NMOS -> q = NAND(set_n,q_n) . NOT(reset)
+X31 q       reset   vss   vss nfet_03v3 w=4u l=1u
+* --- discharge + output buffer
+X23 disch   q_n     vss   vss nfet_03v3 w=20u l=1u
+X24 oint    q       vss   vss nfet_03v3 w=6u  l=1u
+X25 oint    q       vdd   vdd pfet_03v3 w=16u l=1u
+X26 out     oint    vss   vss nfet_03v3 w=6u  l=1u
+X27 out     oint    vdd   vdd pfet_03v3 w=16u l=1u
+* --- internal divider (npolyf_u 310 ohm/sq, W=1um L=66um -> 20460 ohm)
+X28 vdd     ctrl    vss   npolyf_u r_width=1u r_length=66u
+X29 ctrl    n13     vss   npolyf_u r_width=1u r_length=66u
+X30 n13     vss     vss   npolyf_u r_width=1u r_length=66u
+.ends

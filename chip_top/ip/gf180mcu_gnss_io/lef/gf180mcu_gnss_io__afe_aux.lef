@@ -1,0 +1,4760 @@
+VERSION 5.7 ;
+BUSBITCHARS "[]" ;
+DIVIDERCHAR "/" ;
+MACRO gf180mcu_gnss_io__afe_aux
+  CLASS PAD INOUT ;
+  ORIGIN 0 0 ;
+  FOREIGN gf180mcu_gnss_io__afe_aux 0 0 ;
+  SIZE 179.000 BY 350.000 ;
+  SYMMETRY X Y R90 ;
+  SITE GF_IO_Site ;
+  PIN REFIN
+    DIRECTION INOUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal5 ;
+        RECT 7.500 2.000 67.500 62.000 ;
+    END
+    PORT
+      LAYER Metal2 ;
+        RECT 15.340 134.370 17.880 350.000 ;
+    END
+    PORT
+      LAYER Metal2 ;
+        RECT 21.020 134.370 23.560 350.000 ;
+    END
+    PORT
+      LAYER Metal2 ;
+        RECT 26.700 134.370 29.240 350.000 ;
+    END
+    PORT
+      LAYER Metal2 ;
+        RECT 32.380 134.370 34.920 350.000 ;
+    END
+    PORT
+      LAYER Metal2 ;
+        RECT 40.080 134.370 42.620 350.000 ;
+    END
+    PORT
+      LAYER Metal2 ;
+        RECT 45.760 134.370 48.300 350.000 ;
+    END
+    PORT
+      LAYER Metal2 ;
+        RECT 51.440 134.370 53.980 350.000 ;
+    END
+    PORT
+      LAYER Metal2 ;
+        RECT 57.120 134.370 59.660 350.000 ;
+    END
+  END REFIN
+  PIN AFCOUT
+    DIRECTION INOUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal5 ;
+        RECT 111.500 2.000 171.500 62.000 ;
+    END
+    PORT
+      LAYER Metal2 ;
+        RECT 119.340 134.370 121.880 350.000 ;
+    END
+    PORT
+      LAYER Metal2 ;
+        RECT 125.020 134.370 127.560 350.000 ;
+    END
+    PORT
+      LAYER Metal2 ;
+        RECT 130.700 134.370 133.240 350.000 ;
+    END
+    PORT
+      LAYER Metal2 ;
+        RECT 136.380 134.370 138.920 350.000 ;
+    END
+    PORT
+      LAYER Metal2 ;
+        RECT 144.080 134.370 146.620 350.000 ;
+    END
+    PORT
+      LAYER Metal2 ;
+        RECT 149.760 134.370 152.300 350.000 ;
+    END
+    PORT
+      LAYER Metal2 ;
+        RECT 155.440 134.370 157.980 350.000 ;
+    END
+    PORT
+      LAYER Metal2 ;
+        RECT 161.120 134.370 163.660 350.000 ;
+    END
+  END AFCOUT
+  PIN VDDA
+    DIRECTION INOUT ;
+    USE POWER ;
+    PORT
+      LAYER Metal5 ;
+        RECT 103.000 134.000 104.000 149.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 103.000 150.000 104.000 165.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 103.000 166.000 104.000 181.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 103.000 182.000 104.000 197.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 103.000 214.000 104.000 229.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 103.000 118.000 104.000 125.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 103.000 206.000 104.000 213.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 103.000 262.000 104.000 269.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 103.000 270.000 104.000 277.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 103.000 278.000 104.000 285.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 103.000 294.000 104.000 301.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 103.000 334.000 104.000 341.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 103.000 134.000 104.000 149.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 103.000 150.000 104.000 165.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 103.000 166.000 104.000 181.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 103.000 182.000 104.000 197.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 103.000 214.000 104.000 229.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 103.000 118.000 104.000 125.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 103.000 206.000 104.000 213.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 103.000 262.000 104.000 269.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 103.000 270.000 104.000 277.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 103.000 278.000 104.000 285.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 103.000 294.000 104.000 301.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 103.000 334.000 104.000 341.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 103.000 134.000 104.000 149.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 103.000 150.000 104.000 165.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 103.000 166.000 104.000 181.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 103.000 182.000 104.000 197.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 103.000 214.000 104.000 229.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 103.000 118.000 104.000 125.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 103.000 206.000 104.000 213.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 103.000 262.000 104.000 269.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 103.000 270.000 104.000 277.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 103.000 278.000 104.000 285.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 103.000 294.000 104.000 301.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 103.000 334.000 104.000 341.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 94.000 334.000 95.000 341.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 94.000 294.000 95.000 301.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 94.000 278.000 95.000 285.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 94.000 270.000 95.000 277.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 94.000 262.000 95.000 269.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 94.000 214.000 95.000 229.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 94.000 206.000 95.000 213.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 94.000 182.000 95.000 197.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 94.000 166.000 95.000 181.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 94.000 150.000 95.000 165.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 94.000 134.000 95.000 149.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 94.000 334.000 95.000 341.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 94.000 294.000 95.000 301.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 94.000 278.000 95.000 285.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 94.000 270.000 95.000 277.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 94.000 262.000 95.000 269.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 94.000 214.000 95.000 229.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 94.000 206.000 95.000 213.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 94.000 182.000 95.000 197.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 94.000 166.000 95.000 181.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 94.000 150.000 95.000 165.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 94.000 134.000 95.000 149.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 94.000 334.000 95.000 341.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 94.000 294.000 95.000 301.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 94.000 278.000 95.000 285.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 94.000 270.000 95.000 277.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 94.000 262.000 95.000 269.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 94.000 214.000 95.000 229.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 94.000 206.000 95.000 213.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 94.000 182.000 95.000 197.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 94.000 166.000 95.000 181.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 94.000 150.000 95.000 165.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 94.000 134.000 95.000 149.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 94.000 118.000 95.000 125.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 94.000 118.000 95.000 125.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 94.000 118.000 95.000 125.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 103.000 254.000 104.000 261.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 103.000 310.000 104.000 317.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 103.000 254.000 104.000 261.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 103.000 310.000 104.000 317.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 103.000 254.000 104.000 261.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 103.000 310.000 104.000 317.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 94.000 310.000 95.000 317.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 94.000 310.000 95.000 317.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 94.000 310.000 95.000 317.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 94.000 254.000 95.000 261.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 94.000 254.000 95.000 261.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 94.000 254.000 95.000 261.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 178.000 118.000 179.000 125.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 178.000 182.000 179.000 197.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 178.000 166.000 179.000 181.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 178.000 150.000 179.000 165.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 178.000 134.000 179.000 149.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 178.000 214.000 179.000 229.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 178.000 206.000 179.000 213.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 178.000 278.000 179.000 285.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 178.000 270.000 179.000 277.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 178.000 262.000 179.000 269.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 178.000 294.000 179.000 301.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 178.000 334.000 179.000 341.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 178.000 118.000 179.000 125.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 178.000 182.000 179.000 197.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 178.000 166.000 179.000 181.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 178.000 150.000 179.000 165.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 178.000 134.000 179.000 149.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 178.000 214.000 179.000 229.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 178.000 206.000 179.000 213.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 178.000 278.000 179.000 285.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 178.000 270.000 179.000 277.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 178.000 262.000 179.000 269.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 178.000 294.000 179.000 301.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 178.000 334.000 179.000 341.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 178.000 118.000 179.000 125.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 178.000 182.000 179.000 197.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 178.000 166.000 179.000 181.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 178.000 150.000 179.000 165.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 178.000 134.000 179.000 149.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 178.000 214.000 179.000 229.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 178.000 206.000 179.000 213.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 178.000 278.000 179.000 285.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 178.000 270.000 179.000 277.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 178.000 262.000 179.000 269.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 178.000 294.000 179.000 301.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 178.000 334.000 179.000 341.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 104.000 334.000 105.000 341.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 104.000 294.000 105.000 301.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 104.000 262.000 105.000 269.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 104.000 270.000 105.000 277.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 104.000 278.000 105.000 285.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 104.000 206.000 105.000 213.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 104.000 214.000 105.000 229.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 104.000 134.000 105.000 149.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 104.000 150.000 105.000 165.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 104.000 166.000 105.000 181.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 104.000 182.000 105.000 197.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 104.000 334.000 105.000 341.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 104.000 294.000 105.000 301.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 104.000 262.000 105.000 269.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 104.000 270.000 105.000 277.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 104.000 278.000 105.000 285.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 104.000 206.000 105.000 213.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 104.000 214.000 105.000 229.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 104.000 134.000 105.000 149.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 104.000 150.000 105.000 165.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 104.000 166.000 105.000 181.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 104.000 182.000 105.000 197.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 104.000 334.000 105.000 341.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 104.000 294.000 105.000 301.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 104.000 262.000 105.000 269.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 104.000 270.000 105.000 277.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 104.000 278.000 105.000 285.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 104.000 206.000 105.000 213.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 104.000 214.000 105.000 229.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 104.000 134.000 105.000 149.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 104.000 150.000 105.000 165.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 104.000 166.000 105.000 181.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 104.000 182.000 105.000 197.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 104.000 118.000 105.000 125.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 104.000 118.000 105.000 125.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 104.000 118.000 105.000 125.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 178.000 254.000 179.000 261.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 178.000 310.000 179.000 317.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 178.000 254.000 179.000 261.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 178.000 310.000 179.000 317.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 178.000 254.000 179.000 261.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 178.000 310.000 179.000 317.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 104.000 310.000 105.000 317.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 104.000 310.000 105.000 317.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 104.000 310.000 105.000 317.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 104.000 254.000 105.000 261.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 104.000 254.000 105.000 261.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 104.000 254.000 105.000 261.000 ;
+    END
+    PORT
+      LAYER Metal2 ;
+        RECT 166.800 348.390 169.340 350.000 ;
+    END
+    PORT
+      LAYER Metal2 ;
+        RECT 172.480 348.390 175.020 350.000 ;
+    END
+  END VDDA
+  PIN VDDV
+    DIRECTION INOUT ;
+    USE POWER ;
+    PORT
+      LAYER Metal5 ;
+        RECT 74.000 118.000 75.000 125.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 74.000 182.000 75.000 197.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 74.000 166.000 75.000 181.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 74.000 150.000 75.000 165.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 74.000 134.000 75.000 149.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 74.000 214.000 75.000 229.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 74.000 206.000 75.000 213.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 74.000 278.000 75.000 285.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 74.000 270.000 75.000 277.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 74.000 262.000 75.000 269.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 74.000 294.000 75.000 301.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 74.000 334.000 75.000 341.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 74.000 118.000 75.000 125.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 74.000 182.000 75.000 197.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 74.000 166.000 75.000 181.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 74.000 150.000 75.000 165.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 74.000 134.000 75.000 149.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 74.000 214.000 75.000 229.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 74.000 206.000 75.000 213.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 74.000 278.000 75.000 285.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 74.000 270.000 75.000 277.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 74.000 262.000 75.000 269.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 74.000 294.000 75.000 301.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 74.000 334.000 75.000 341.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 74.000 118.000 75.000 125.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 74.000 182.000 75.000 197.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 74.000 166.000 75.000 181.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 74.000 150.000 75.000 165.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 74.000 134.000 75.000 149.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 74.000 214.000 75.000 229.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 74.000 206.000 75.000 213.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 74.000 278.000 75.000 285.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 74.000 270.000 75.000 277.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 74.000 262.000 75.000 269.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 74.000 294.000 75.000 301.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 74.000 334.000 75.000 341.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 0.000 334.000 1.000 341.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 0.000 294.000 1.000 301.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 0.000 262.000 1.000 269.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 0.000 270.000 1.000 277.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 0.000 278.000 1.000 285.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 0.000 206.000 1.000 213.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 0.000 214.000 1.000 229.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 0.000 134.000 1.000 149.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 0.000 150.000 1.000 165.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 0.000 166.000 1.000 181.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 0.000 182.000 1.000 197.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 0.000 334.000 1.000 341.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 0.000 294.000 1.000 301.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 0.000 262.000 1.000 269.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 0.000 270.000 1.000 277.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 0.000 278.000 1.000 285.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 0.000 206.000 1.000 213.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 0.000 214.000 1.000 229.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 0.000 134.000 1.000 149.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 0.000 150.000 1.000 165.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 0.000 166.000 1.000 181.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 0.000 182.000 1.000 197.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 0.000 334.000 1.000 341.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 0.000 294.000 1.000 301.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 0.000 262.000 1.000 269.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 0.000 270.000 1.000 277.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 0.000 278.000 1.000 285.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 0.000 206.000 1.000 213.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 0.000 214.000 1.000 229.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 0.000 134.000 1.000 149.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 0.000 150.000 1.000 165.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 0.000 166.000 1.000 181.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 0.000 182.000 1.000 197.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 0.000 118.000 1.000 125.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 0.000 118.000 1.000 125.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 0.000 118.000 1.000 125.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 74.000 254.000 75.000 261.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 74.000 310.000 75.000 317.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 74.000 254.000 75.000 261.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 74.000 310.000 75.000 317.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 74.000 254.000 75.000 261.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 74.000 310.000 75.000 317.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 0.000 310.000 1.000 317.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 0.000 310.000 1.000 317.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 0.000 310.000 1.000 317.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 0.000 254.000 1.000 261.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 0.000 254.000 1.000 261.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 0.000 254.000 1.000 261.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 79.000 134.000 80.000 149.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 79.000 150.000 80.000 165.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 79.000 166.000 80.000 181.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 79.000 182.000 80.000 197.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 79.000 214.000 80.000 229.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 79.000 118.000 80.000 125.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 79.000 206.000 80.000 213.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 79.000 262.000 80.000 269.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 79.000 270.000 80.000 277.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 79.000 278.000 80.000 285.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 79.000 294.000 80.000 301.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 79.000 334.000 80.000 341.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 79.000 134.000 80.000 149.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 79.000 150.000 80.000 165.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 79.000 166.000 80.000 181.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 79.000 182.000 80.000 197.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 79.000 214.000 80.000 229.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 79.000 118.000 80.000 125.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 79.000 206.000 80.000 213.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 79.000 262.000 80.000 269.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 79.000 270.000 80.000 277.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 79.000 278.000 80.000 285.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 79.000 294.000 80.000 301.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 79.000 334.000 80.000 341.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 79.000 134.000 80.000 149.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 79.000 150.000 80.000 165.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 79.000 166.000 80.000 181.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 79.000 182.000 80.000 197.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 79.000 214.000 80.000 229.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 79.000 118.000 80.000 125.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 79.000 206.000 80.000 213.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 79.000 262.000 80.000 269.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 79.000 270.000 80.000 277.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 79.000 278.000 80.000 285.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 79.000 294.000 80.000 301.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 79.000 334.000 80.000 341.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 75.000 334.000 76.000 341.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 75.000 294.000 76.000 301.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 75.000 278.000 76.000 285.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 75.000 270.000 76.000 277.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 75.000 262.000 76.000 269.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 75.000 214.000 76.000 229.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 75.000 206.000 76.000 213.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 75.000 182.000 76.000 197.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 75.000 166.000 76.000 181.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 75.000 150.000 76.000 165.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 75.000 134.000 76.000 149.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 75.000 334.000 76.000 341.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 75.000 294.000 76.000 301.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 75.000 278.000 76.000 285.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 75.000 270.000 76.000 277.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 75.000 262.000 76.000 269.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 75.000 214.000 76.000 229.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 75.000 206.000 76.000 213.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 75.000 182.000 76.000 197.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 75.000 166.000 76.000 181.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 75.000 150.000 76.000 165.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 75.000 134.000 76.000 149.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 75.000 334.000 76.000 341.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 75.000 294.000 76.000 301.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 75.000 278.000 76.000 285.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 75.000 270.000 76.000 277.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 75.000 262.000 76.000 269.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 75.000 214.000 76.000 229.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 75.000 206.000 76.000 213.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 75.000 182.000 76.000 197.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 75.000 166.000 76.000 181.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 75.000 150.000 76.000 165.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 75.000 134.000 76.000 149.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 75.000 118.000 76.000 125.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 75.000 118.000 76.000 125.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 75.000 118.000 76.000 125.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 79.000 254.000 80.000 261.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 79.000 310.000 80.000 317.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 79.000 254.000 80.000 261.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 79.000 310.000 80.000 317.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 79.000 254.000 80.000 261.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 79.000 310.000 80.000 317.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 75.000 310.000 76.000 317.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 75.000 310.000 76.000 317.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 75.000 310.000 76.000 317.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 75.000 254.000 76.000 261.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 75.000 254.000 76.000 261.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 75.000 254.000 76.000 261.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 80.000 334.000 81.000 341.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 80.000 294.000 81.000 301.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 80.000 278.000 81.000 285.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 80.000 270.000 81.000 277.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 80.000 262.000 81.000 269.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 80.000 214.000 81.000 229.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 80.000 206.000 81.000 213.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 80.000 182.000 81.000 197.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 80.000 166.000 81.000 181.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 80.000 150.000 81.000 165.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 80.000 134.000 81.000 149.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 80.000 334.000 81.000 341.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 80.000 294.000 81.000 301.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 80.000 278.000 81.000 285.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 80.000 270.000 81.000 277.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 80.000 262.000 81.000 269.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 80.000 214.000 81.000 229.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 80.000 206.000 81.000 213.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 80.000 182.000 81.000 197.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 80.000 166.000 81.000 181.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 80.000 150.000 81.000 165.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 80.000 134.000 81.000 149.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 80.000 334.000 81.000 341.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 80.000 294.000 81.000 301.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 80.000 278.000 81.000 285.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 80.000 270.000 81.000 277.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 80.000 262.000 81.000 269.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 80.000 214.000 81.000 229.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 80.000 206.000 81.000 213.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 80.000 182.000 81.000 197.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 80.000 166.000 81.000 181.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 80.000 150.000 81.000 165.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 80.000 134.000 81.000 149.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 80.000 118.000 81.000 125.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 80.000 118.000 81.000 125.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 80.000 118.000 81.000 125.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 80.000 310.000 81.000 317.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 80.000 310.000 81.000 317.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 80.000 310.000 81.000 317.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 80.000 254.000 81.000 261.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 80.000 254.000 81.000 261.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 80.000 254.000 81.000 261.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 81.000 334.000 82.000 341.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 81.000 294.000 82.000 301.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 81.000 278.000 82.000 285.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 81.000 270.000 82.000 277.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 81.000 262.000 82.000 269.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 81.000 214.000 82.000 229.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 81.000 206.000 82.000 213.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 81.000 182.000 82.000 197.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 81.000 166.000 82.000 181.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 81.000 150.000 82.000 165.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 81.000 134.000 82.000 149.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 81.000 334.000 82.000 341.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 81.000 294.000 82.000 301.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 81.000 278.000 82.000 285.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 81.000 270.000 82.000 277.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 81.000 262.000 82.000 269.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 81.000 214.000 82.000 229.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 81.000 206.000 82.000 213.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 81.000 182.000 82.000 197.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 81.000 166.000 82.000 181.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 81.000 150.000 82.000 165.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 81.000 134.000 82.000 149.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 81.000 334.000 82.000 341.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 81.000 294.000 82.000 301.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 81.000 278.000 82.000 285.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 81.000 270.000 82.000 277.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 81.000 262.000 82.000 269.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 81.000 214.000 82.000 229.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 81.000 206.000 82.000 213.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 81.000 182.000 82.000 197.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 81.000 166.000 82.000 181.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 81.000 150.000 82.000 165.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 81.000 134.000 82.000 149.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 81.000 118.000 82.000 125.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 81.000 118.000 82.000 125.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 81.000 118.000 82.000 125.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 81.000 310.000 82.000 317.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 81.000 310.000 82.000 317.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 81.000 310.000 82.000 317.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 81.000 254.000 82.000 261.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 81.000 254.000 82.000 261.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 81.000 254.000 82.000 261.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 82.000 334.000 83.000 341.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 82.000 294.000 83.000 301.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 82.000 278.000 83.000 285.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 82.000 270.000 83.000 277.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 82.000 262.000 83.000 269.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 82.000 214.000 83.000 229.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 82.000 206.000 83.000 213.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 82.000 182.000 83.000 197.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 82.000 166.000 83.000 181.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 82.000 150.000 83.000 165.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 82.000 134.000 83.000 149.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 82.000 334.000 83.000 341.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 82.000 294.000 83.000 301.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 82.000 278.000 83.000 285.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 82.000 270.000 83.000 277.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 82.000 262.000 83.000 269.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 82.000 214.000 83.000 229.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 82.000 206.000 83.000 213.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 82.000 182.000 83.000 197.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 82.000 166.000 83.000 181.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 82.000 150.000 83.000 165.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 82.000 134.000 83.000 149.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 82.000 334.000 83.000 341.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 82.000 294.000 83.000 301.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 82.000 278.000 83.000 285.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 82.000 270.000 83.000 277.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 82.000 262.000 83.000 269.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 82.000 214.000 83.000 229.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 82.000 206.000 83.000 213.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 82.000 182.000 83.000 197.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 82.000 166.000 83.000 181.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 82.000 150.000 83.000 165.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 82.000 134.000 83.000 149.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 82.000 118.000 83.000 125.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 82.000 118.000 83.000 125.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 82.000 118.000 83.000 125.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 82.000 310.000 83.000 317.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 82.000 310.000 83.000 317.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 82.000 310.000 83.000 317.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 82.000 254.000 83.000 261.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 82.000 254.000 83.000 261.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 82.000 254.000 83.000 261.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 83.000 334.000 84.000 341.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 83.000 294.000 84.000 301.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 83.000 278.000 84.000 285.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 83.000 270.000 84.000 277.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 83.000 262.000 84.000 269.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 83.000 214.000 84.000 229.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 83.000 206.000 84.000 213.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 83.000 182.000 84.000 197.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 83.000 166.000 84.000 181.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 83.000 150.000 84.000 165.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 83.000 134.000 84.000 149.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 83.000 334.000 84.000 341.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 83.000 294.000 84.000 301.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 83.000 278.000 84.000 285.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 83.000 270.000 84.000 277.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 83.000 262.000 84.000 269.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 83.000 214.000 84.000 229.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 83.000 206.000 84.000 213.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 83.000 182.000 84.000 197.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 83.000 166.000 84.000 181.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 83.000 150.000 84.000 165.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 83.000 134.000 84.000 149.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 83.000 334.000 84.000 341.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 83.000 294.000 84.000 301.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 83.000 278.000 84.000 285.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 83.000 270.000 84.000 277.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 83.000 262.000 84.000 269.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 83.000 214.000 84.000 229.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 83.000 206.000 84.000 213.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 83.000 182.000 84.000 197.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 83.000 166.000 84.000 181.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 83.000 150.000 84.000 165.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 83.000 134.000 84.000 149.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 83.000 118.000 84.000 125.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 83.000 118.000 84.000 125.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 83.000 118.000 84.000 125.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 83.000 310.000 84.000 317.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 83.000 310.000 84.000 317.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 83.000 310.000 84.000 317.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 83.000 254.000 84.000 261.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 83.000 254.000 84.000 261.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 83.000 254.000 84.000 261.000 ;
+    END
+    PORT
+      LAYER Metal2 ;
+        RECT 62.800 348.390 65.340 350.000 ;
+    END
+    PORT
+      LAYER Metal2 ;
+        RECT 68.480 348.390 71.020 350.000 ;
+    END
+  END VDDV
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    PORT
+      LAYER Metal5 ;
+        RECT 74.000 102.000 75.000 117.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 74.000 86.000 75.000 101.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 74.000 70.000 75.000 85.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 74.000 126.000 75.000 133.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 74.000 198.000 75.000 205.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 74.000 230.000 75.000 245.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 74.000 286.000 75.000 293.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 74.000 302.000 75.000 309.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 74.000 326.000 75.000 333.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 74.000 342.000 75.000 348.390 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 74.000 102.000 75.000 117.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 74.000 86.000 75.000 101.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 74.000 70.000 75.000 85.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 74.000 126.000 75.000 133.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 74.000 198.000 75.000 205.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 74.000 230.000 75.000 245.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 74.000 286.000 75.000 293.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 74.000 302.000 75.000 309.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 74.000 326.000 75.000 333.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 74.000 342.000 75.000 348.390 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 74.000 102.000 75.000 117.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 74.000 86.000 75.000 101.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 74.000 70.000 75.000 85.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 74.000 126.000 75.000 133.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 74.000 198.000 75.000 205.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 74.000 230.000 75.000 245.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 74.000 286.000 75.000 293.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 74.000 302.000 75.000 309.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 74.000 326.000 75.000 333.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 74.000 342.000 75.000 348.390 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 0.000 342.000 1.000 348.390 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 0.000 326.000 1.000 333.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 0.000 302.000 1.000 309.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 0.000 286.000 1.000 293.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 0.000 230.000 1.000 245.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 0.000 198.000 1.000 205.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 0.000 126.000 1.000 133.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 0.000 70.000 1.000 85.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 0.000 86.000 1.000 101.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 0.000 342.000 1.000 348.390 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 0.000 326.000 1.000 333.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 0.000 302.000 1.000 309.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 0.000 286.000 1.000 293.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 0.000 230.000 1.000 245.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 0.000 198.000 1.000 205.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 0.000 126.000 1.000 133.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 0.000 70.000 1.000 85.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 0.000 86.000 1.000 101.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 0.000 342.000 1.000 348.390 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 0.000 326.000 1.000 333.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 0.000 302.000 1.000 309.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 0.000 286.000 1.000 293.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 0.000 230.000 1.000 245.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 0.000 198.000 1.000 205.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 0.000 126.000 1.000 133.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 0.000 70.000 1.000 85.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 0.000 86.000 1.000 101.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 0.000 102.000 1.000 117.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 0.000 102.000 1.000 117.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 0.000 102.000 1.000 117.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 74.000 246.000 75.000 253.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 74.000 318.000 75.000 325.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 74.000 246.000 75.000 253.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 74.000 318.000 75.000 325.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 74.000 246.000 75.000 253.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 74.000 318.000 75.000 325.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 0.000 318.000 1.000 325.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 0.000 318.000 1.000 325.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 0.000 318.000 1.000 325.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 0.000 246.000 1.000 253.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 0.000 246.000 1.000 253.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 0.000 246.000 1.000 253.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 79.000 70.000 80.000 85.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 79.000 86.000 80.000 101.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 79.000 102.000 80.000 117.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 79.000 230.000 80.000 245.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 79.000 126.000 80.000 133.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 79.000 198.000 80.000 205.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 79.000 286.000 80.000 293.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 79.000 302.000 80.000 309.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 79.000 326.000 80.000 333.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 79.000 342.000 80.000 348.390 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 79.000 70.000 80.000 85.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 79.000 86.000 80.000 101.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 79.000 102.000 80.000 117.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 79.000 230.000 80.000 245.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 79.000 126.000 80.000 133.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 79.000 198.000 80.000 205.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 79.000 286.000 80.000 293.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 79.000 302.000 80.000 309.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 79.000 326.000 80.000 333.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 79.000 342.000 80.000 348.390 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 79.000 70.000 80.000 85.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 79.000 86.000 80.000 101.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 79.000 102.000 80.000 117.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 79.000 230.000 80.000 245.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 79.000 126.000 80.000 133.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 79.000 198.000 80.000 205.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 79.000 286.000 80.000 293.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 79.000 302.000 80.000 309.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 79.000 326.000 80.000 333.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 79.000 342.000 80.000 348.390 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 75.000 342.000 76.000 348.390 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 75.000 326.000 76.000 333.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 75.000 302.000 76.000 309.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 75.000 286.000 76.000 293.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 75.000 230.000 76.000 245.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 75.000 198.000 76.000 205.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 75.000 126.000 76.000 133.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 75.000 102.000 76.000 117.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 75.000 86.000 76.000 101.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 75.000 342.000 76.000 348.390 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 75.000 326.000 76.000 333.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 75.000 302.000 76.000 309.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 75.000 286.000 76.000 293.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 75.000 230.000 76.000 245.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 75.000 198.000 76.000 205.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 75.000 126.000 76.000 133.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 75.000 102.000 76.000 117.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 75.000 86.000 76.000 101.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 75.000 342.000 76.000 348.390 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 75.000 326.000 76.000 333.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 75.000 302.000 76.000 309.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 75.000 286.000 76.000 293.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 75.000 230.000 76.000 245.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 75.000 198.000 76.000 205.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 75.000 126.000 76.000 133.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 75.000 102.000 76.000 117.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 75.000 86.000 76.000 101.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 75.000 70.000 76.000 85.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 75.000 70.000 76.000 85.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 75.000 70.000 76.000 85.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 79.000 246.000 80.000 253.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 79.000 318.000 80.000 325.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 79.000 246.000 80.000 253.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 79.000 318.000 80.000 325.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 79.000 246.000 80.000 253.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 79.000 318.000 80.000 325.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 75.000 318.000 76.000 325.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 75.000 318.000 76.000 325.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 75.000 318.000 76.000 325.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 75.000 246.000 76.000 253.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 75.000 246.000 76.000 253.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 75.000 246.000 76.000 253.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 80.000 342.000 81.000 348.390 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 80.000 326.000 81.000 333.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 80.000 302.000 81.000 309.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 80.000 286.000 81.000 293.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 80.000 230.000 81.000 245.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 80.000 198.000 81.000 205.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 80.000 126.000 81.000 133.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 80.000 102.000 81.000 117.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 80.000 86.000 81.000 101.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 80.000 342.000 81.000 348.390 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 80.000 326.000 81.000 333.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 80.000 302.000 81.000 309.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 80.000 286.000 81.000 293.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 80.000 230.000 81.000 245.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 80.000 198.000 81.000 205.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 80.000 126.000 81.000 133.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 80.000 102.000 81.000 117.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 80.000 86.000 81.000 101.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 80.000 342.000 81.000 348.390 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 80.000 326.000 81.000 333.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 80.000 302.000 81.000 309.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 80.000 286.000 81.000 293.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 80.000 230.000 81.000 245.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 80.000 198.000 81.000 205.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 80.000 126.000 81.000 133.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 80.000 102.000 81.000 117.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 80.000 86.000 81.000 101.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 80.000 70.000 81.000 85.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 80.000 70.000 81.000 85.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 80.000 70.000 81.000 85.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 80.000 318.000 81.000 325.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 80.000 318.000 81.000 325.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 80.000 318.000 81.000 325.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 80.000 246.000 81.000 253.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 80.000 246.000 81.000 253.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 80.000 246.000 81.000 253.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 81.000 342.000 82.000 348.390 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 81.000 326.000 82.000 333.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 81.000 302.000 82.000 309.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 81.000 286.000 82.000 293.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 81.000 230.000 82.000 245.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 81.000 198.000 82.000 205.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 81.000 126.000 82.000 133.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 81.000 102.000 82.000 117.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 81.000 86.000 82.000 101.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 81.000 342.000 82.000 348.390 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 81.000 326.000 82.000 333.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 81.000 302.000 82.000 309.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 81.000 286.000 82.000 293.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 81.000 230.000 82.000 245.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 81.000 198.000 82.000 205.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 81.000 126.000 82.000 133.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 81.000 102.000 82.000 117.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 81.000 86.000 82.000 101.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 81.000 342.000 82.000 348.390 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 81.000 326.000 82.000 333.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 81.000 302.000 82.000 309.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 81.000 286.000 82.000 293.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 81.000 230.000 82.000 245.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 81.000 198.000 82.000 205.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 81.000 126.000 82.000 133.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 81.000 102.000 82.000 117.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 81.000 86.000 82.000 101.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 81.000 70.000 82.000 85.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 81.000 70.000 82.000 85.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 81.000 70.000 82.000 85.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 81.000 318.000 82.000 325.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 81.000 318.000 82.000 325.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 81.000 318.000 82.000 325.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 81.000 246.000 82.000 253.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 81.000 246.000 82.000 253.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 81.000 246.000 82.000 253.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 82.000 342.000 83.000 348.390 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 82.000 326.000 83.000 333.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 82.000 302.000 83.000 309.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 82.000 286.000 83.000 293.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 82.000 230.000 83.000 245.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 82.000 198.000 83.000 205.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 82.000 126.000 83.000 133.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 82.000 102.000 83.000 117.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 82.000 86.000 83.000 101.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 82.000 342.000 83.000 348.390 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 82.000 326.000 83.000 333.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 82.000 302.000 83.000 309.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 82.000 286.000 83.000 293.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 82.000 230.000 83.000 245.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 82.000 198.000 83.000 205.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 82.000 126.000 83.000 133.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 82.000 102.000 83.000 117.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 82.000 86.000 83.000 101.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 82.000 342.000 83.000 348.390 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 82.000 326.000 83.000 333.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 82.000 302.000 83.000 309.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 82.000 286.000 83.000 293.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 82.000 230.000 83.000 245.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 82.000 198.000 83.000 205.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 82.000 126.000 83.000 133.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 82.000 102.000 83.000 117.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 82.000 86.000 83.000 101.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 82.000 70.000 83.000 85.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 82.000 70.000 83.000 85.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 82.000 70.000 83.000 85.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 82.000 318.000 83.000 325.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 82.000 318.000 83.000 325.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 82.000 318.000 83.000 325.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 82.000 246.000 83.000 253.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 82.000 246.000 83.000 253.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 82.000 246.000 83.000 253.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 83.000 342.000 84.000 348.390 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 83.000 326.000 84.000 333.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 83.000 302.000 84.000 309.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 83.000 286.000 84.000 293.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 83.000 230.000 84.000 245.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 83.000 198.000 84.000 205.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 83.000 126.000 84.000 133.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 83.000 102.000 84.000 117.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 83.000 86.000 84.000 101.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 83.000 342.000 84.000 348.390 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 83.000 326.000 84.000 333.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 83.000 302.000 84.000 309.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 83.000 286.000 84.000 293.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 83.000 230.000 84.000 245.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 83.000 198.000 84.000 205.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 83.000 126.000 84.000 133.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 83.000 102.000 84.000 117.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 83.000 86.000 84.000 101.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 83.000 342.000 84.000 348.390 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 83.000 326.000 84.000 333.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 83.000 302.000 84.000 309.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 83.000 286.000 84.000 293.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 83.000 230.000 84.000 245.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 83.000 198.000 84.000 205.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 83.000 126.000 84.000 133.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 83.000 102.000 84.000 117.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 83.000 86.000 84.000 101.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 83.000 70.000 84.000 85.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 83.000 70.000 84.000 85.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 83.000 70.000 84.000 85.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 83.000 318.000 84.000 325.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 83.000 318.000 84.000 325.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 83.000 318.000 84.000 325.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 83.000 246.000 84.000 253.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 83.000 246.000 84.000 253.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 83.000 246.000 84.000 253.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 93.000 70.000 94.000 85.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 93.000 86.000 94.000 101.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 93.000 102.000 94.000 117.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 93.000 230.000 94.000 245.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 93.000 126.000 94.000 133.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 93.000 198.000 94.000 205.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 93.000 286.000 94.000 293.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 93.000 302.000 94.000 309.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 93.000 326.000 94.000 333.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 93.000 342.000 94.000 348.390 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 93.000 70.000 94.000 85.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 93.000 86.000 94.000 101.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 93.000 102.000 94.000 117.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 93.000 230.000 94.000 245.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 93.000 126.000 94.000 133.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 93.000 198.000 94.000 205.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 93.000 286.000 94.000 293.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 93.000 302.000 94.000 309.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 93.000 326.000 94.000 333.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 93.000 342.000 94.000 348.390 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 93.000 70.000 94.000 85.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 93.000 86.000 94.000 101.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 93.000 102.000 94.000 117.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 93.000 230.000 94.000 245.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 93.000 126.000 94.000 133.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 93.000 198.000 94.000 205.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 93.000 286.000 94.000 293.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 93.000 302.000 94.000 309.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 93.000 326.000 94.000 333.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 93.000 342.000 94.000 348.390 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 84.000 342.000 85.000 348.390 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 84.000 326.000 85.000 333.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 84.000 302.000 85.000 309.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 84.000 286.000 85.000 293.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 84.000 230.000 85.000 245.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 84.000 198.000 85.000 205.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 84.000 126.000 85.000 133.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 84.000 102.000 85.000 117.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 84.000 86.000 85.000 101.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 84.000 342.000 85.000 348.390 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 84.000 326.000 85.000 333.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 84.000 302.000 85.000 309.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 84.000 286.000 85.000 293.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 84.000 230.000 85.000 245.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 84.000 198.000 85.000 205.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 84.000 126.000 85.000 133.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 84.000 102.000 85.000 117.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 84.000 86.000 85.000 101.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 84.000 342.000 85.000 348.390 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 84.000 326.000 85.000 333.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 84.000 302.000 85.000 309.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 84.000 286.000 85.000 293.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 84.000 230.000 85.000 245.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 84.000 198.000 85.000 205.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 84.000 126.000 85.000 133.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 84.000 102.000 85.000 117.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 84.000 86.000 85.000 101.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 84.000 70.000 85.000 85.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 84.000 70.000 85.000 85.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 84.000 70.000 85.000 85.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 93.000 246.000 94.000 253.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 93.000 318.000 94.000 325.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 93.000 246.000 94.000 253.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 93.000 318.000 94.000 325.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 93.000 246.000 94.000 253.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 93.000 318.000 94.000 325.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 84.000 318.000 85.000 325.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 84.000 318.000 85.000 325.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 84.000 318.000 85.000 325.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 84.000 246.000 85.000 253.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 84.000 246.000 85.000 253.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 84.000 246.000 85.000 253.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 103.000 70.000 104.000 85.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 103.000 86.000 104.000 101.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 103.000 102.000 104.000 117.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 103.000 230.000 104.000 245.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 103.000 126.000 104.000 133.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 103.000 198.000 104.000 205.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 103.000 286.000 104.000 293.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 103.000 302.000 104.000 309.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 103.000 326.000 104.000 333.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 103.000 342.000 104.000 348.390 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 103.000 70.000 104.000 85.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 103.000 86.000 104.000 101.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 103.000 102.000 104.000 117.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 103.000 230.000 104.000 245.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 103.000 126.000 104.000 133.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 103.000 198.000 104.000 205.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 103.000 286.000 104.000 293.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 103.000 302.000 104.000 309.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 103.000 326.000 104.000 333.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 103.000 342.000 104.000 348.390 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 103.000 70.000 104.000 85.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 103.000 86.000 104.000 101.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 103.000 102.000 104.000 117.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 103.000 230.000 104.000 245.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 103.000 126.000 104.000 133.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 103.000 198.000 104.000 205.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 103.000 286.000 104.000 293.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 103.000 302.000 104.000 309.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 103.000 326.000 104.000 333.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 103.000 342.000 104.000 348.390 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 94.000 342.000 95.000 348.390 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 94.000 326.000 95.000 333.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 94.000 302.000 95.000 309.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 94.000 286.000 95.000 293.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 94.000 230.000 95.000 245.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 94.000 198.000 95.000 205.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 94.000 126.000 95.000 133.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 94.000 102.000 95.000 117.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 94.000 86.000 95.000 101.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 94.000 342.000 95.000 348.390 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 94.000 326.000 95.000 333.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 94.000 302.000 95.000 309.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 94.000 286.000 95.000 293.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 94.000 230.000 95.000 245.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 94.000 198.000 95.000 205.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 94.000 126.000 95.000 133.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 94.000 102.000 95.000 117.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 94.000 86.000 95.000 101.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 94.000 342.000 95.000 348.390 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 94.000 326.000 95.000 333.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 94.000 302.000 95.000 309.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 94.000 286.000 95.000 293.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 94.000 230.000 95.000 245.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 94.000 198.000 95.000 205.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 94.000 126.000 95.000 133.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 94.000 102.000 95.000 117.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 94.000 86.000 95.000 101.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 94.000 70.000 95.000 85.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 94.000 70.000 95.000 85.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 94.000 70.000 95.000 85.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 103.000 246.000 104.000 253.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 103.000 318.000 104.000 325.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 103.000 246.000 104.000 253.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 103.000 318.000 104.000 325.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 103.000 246.000 104.000 253.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 103.000 318.000 104.000 325.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 94.000 318.000 95.000 325.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 94.000 318.000 95.000 325.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 94.000 318.000 95.000 325.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 94.000 246.000 95.000 253.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 94.000 246.000 95.000 253.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 94.000 246.000 95.000 253.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 178.000 102.000 179.000 117.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 178.000 86.000 179.000 101.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 178.000 70.000 179.000 85.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 178.000 126.000 179.000 133.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 178.000 198.000 179.000 205.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 178.000 230.000 179.000 245.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 178.000 286.000 179.000 293.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 178.000 302.000 179.000 309.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 178.000 326.000 179.000 333.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 178.000 342.000 179.000 348.390 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 178.000 102.000 179.000 117.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 178.000 86.000 179.000 101.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 178.000 70.000 179.000 85.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 178.000 126.000 179.000 133.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 178.000 198.000 179.000 205.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 178.000 230.000 179.000 245.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 178.000 286.000 179.000 293.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 178.000 302.000 179.000 309.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 178.000 326.000 179.000 333.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 178.000 342.000 179.000 348.390 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 178.000 102.000 179.000 117.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 178.000 86.000 179.000 101.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 178.000 70.000 179.000 85.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 178.000 126.000 179.000 133.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 178.000 198.000 179.000 205.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 178.000 230.000 179.000 245.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 178.000 286.000 179.000 293.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 178.000 302.000 179.000 309.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 178.000 326.000 179.000 333.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 178.000 342.000 179.000 348.390 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 104.000 342.000 105.000 348.390 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 104.000 326.000 105.000 333.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 104.000 302.000 105.000 309.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 104.000 286.000 105.000 293.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 104.000 230.000 105.000 245.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 104.000 198.000 105.000 205.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 104.000 126.000 105.000 133.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 104.000 70.000 105.000 85.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 104.000 86.000 105.000 101.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 104.000 342.000 105.000 348.390 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 104.000 326.000 105.000 333.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 104.000 302.000 105.000 309.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 104.000 286.000 105.000 293.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 104.000 230.000 105.000 245.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 104.000 198.000 105.000 205.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 104.000 126.000 105.000 133.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 104.000 70.000 105.000 85.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 104.000 86.000 105.000 101.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 104.000 342.000 105.000 348.390 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 104.000 326.000 105.000 333.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 104.000 302.000 105.000 309.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 104.000 286.000 105.000 293.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 104.000 230.000 105.000 245.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 104.000 198.000 105.000 205.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 104.000 126.000 105.000 133.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 104.000 70.000 105.000 85.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 104.000 86.000 105.000 101.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 104.000 102.000 105.000 117.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 104.000 102.000 105.000 117.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 104.000 102.000 105.000 117.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 178.000 246.000 179.000 253.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 178.000 318.000 179.000 325.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 178.000 246.000 179.000 253.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 178.000 318.000 179.000 325.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 178.000 246.000 179.000 253.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 178.000 318.000 179.000 325.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 104.000 318.000 105.000 325.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 104.000 318.000 105.000 325.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 104.000 318.000 105.000 325.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 104.000 246.000 105.000 253.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 104.000 246.000 105.000 253.000 ;
+    END
+    PORT
+      LAYER Metal3 ;
+        RECT 104.000 246.000 105.000 253.000 ;
+    END
+  END VSS
+  OBS
+      LAYER Nwell ;
+        RECT 3.790 70.755 71.210 344.755 ;
+      LAYER Metal1 ;
+        RECT -0.160 65.540 75.160 349.785 ;
+      LAYER Metal2 ;
+        RECT 0.000 134.070 15.040 348.390 ;
+        RECT 18.180 134.070 20.720 348.390 ;
+        RECT 23.860 134.070 26.400 348.390 ;
+        RECT 29.540 134.070 32.080 348.390 ;
+        RECT 35.220 134.070 39.780 348.390 ;
+        RECT 42.920 134.070 45.460 348.390 ;
+        RECT 48.600 134.070 51.140 348.390 ;
+        RECT 54.280 134.070 56.820 348.390 ;
+        RECT 59.960 134.070 75.000 348.390 ;
+        RECT 0.000 0.000 75.000 134.070 ;
+      LAYER Metal3 ;
+        RECT 1.300 341.700 73.700 348.390 ;
+        RECT 1.000 341.300 74.000 341.700 ;
+        RECT 1.300 333.700 73.700 341.300 ;
+        RECT 1.000 333.300 74.000 333.700 ;
+        RECT 1.300 325.700 73.700 333.300 ;
+        RECT 1.000 325.300 74.000 325.700 ;
+        RECT 1.300 317.700 73.700 325.300 ;
+        RECT 1.000 317.300 74.000 317.700 ;
+        RECT 1.300 309.700 73.700 317.300 ;
+        RECT 1.000 309.300 74.000 309.700 ;
+        RECT 1.300 301.700 73.700 309.300 ;
+        RECT 1.000 301.300 74.000 301.700 ;
+        RECT 1.300 293.700 73.700 301.300 ;
+        RECT 1.000 293.300 74.000 293.700 ;
+        RECT 1.300 285.700 73.700 293.300 ;
+        RECT 1.000 285.300 74.000 285.700 ;
+        RECT 1.300 277.700 73.700 285.300 ;
+        RECT 1.000 277.300 74.000 277.700 ;
+        RECT 1.300 269.700 73.700 277.300 ;
+        RECT 1.000 269.300 74.000 269.700 ;
+        RECT 1.300 261.700 73.700 269.300 ;
+        RECT 1.000 261.300 74.000 261.700 ;
+        RECT 1.300 253.700 73.700 261.300 ;
+        RECT 1.000 253.300 74.000 253.700 ;
+        RECT 1.300 245.700 73.700 253.300 ;
+        RECT 1.000 245.300 74.000 245.700 ;
+        RECT 1.300 229.700 73.700 245.300 ;
+        RECT 1.000 229.300 74.000 229.700 ;
+        RECT 1.300 213.700 73.700 229.300 ;
+        RECT 1.000 213.300 74.000 213.700 ;
+        RECT 1.300 205.700 73.700 213.300 ;
+        RECT 1.000 205.300 74.000 205.700 ;
+        RECT 1.300 197.700 73.700 205.300 ;
+        RECT 1.000 197.300 74.000 197.700 ;
+        RECT 1.300 181.700 73.700 197.300 ;
+        RECT 1.000 181.300 74.000 181.700 ;
+        RECT 1.300 165.700 73.700 181.300 ;
+        RECT 1.000 165.300 74.000 165.700 ;
+        RECT 1.300 149.700 73.700 165.300 ;
+        RECT 1.000 149.300 74.000 149.700 ;
+        RECT 1.300 133.700 73.700 149.300 ;
+        RECT 1.000 133.300 74.000 133.700 ;
+        RECT 1.300 125.700 73.700 133.300 ;
+        RECT 1.000 125.300 74.000 125.700 ;
+        RECT 1.300 117.700 73.700 125.300 ;
+        RECT 1.000 117.300 74.000 117.700 ;
+        RECT 1.300 101.700 73.700 117.300 ;
+        RECT 1.000 101.300 74.000 101.700 ;
+        RECT 1.300 85.700 73.700 101.300 ;
+        RECT 1.000 85.300 74.000 85.700 ;
+        RECT 1.300 69.700 73.700 85.300 ;
+        RECT 1.000 0.000 74.000 69.700 ;
+      LAYER Metal4 ;
+        RECT 1.300 341.700 73.700 348.390 ;
+        RECT 1.000 341.300 74.000 341.700 ;
+        RECT 1.300 333.700 73.700 341.300 ;
+        RECT 1.000 333.300 74.000 333.700 ;
+        RECT 1.300 325.700 73.700 333.300 ;
+        RECT 1.000 325.300 74.000 325.700 ;
+        RECT 1.300 317.700 73.700 325.300 ;
+        RECT 1.000 317.300 74.000 317.700 ;
+        RECT 1.300 309.700 73.700 317.300 ;
+        RECT 1.000 309.300 74.000 309.700 ;
+        RECT 1.300 301.700 73.700 309.300 ;
+        RECT 1.000 301.300 74.000 301.700 ;
+        RECT 1.300 293.700 73.700 301.300 ;
+        RECT 1.000 293.300 74.000 293.700 ;
+        RECT 1.300 285.700 73.700 293.300 ;
+        RECT 1.000 285.300 74.000 285.700 ;
+        RECT 1.300 277.700 73.700 285.300 ;
+        RECT 1.000 277.300 74.000 277.700 ;
+        RECT 1.300 269.700 73.700 277.300 ;
+        RECT 1.000 269.300 74.000 269.700 ;
+        RECT 1.300 261.700 73.700 269.300 ;
+        RECT 1.000 261.300 74.000 261.700 ;
+        RECT 1.300 253.700 73.700 261.300 ;
+        RECT 1.000 253.300 74.000 253.700 ;
+        RECT 1.300 245.700 73.700 253.300 ;
+        RECT 1.000 245.300 74.000 245.700 ;
+        RECT 1.300 229.700 73.700 245.300 ;
+        RECT 1.000 229.300 74.000 229.700 ;
+        RECT 1.300 213.700 73.700 229.300 ;
+        RECT 1.000 213.300 74.000 213.700 ;
+        RECT 1.300 205.700 73.700 213.300 ;
+        RECT 1.000 205.300 74.000 205.700 ;
+        RECT 1.300 197.700 73.700 205.300 ;
+        RECT 1.000 197.300 74.000 197.700 ;
+        RECT 1.300 181.700 73.700 197.300 ;
+        RECT 1.000 181.300 74.000 181.700 ;
+        RECT 1.300 165.700 73.700 181.300 ;
+        RECT 1.000 165.300 74.000 165.700 ;
+        RECT 1.300 149.700 73.700 165.300 ;
+        RECT 1.000 149.300 74.000 149.700 ;
+        RECT 1.300 133.700 73.700 149.300 ;
+        RECT 1.000 133.300 74.000 133.700 ;
+        RECT 1.300 125.700 73.700 133.300 ;
+        RECT 1.000 125.300 74.000 125.700 ;
+        RECT 1.300 117.700 73.700 125.300 ;
+        RECT 1.000 117.300 74.000 117.700 ;
+        RECT 1.300 101.700 73.700 117.300 ;
+        RECT 1.000 101.300 74.000 101.700 ;
+        RECT 1.300 85.700 73.700 101.300 ;
+        RECT 1.000 85.300 74.000 85.700 ;
+        RECT 1.300 69.700 73.700 85.300 ;
+        RECT 1.000 0.000 74.000 69.700 ;
+      LAYER Metal5 ;
+        RECT 1.600 69.400 73.400 348.390 ;
+        RECT 1.000 62.600 74.000 69.400 ;
+        RECT 1.000 1.400 6.900 62.600 ;
+        RECT 68.100 1.400 74.000 62.600 ;
+        RECT 1.000 0.000 74.000 1.400 ;
+      LAYER Nwell ;
+        RECT 76.355 69.100 78.735 346.060 ;
+      LAYER Metal1 ;
+        RECT 74.840 65.540 80.160 349.785 ;
+      LAYER Metal2 ;
+        RECT 75.000 67.350 80.000 348.300 ;
+      LAYER Metal3 ;
+        RECT 76.300 341.700 78.700 348.390 ;
+        RECT 76.000 341.300 79.000 341.700 ;
+        RECT 76.300 333.700 78.700 341.300 ;
+        RECT 76.000 333.300 79.000 333.700 ;
+        RECT 76.300 325.700 78.700 333.300 ;
+        RECT 76.000 325.300 79.000 325.700 ;
+        RECT 76.300 317.700 78.700 325.300 ;
+        RECT 76.000 317.300 79.000 317.700 ;
+        RECT 76.300 309.700 78.700 317.300 ;
+        RECT 76.000 309.300 79.000 309.700 ;
+        RECT 76.300 301.700 78.700 309.300 ;
+        RECT 76.000 301.300 79.000 301.700 ;
+        RECT 76.300 293.700 78.700 301.300 ;
+        RECT 76.000 293.300 79.000 293.700 ;
+        RECT 76.300 285.700 78.700 293.300 ;
+        RECT 76.000 285.300 79.000 285.700 ;
+        RECT 76.300 277.700 78.700 285.300 ;
+        RECT 76.000 277.300 79.000 277.700 ;
+        RECT 76.300 269.700 78.700 277.300 ;
+        RECT 76.000 269.300 79.000 269.700 ;
+        RECT 76.300 261.700 78.700 269.300 ;
+        RECT 76.000 261.300 79.000 261.700 ;
+        RECT 76.300 253.700 78.700 261.300 ;
+        RECT 76.000 253.300 79.000 253.700 ;
+        RECT 76.300 245.700 78.700 253.300 ;
+        RECT 76.000 245.300 79.000 245.700 ;
+        RECT 76.300 229.700 78.700 245.300 ;
+        RECT 76.000 229.300 79.000 229.700 ;
+        RECT 76.300 213.700 78.700 229.300 ;
+        RECT 76.000 213.300 79.000 213.700 ;
+        RECT 76.300 205.700 78.700 213.300 ;
+        RECT 76.000 205.300 79.000 205.700 ;
+        RECT 76.300 197.700 78.700 205.300 ;
+        RECT 76.000 197.300 79.000 197.700 ;
+        RECT 76.300 181.700 78.700 197.300 ;
+        RECT 76.000 181.300 79.000 181.700 ;
+        RECT 76.300 165.700 78.700 181.300 ;
+        RECT 76.000 165.300 79.000 165.700 ;
+        RECT 76.300 149.700 78.700 165.300 ;
+        RECT 76.000 149.300 79.000 149.700 ;
+        RECT 76.300 133.700 78.700 149.300 ;
+        RECT 76.000 133.300 79.000 133.700 ;
+        RECT 76.300 125.700 78.700 133.300 ;
+        RECT 76.000 125.300 79.000 125.700 ;
+        RECT 76.300 117.700 78.700 125.300 ;
+        RECT 76.000 117.300 79.000 117.700 ;
+        RECT 76.300 101.700 78.700 117.300 ;
+        RECT 76.000 101.300 79.000 101.700 ;
+        RECT 76.300 85.700 78.700 101.300 ;
+        RECT 76.000 85.300 79.000 85.700 ;
+        RECT 76.300 70.000 78.700 85.300 ;
+      LAYER Metal4 ;
+        RECT 76.300 341.700 78.700 348.390 ;
+        RECT 76.000 341.300 79.000 341.700 ;
+        RECT 76.300 333.700 78.700 341.300 ;
+        RECT 76.000 333.300 79.000 333.700 ;
+        RECT 76.300 325.700 78.700 333.300 ;
+        RECT 76.000 325.300 79.000 325.700 ;
+        RECT 76.300 317.700 78.700 325.300 ;
+        RECT 76.000 317.300 79.000 317.700 ;
+        RECT 76.300 309.700 78.700 317.300 ;
+        RECT 76.000 309.300 79.000 309.700 ;
+        RECT 76.300 301.700 78.700 309.300 ;
+        RECT 76.000 301.300 79.000 301.700 ;
+        RECT 76.300 293.700 78.700 301.300 ;
+        RECT 76.000 293.300 79.000 293.700 ;
+        RECT 76.300 285.700 78.700 293.300 ;
+        RECT 76.000 285.300 79.000 285.700 ;
+        RECT 76.300 277.700 78.700 285.300 ;
+        RECT 76.000 277.300 79.000 277.700 ;
+        RECT 76.300 269.700 78.700 277.300 ;
+        RECT 76.000 269.300 79.000 269.700 ;
+        RECT 76.300 261.700 78.700 269.300 ;
+        RECT 76.000 261.300 79.000 261.700 ;
+        RECT 76.300 253.700 78.700 261.300 ;
+        RECT 76.000 253.300 79.000 253.700 ;
+        RECT 76.300 245.700 78.700 253.300 ;
+        RECT 76.000 245.300 79.000 245.700 ;
+        RECT 76.300 229.700 78.700 245.300 ;
+        RECT 76.000 229.300 79.000 229.700 ;
+        RECT 76.300 213.700 78.700 229.300 ;
+        RECT 76.000 213.300 79.000 213.700 ;
+        RECT 76.300 205.700 78.700 213.300 ;
+        RECT 76.000 205.300 79.000 205.700 ;
+        RECT 76.300 197.700 78.700 205.300 ;
+        RECT 76.000 197.300 79.000 197.700 ;
+        RECT 76.300 181.700 78.700 197.300 ;
+        RECT 76.000 181.300 79.000 181.700 ;
+        RECT 76.300 165.700 78.700 181.300 ;
+        RECT 76.000 165.300 79.000 165.700 ;
+        RECT 76.300 149.700 78.700 165.300 ;
+        RECT 76.000 149.300 79.000 149.700 ;
+        RECT 76.300 133.700 78.700 149.300 ;
+        RECT 76.000 133.300 79.000 133.700 ;
+        RECT 76.300 125.700 78.700 133.300 ;
+        RECT 76.000 125.300 79.000 125.700 ;
+        RECT 76.300 117.700 78.700 125.300 ;
+        RECT 76.000 117.300 79.000 117.700 ;
+        RECT 76.300 101.700 78.700 117.300 ;
+        RECT 76.000 101.300 79.000 101.700 ;
+        RECT 76.300 85.700 78.700 101.300 ;
+        RECT 76.000 85.300 79.000 85.700 ;
+        RECT 76.300 70.000 78.700 85.300 ;
+      LAYER Metal5 ;
+        RECT 76.600 70.000 78.400 348.390 ;
+      LAYER Metal1 ;
+        RECT 79.840 65.485 81.160 349.785 ;
+      LAYER Metal2 ;
+        RECT 80.000 246.000 81.000 325.000 ;
+      LAYER Metal1 ;
+        RECT 80.840 65.485 82.160 349.785 ;
+      LAYER Metal2 ;
+        RECT 81.000 246.000 82.000 325.000 ;
+      LAYER Metal1 ;
+        RECT 81.840 65.485 83.160 349.785 ;
+      LAYER Metal2 ;
+        RECT 82.000 246.000 83.000 325.000 ;
+      LAYER Metal1 ;
+        RECT 82.840 65.485 84.160 349.785 ;
+      LAYER Metal2 ;
+        RECT 83.000 246.000 84.000 325.000 ;
+      LAYER Nwell ;
+        RECT 85.570 73.075 92.450 343.535 ;
+      LAYER Metal1 ;
+        RECT 83.840 65.540 94.160 349.785 ;
+      LAYER Metal2 ;
+        RECT 84.000 68.055 94.000 348.100 ;
+      LAYER Metal3 ;
+        RECT 85.300 341.700 92.700 348.390 ;
+        RECT 85.000 341.300 93.000 341.700 ;
+        RECT 85.300 333.700 92.700 341.300 ;
+        RECT 85.000 333.300 93.000 333.700 ;
+        RECT 85.300 325.700 92.700 333.300 ;
+        RECT 85.000 325.300 93.000 325.700 ;
+        RECT 85.300 317.700 92.700 325.300 ;
+        RECT 85.000 317.300 93.000 317.700 ;
+        RECT 85.300 309.700 92.700 317.300 ;
+        RECT 85.000 309.300 93.000 309.700 ;
+        RECT 85.300 301.700 92.700 309.300 ;
+        RECT 85.000 301.300 93.000 301.700 ;
+        RECT 85.300 293.700 92.700 301.300 ;
+        RECT 85.000 293.300 93.000 293.700 ;
+        RECT 85.300 285.700 92.700 293.300 ;
+        RECT 85.000 285.300 93.000 285.700 ;
+        RECT 85.300 277.700 92.700 285.300 ;
+        RECT 85.000 277.300 93.000 277.700 ;
+        RECT 85.300 269.700 92.700 277.300 ;
+        RECT 85.000 269.300 93.000 269.700 ;
+        RECT 85.300 261.700 92.700 269.300 ;
+        RECT 85.000 261.300 93.000 261.700 ;
+        RECT 85.300 253.700 92.700 261.300 ;
+        RECT 85.000 253.300 93.000 253.700 ;
+        RECT 85.300 245.700 92.700 253.300 ;
+        RECT 85.000 245.300 93.000 245.700 ;
+        RECT 85.300 229.700 92.700 245.300 ;
+        RECT 85.000 229.300 93.000 229.700 ;
+        RECT 85.300 213.700 92.700 229.300 ;
+        RECT 85.000 213.300 93.000 213.700 ;
+        RECT 85.300 205.700 92.700 213.300 ;
+        RECT 85.000 205.300 93.000 205.700 ;
+        RECT 85.300 197.700 92.700 205.300 ;
+        RECT 85.000 197.300 93.000 197.700 ;
+        RECT 85.300 181.700 92.700 197.300 ;
+        RECT 85.000 181.300 93.000 181.700 ;
+        RECT 85.300 165.700 92.700 181.300 ;
+        RECT 85.000 165.300 93.000 165.700 ;
+        RECT 85.300 149.700 92.700 165.300 ;
+        RECT 85.000 149.300 93.000 149.700 ;
+        RECT 85.300 133.700 92.700 149.300 ;
+        RECT 85.000 133.300 93.000 133.700 ;
+        RECT 85.300 125.700 92.700 133.300 ;
+        RECT 85.000 125.300 93.000 125.700 ;
+        RECT 85.300 117.700 92.700 125.300 ;
+        RECT 85.000 117.300 93.000 117.700 ;
+        RECT 85.300 101.700 92.700 117.300 ;
+        RECT 85.000 101.300 93.000 101.700 ;
+        RECT 85.300 85.700 92.700 101.300 ;
+        RECT 85.000 85.300 93.000 85.700 ;
+        RECT 85.300 70.000 92.700 85.300 ;
+      LAYER Metal4 ;
+        RECT 85.300 341.700 92.700 348.390 ;
+        RECT 85.000 341.300 93.000 341.700 ;
+        RECT 85.300 333.700 92.700 341.300 ;
+        RECT 85.000 333.300 93.000 333.700 ;
+        RECT 85.300 325.700 92.700 333.300 ;
+        RECT 85.000 325.300 93.000 325.700 ;
+        RECT 85.300 317.700 92.700 325.300 ;
+        RECT 85.000 317.300 93.000 317.700 ;
+        RECT 85.300 309.700 92.700 317.300 ;
+        RECT 85.000 309.300 93.000 309.700 ;
+        RECT 85.300 301.700 92.700 309.300 ;
+        RECT 85.000 301.300 93.000 301.700 ;
+        RECT 85.300 293.700 92.700 301.300 ;
+        RECT 85.000 293.300 93.000 293.700 ;
+        RECT 85.300 285.700 92.700 293.300 ;
+        RECT 85.000 285.300 93.000 285.700 ;
+        RECT 85.300 277.700 92.700 285.300 ;
+        RECT 85.000 277.300 93.000 277.700 ;
+        RECT 85.300 269.700 92.700 277.300 ;
+        RECT 85.000 269.300 93.000 269.700 ;
+        RECT 85.300 261.700 92.700 269.300 ;
+        RECT 85.000 261.300 93.000 261.700 ;
+        RECT 85.300 253.700 92.700 261.300 ;
+        RECT 85.000 253.300 93.000 253.700 ;
+        RECT 85.300 245.700 92.700 253.300 ;
+        RECT 85.000 245.300 93.000 245.700 ;
+        RECT 85.300 229.700 92.700 245.300 ;
+        RECT 85.000 229.300 93.000 229.700 ;
+        RECT 85.300 213.700 92.700 229.300 ;
+        RECT 85.000 213.300 93.000 213.700 ;
+        RECT 85.300 205.700 92.700 213.300 ;
+        RECT 85.000 205.300 93.000 205.700 ;
+        RECT 85.300 197.700 92.700 205.300 ;
+        RECT 85.000 197.300 93.000 197.700 ;
+        RECT 85.300 181.700 92.700 197.300 ;
+        RECT 85.000 181.300 93.000 181.700 ;
+        RECT 85.300 165.700 92.700 181.300 ;
+        RECT 85.000 165.300 93.000 165.700 ;
+        RECT 85.300 149.700 92.700 165.300 ;
+        RECT 85.000 149.300 93.000 149.700 ;
+        RECT 85.300 133.700 92.700 149.300 ;
+        RECT 85.000 133.300 93.000 133.700 ;
+        RECT 85.300 125.700 92.700 133.300 ;
+        RECT 85.000 125.300 93.000 125.700 ;
+        RECT 85.300 117.700 92.700 125.300 ;
+        RECT 85.000 117.300 93.000 117.700 ;
+        RECT 85.300 101.700 92.700 117.300 ;
+        RECT 85.000 101.300 93.000 101.700 ;
+        RECT 85.300 85.700 92.700 101.300 ;
+        RECT 85.000 85.300 93.000 85.700 ;
+        RECT 85.300 70.000 92.700 85.300 ;
+      LAYER Metal5 ;
+        RECT 85.600 70.000 92.400 348.390 ;
+      LAYER Nwell ;
+        RECT 95.570 73.075 102.450 343.535 ;
+      LAYER Metal1 ;
+        RECT 93.840 65.540 104.160 349.785 ;
+      LAYER Metal2 ;
+        RECT 94.000 68.055 104.000 348.100 ;
+      LAYER Metal3 ;
+        RECT 95.300 341.700 102.700 348.390 ;
+        RECT 95.000 341.300 103.000 341.700 ;
+        RECT 95.300 333.700 102.700 341.300 ;
+        RECT 95.000 333.300 103.000 333.700 ;
+        RECT 95.300 325.700 102.700 333.300 ;
+        RECT 95.000 325.300 103.000 325.700 ;
+        RECT 95.300 317.700 102.700 325.300 ;
+        RECT 95.000 317.300 103.000 317.700 ;
+        RECT 95.300 309.700 102.700 317.300 ;
+        RECT 95.000 309.300 103.000 309.700 ;
+        RECT 95.300 301.700 102.700 309.300 ;
+        RECT 95.000 301.300 103.000 301.700 ;
+        RECT 95.300 293.700 102.700 301.300 ;
+        RECT 95.000 293.300 103.000 293.700 ;
+        RECT 95.300 285.700 102.700 293.300 ;
+        RECT 95.000 285.300 103.000 285.700 ;
+        RECT 95.300 277.700 102.700 285.300 ;
+        RECT 95.000 277.300 103.000 277.700 ;
+        RECT 95.300 269.700 102.700 277.300 ;
+        RECT 95.000 269.300 103.000 269.700 ;
+        RECT 95.300 261.700 102.700 269.300 ;
+        RECT 95.000 261.300 103.000 261.700 ;
+        RECT 95.300 253.700 102.700 261.300 ;
+        RECT 95.000 253.300 103.000 253.700 ;
+        RECT 95.300 245.700 102.700 253.300 ;
+        RECT 95.000 245.300 103.000 245.700 ;
+        RECT 95.300 229.700 102.700 245.300 ;
+        RECT 95.000 229.300 103.000 229.700 ;
+        RECT 95.300 213.700 102.700 229.300 ;
+        RECT 95.000 213.300 103.000 213.700 ;
+        RECT 95.300 205.700 102.700 213.300 ;
+        RECT 95.000 205.300 103.000 205.700 ;
+        RECT 95.300 197.700 102.700 205.300 ;
+        RECT 95.000 197.300 103.000 197.700 ;
+        RECT 95.300 181.700 102.700 197.300 ;
+        RECT 95.000 181.300 103.000 181.700 ;
+        RECT 95.300 165.700 102.700 181.300 ;
+        RECT 95.000 165.300 103.000 165.700 ;
+        RECT 95.300 149.700 102.700 165.300 ;
+        RECT 95.000 149.300 103.000 149.700 ;
+        RECT 95.300 133.700 102.700 149.300 ;
+        RECT 95.000 133.300 103.000 133.700 ;
+        RECT 95.300 125.700 102.700 133.300 ;
+        RECT 95.000 125.300 103.000 125.700 ;
+        RECT 95.300 117.700 102.700 125.300 ;
+        RECT 95.000 117.300 103.000 117.700 ;
+        RECT 95.300 101.700 102.700 117.300 ;
+        RECT 95.000 101.300 103.000 101.700 ;
+        RECT 95.300 85.700 102.700 101.300 ;
+        RECT 95.000 85.300 103.000 85.700 ;
+        RECT 95.300 70.000 102.700 85.300 ;
+      LAYER Metal4 ;
+        RECT 95.300 341.700 102.700 348.390 ;
+        RECT 95.000 341.300 103.000 341.700 ;
+        RECT 95.300 333.700 102.700 341.300 ;
+        RECT 95.000 333.300 103.000 333.700 ;
+        RECT 95.300 325.700 102.700 333.300 ;
+        RECT 95.000 325.300 103.000 325.700 ;
+        RECT 95.300 317.700 102.700 325.300 ;
+        RECT 95.000 317.300 103.000 317.700 ;
+        RECT 95.300 309.700 102.700 317.300 ;
+        RECT 95.000 309.300 103.000 309.700 ;
+        RECT 95.300 301.700 102.700 309.300 ;
+        RECT 95.000 301.300 103.000 301.700 ;
+        RECT 95.300 293.700 102.700 301.300 ;
+        RECT 95.000 293.300 103.000 293.700 ;
+        RECT 95.300 285.700 102.700 293.300 ;
+        RECT 95.000 285.300 103.000 285.700 ;
+        RECT 95.300 277.700 102.700 285.300 ;
+        RECT 95.000 277.300 103.000 277.700 ;
+        RECT 95.300 269.700 102.700 277.300 ;
+        RECT 95.000 269.300 103.000 269.700 ;
+        RECT 95.300 261.700 102.700 269.300 ;
+        RECT 95.000 261.300 103.000 261.700 ;
+        RECT 95.300 253.700 102.700 261.300 ;
+        RECT 95.000 253.300 103.000 253.700 ;
+        RECT 95.300 245.700 102.700 253.300 ;
+        RECT 95.000 245.300 103.000 245.700 ;
+        RECT 95.300 229.700 102.700 245.300 ;
+        RECT 95.000 229.300 103.000 229.700 ;
+        RECT 95.300 213.700 102.700 229.300 ;
+        RECT 95.000 213.300 103.000 213.700 ;
+        RECT 95.300 205.700 102.700 213.300 ;
+        RECT 95.000 205.300 103.000 205.700 ;
+        RECT 95.300 197.700 102.700 205.300 ;
+        RECT 95.000 197.300 103.000 197.700 ;
+        RECT 95.300 181.700 102.700 197.300 ;
+        RECT 95.000 181.300 103.000 181.700 ;
+        RECT 95.300 165.700 102.700 181.300 ;
+        RECT 95.000 165.300 103.000 165.700 ;
+        RECT 95.300 149.700 102.700 165.300 ;
+        RECT 95.000 149.300 103.000 149.700 ;
+        RECT 95.300 133.700 102.700 149.300 ;
+        RECT 95.000 133.300 103.000 133.700 ;
+        RECT 95.300 125.700 102.700 133.300 ;
+        RECT 95.000 125.300 103.000 125.700 ;
+        RECT 95.300 117.700 102.700 125.300 ;
+        RECT 95.000 117.300 103.000 117.700 ;
+        RECT 95.300 101.700 102.700 117.300 ;
+        RECT 95.000 101.300 103.000 101.700 ;
+        RECT 95.300 85.700 102.700 101.300 ;
+        RECT 95.000 85.300 103.000 85.700 ;
+        RECT 95.300 70.000 102.700 85.300 ;
+      LAYER Metal5 ;
+        RECT 95.600 70.000 102.400 348.390 ;
+      LAYER Nwell ;
+        RECT 107.790 70.755 175.210 344.755 ;
+      LAYER Metal1 ;
+        RECT 103.840 65.540 179.160 349.785 ;
+      LAYER Metal2 ;
+        RECT 104.000 134.070 119.040 348.390 ;
+        RECT 122.180 134.070 124.720 348.390 ;
+        RECT 127.860 134.070 130.400 348.390 ;
+        RECT 133.540 134.070 136.080 348.390 ;
+        RECT 139.220 134.070 143.780 348.390 ;
+        RECT 146.920 134.070 149.460 348.390 ;
+        RECT 152.600 134.070 155.140 348.390 ;
+        RECT 158.280 134.070 160.820 348.390 ;
+        RECT 163.960 134.070 179.000 348.390 ;
+        RECT 104.000 0.000 179.000 134.070 ;
+      LAYER Metal3 ;
+        RECT 105.300 341.700 177.700 348.390 ;
+        RECT 105.000 341.300 178.000 341.700 ;
+        RECT 105.300 333.700 177.700 341.300 ;
+        RECT 105.000 333.300 178.000 333.700 ;
+        RECT 105.300 325.700 177.700 333.300 ;
+        RECT 105.000 325.300 178.000 325.700 ;
+        RECT 105.300 317.700 177.700 325.300 ;
+        RECT 105.000 317.300 178.000 317.700 ;
+        RECT 105.300 309.700 177.700 317.300 ;
+        RECT 105.000 309.300 178.000 309.700 ;
+        RECT 105.300 301.700 177.700 309.300 ;
+        RECT 105.000 301.300 178.000 301.700 ;
+        RECT 105.300 293.700 177.700 301.300 ;
+        RECT 105.000 293.300 178.000 293.700 ;
+        RECT 105.300 285.700 177.700 293.300 ;
+        RECT 105.000 285.300 178.000 285.700 ;
+        RECT 105.300 277.700 177.700 285.300 ;
+        RECT 105.000 277.300 178.000 277.700 ;
+        RECT 105.300 269.700 177.700 277.300 ;
+        RECT 105.000 269.300 178.000 269.700 ;
+        RECT 105.300 261.700 177.700 269.300 ;
+        RECT 105.000 261.300 178.000 261.700 ;
+        RECT 105.300 253.700 177.700 261.300 ;
+        RECT 105.000 253.300 178.000 253.700 ;
+        RECT 105.300 245.700 177.700 253.300 ;
+        RECT 105.000 245.300 178.000 245.700 ;
+        RECT 105.300 229.700 177.700 245.300 ;
+        RECT 105.000 229.300 178.000 229.700 ;
+        RECT 105.300 213.700 177.700 229.300 ;
+        RECT 105.000 213.300 178.000 213.700 ;
+        RECT 105.300 205.700 177.700 213.300 ;
+        RECT 105.000 205.300 178.000 205.700 ;
+        RECT 105.300 197.700 177.700 205.300 ;
+        RECT 105.000 197.300 178.000 197.700 ;
+        RECT 105.300 181.700 177.700 197.300 ;
+        RECT 105.000 181.300 178.000 181.700 ;
+        RECT 105.300 165.700 177.700 181.300 ;
+        RECT 105.000 165.300 178.000 165.700 ;
+        RECT 105.300 149.700 177.700 165.300 ;
+        RECT 105.000 149.300 178.000 149.700 ;
+        RECT 105.300 133.700 177.700 149.300 ;
+        RECT 105.000 133.300 178.000 133.700 ;
+        RECT 105.300 125.700 177.700 133.300 ;
+        RECT 105.000 125.300 178.000 125.700 ;
+        RECT 105.300 117.700 177.700 125.300 ;
+        RECT 105.000 117.300 178.000 117.700 ;
+        RECT 105.300 101.700 177.700 117.300 ;
+        RECT 105.000 101.300 178.000 101.700 ;
+        RECT 105.300 85.700 177.700 101.300 ;
+        RECT 105.000 85.300 178.000 85.700 ;
+        RECT 105.300 69.700 177.700 85.300 ;
+        RECT 105.000 0.000 178.000 69.700 ;
+      LAYER Metal4 ;
+        RECT 105.300 341.700 177.700 348.390 ;
+        RECT 105.000 341.300 178.000 341.700 ;
+        RECT 105.300 333.700 177.700 341.300 ;
+        RECT 105.000 333.300 178.000 333.700 ;
+        RECT 105.300 325.700 177.700 333.300 ;
+        RECT 105.000 325.300 178.000 325.700 ;
+        RECT 105.300 317.700 177.700 325.300 ;
+        RECT 105.000 317.300 178.000 317.700 ;
+        RECT 105.300 309.700 177.700 317.300 ;
+        RECT 105.000 309.300 178.000 309.700 ;
+        RECT 105.300 301.700 177.700 309.300 ;
+        RECT 105.000 301.300 178.000 301.700 ;
+        RECT 105.300 293.700 177.700 301.300 ;
+        RECT 105.000 293.300 178.000 293.700 ;
+        RECT 105.300 285.700 177.700 293.300 ;
+        RECT 105.000 285.300 178.000 285.700 ;
+        RECT 105.300 277.700 177.700 285.300 ;
+        RECT 105.000 277.300 178.000 277.700 ;
+        RECT 105.300 269.700 177.700 277.300 ;
+        RECT 105.000 269.300 178.000 269.700 ;
+        RECT 105.300 261.700 177.700 269.300 ;
+        RECT 105.000 261.300 178.000 261.700 ;
+        RECT 105.300 253.700 177.700 261.300 ;
+        RECT 105.000 253.300 178.000 253.700 ;
+        RECT 105.300 245.700 177.700 253.300 ;
+        RECT 105.000 245.300 178.000 245.700 ;
+        RECT 105.300 229.700 177.700 245.300 ;
+        RECT 105.000 229.300 178.000 229.700 ;
+        RECT 105.300 213.700 177.700 229.300 ;
+        RECT 105.000 213.300 178.000 213.700 ;
+        RECT 105.300 205.700 177.700 213.300 ;
+        RECT 105.000 205.300 178.000 205.700 ;
+        RECT 105.300 197.700 177.700 205.300 ;
+        RECT 105.000 197.300 178.000 197.700 ;
+        RECT 105.300 181.700 177.700 197.300 ;
+        RECT 105.000 181.300 178.000 181.700 ;
+        RECT 105.300 165.700 177.700 181.300 ;
+        RECT 105.000 165.300 178.000 165.700 ;
+        RECT 105.300 149.700 177.700 165.300 ;
+        RECT 105.000 149.300 178.000 149.700 ;
+        RECT 105.300 133.700 177.700 149.300 ;
+        RECT 105.000 133.300 178.000 133.700 ;
+        RECT 105.300 125.700 177.700 133.300 ;
+        RECT 105.000 125.300 178.000 125.700 ;
+        RECT 105.300 117.700 177.700 125.300 ;
+        RECT 105.000 117.300 178.000 117.700 ;
+        RECT 105.300 101.700 177.700 117.300 ;
+        RECT 105.000 101.300 178.000 101.700 ;
+        RECT 105.300 85.700 177.700 101.300 ;
+        RECT 105.000 85.300 178.000 85.700 ;
+        RECT 105.300 69.700 177.700 85.300 ;
+        RECT 105.000 0.000 178.000 69.700 ;
+      LAYER Metal5 ;
+        RECT 105.600 69.400 177.400 348.390 ;
+        RECT 105.000 62.600 178.000 69.400 ;
+        RECT 105.000 1.400 110.900 62.600 ;
+        RECT 172.100 1.400 178.000 62.600 ;
+        RECT 105.000 0.000 178.000 1.400 ;
+  END
+END gf180mcu_gnss_io__afe_aux
+END LIBRARY

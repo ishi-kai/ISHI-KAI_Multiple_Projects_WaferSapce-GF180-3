@@ -1,0 +1,33 @@
+* NE555 macro (ne555_core) in the classic astable connection
+* R1 = R2 = 10k, C = 10n  ->  f = 1.44/((R1+2R2)C) = 4.8 kHz for an ideal 555
+* Placeholders @...@ are filled in by run_corners.sh
+.include @MODELS@/design.ngspice
+.lib @MODELS@/sm141064.ngspice @CORNER@
+.lib @MODELS@/sm141064.ngspice @RES@
+.include @NETLIST@
+.temp @TEMP@
+VDD vdd 0 @VDD@
+* pin order: vdd vss thresh trig ctrl reset disch out
+* NOTE: RESET of this macro is ACTIVE-HIGH (q = NAND(set_n,q_n) AND NOT(reset)); tie it to GND to run
+XU vdd 0 thr thr ctrl 0 dis out ne555_core
+R1 vdd dis 10k
+R2 dis thr 10k
+C1 thr 0 10n
+CCTRL ctrl 0 10n
+CL out 0 10p
+.ic v(thr)=0
+.control
+tran 0.5u 1.2m uic
+meas tran t1 when v(out)=@HALF@ rise=5
+meas tran t2 when v(out)=@HALF@ rise=6
+meas tran tf when v(out)=@HALF@ fall=5
+let period = t2 - t1
+let freq = 1/period
+let duty = (tf - t1)/period
+meas tran idd avg i(VDD) from=t1 to=t2
+meas tran vc_hi max v(thr) from=t1 to=t2
+meas tran vc_lo min v(thr) from=t1 to=t2
+print period freq duty
+wrdata out/wave_@NAME@.txt v(out) v(thr)
+.endc
+.end
