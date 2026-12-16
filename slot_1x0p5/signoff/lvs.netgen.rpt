@@ -1,0 +1,1972 @@
+
+Circuit 1 cell gf180mcu_fd_io__asig_5p0 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_io__asig_5p0        |Circuit 2: gf180mcu_fd_io__asig_5p0        
+-------------------------------------------|-------------------------------------------
+ASIG5V                                     |ASIG5V                                     
+DVDD                                       |DVDD                                       
+DVSS                                       |DVSS                                       
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_io__asig_5p0 and gf180mcu_fd_io__asig_5p0 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_io__fill10 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_io__fill10          |Circuit 2: gf180mcu_fd_io__fill10          
+-------------------------------------------|-------------------------------------------
+DVDD                                       |DVDD                                       
+DVSS                                       |DVSS                                       
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_io__fill10 and gf180mcu_fd_io__fill10 are equivalent.
+
+Cell gf180mcu_fd_io__fill1 (0) disconnected node: DVDD
+Cell gf180mcu_fd_io__fill1 (0) disconnected node: DVSS
+Cell gf180mcu_fd_io__fill1 (0) disconnected node: VDD
+Cell gf180mcu_fd_io__fill1 (0) disconnected node: VSS
+Cell gf180mcu_fd_io__fill1 (1) disconnected node: DVDD
+Cell gf180mcu_fd_io__fill1 (1) disconnected node: DVSS
+Cell gf180mcu_fd_io__fill1 (1) disconnected node: VDD
+Cell gf180mcu_fd_io__fill1 (1) disconnected node: VSS
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_io__fill1           |Circuit 2: gf180mcu_fd_io__fill1           
+-------------------------------------------|-------------------------------------------
+DVDD                                       |DVDD                                       
+DVSS                                       |DVSS                                       
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_io__fill1 and gf180mcu_fd_io__fill1 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_io__dvdd is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_io__dvdd            |Circuit 2: gf180mcu_fd_io__dvdd            
+-------------------------------------------|-------------------------------------------
+DVDD                                       |DVDD                                       
+DVSS                                       |DVSS                                       
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_io__dvdd and gf180mcu_fd_io__dvdd are equivalent.
+
+Circuit 1 cell gf180mcu_fd_io__dvss is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_io__dvss            |Circuit 2: gf180mcu_fd_io__dvss            
+-------------------------------------------|-------------------------------------------
+DVDD                                       |DVDD                                       
+DVSS                                       |DVSS                                       
+VDD                                        |VDD                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_io__dvss and gf180mcu_fd_io__dvss are equivalent.
+
+Circuit 1 cell gf180mcu_fd_io__fill5 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_io__fill5           |Circuit 2: gf180mcu_fd_io__fill5           
+-------------------------------------------|-------------------------------------------
+DVDD                                       |DVDD                                       
+DVSS                                       |DVSS                                       
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_io__fill5 and gf180mcu_fd_io__fill5 are equivalent.
+
+Cell fill10_noVDD (0) disconnected node: DVSS
+Cell fill10_noVDD (0) disconnected node: VSS
+Cell fill10_noVDD (1) disconnected node: DVSS
+Cell fill10_noVDD (1) disconnected node: VSS
+
+Subcircuit pins:
+Circuit 1: fill10_noVDD                    |Circuit 2: fill10_noVDD                    
+-------------------------------------------|-------------------------------------------
+DVSS                                       |DVSS                                       
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes fill10_noVDD and fill10_noVDD are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__fillcap_64 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__fillca |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__fillca 
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__fillcap_64 and gf180mcu_fd_sc_mcu7t5v0__fillcap_64 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__fillcap_4 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__fillca |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__fillca 
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__fillcap_4 and gf180mcu_fd_sc_mcu7t5v0__fillcap_4 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__fillcap_32 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__fillca |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__fillca 
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__fillcap_32 and gf180mcu_fd_sc_mcu7t5v0__fillcap_32 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__buf_4 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__buf_4  |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__buf_4  
+-------------------------------------------|-------------------------------------------
+I                                          |I                                          
+Z                                          |Z                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__buf_4 and gf180mcu_fd_sc_mcu7t5v0__buf_4 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__oai211_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__oai211 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__oai211 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+B                                          |B                                          
+C                                          |C                                          
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__oai211_1 and gf180mcu_fd_sc_mcu7t5v0__oai211_1 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__nor3_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__nor3_1 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__nor3_1 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+A3                                         |A3                                         
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__nor3_1 and gf180mcu_fd_sc_mcu7t5v0__nor3_1 are equivalent.
+
+Cell fill10_supplyVDD (0) disconnected node: DVDD
+Cell fill10_supplyVDD (0) disconnected node: VDD
+Cell fill10_supplyVDD (0) disconnected node: DVSS
+Cell fill10_supplyVDD (0) disconnected node: VSS
+Cell fill10_supplyVDD (1) disconnected node: DVDD
+Cell fill10_supplyVDD (1) disconnected node: DVSS
+Cell fill10_supplyVDD (1) disconnected node: VDD
+Cell fill10_supplyVDD (1) disconnected node: VSS
+
+Subcircuit pins:
+Circuit 1: fill10_supplyVDD                |Circuit 2: fill10_supplyVDD                
+-------------------------------------------|-------------------------------------------
+DVDD                                       |DVDD                                       
+VDD                                        |VDD                                        
+DVSS                                       |DVSS                                       
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes fill10_supplyVDD and fill10_supplyVDD are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__fillcap_16 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__fillca |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__fillca 
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__fillcap_16 and gf180mcu_fd_sc_mcu7t5v0__fillcap_16 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__buf_2 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__buf_2  |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__buf_2  
+-------------------------------------------|-------------------------------------------
+I                                          |I                                          
+Z                                          |Z                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__buf_2 and gf180mcu_fd_sc_mcu7t5v0__buf_2 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__buf_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__buf_1  |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__buf_1  
+-------------------------------------------|-------------------------------------------
+I                                          |I                                          
+Z                                          |Z                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__buf_1 and gf180mcu_fd_sc_mcu7t5v0__buf_1 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__nor2_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__nor2_1 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__nor2_1 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__nor2_1 and gf180mcu_fd_sc_mcu7t5v0__nor2_1 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__fillcap_8 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__fillca |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__fillca 
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__fillcap_8 and gf180mcu_fd_sc_mcu7t5v0__fillcap_8 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_16 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__clkbuf |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__clkbuf 
+-------------------------------------------|-------------------------------------------
+I                                          |I                                          
+Z                                          |Z                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__clkbuf_16 and gf180mcu_fd_sc_mcu7t5v0__clkbuf_16 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__clkbuf |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__clkbuf 
+-------------------------------------------|-------------------------------------------
+I                                          |I                                          
+Z                                          |Z                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__clkbuf_1 and gf180mcu_fd_sc_mcu7t5v0__clkbuf_1 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__buf_3 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__buf_3  |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__buf_3  
+-------------------------------------------|-------------------------------------------
+I                                          |I                                          
+Z                                          |Z                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__buf_3 and gf180mcu_fd_sc_mcu7t5v0__buf_3 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__dffsnq_2 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__dffsnq |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__dffsnq 
+-------------------------------------------|-------------------------------------------
+D                                          |D                                          
+SETN                                       |SETN                                       
+CLK                                        |CLK                                        
+Q                                          |Q                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__dffsnq_2 and gf180mcu_fd_sc_mcu7t5v0__dffsnq_2 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__dffsnq_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__dffsnq |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__dffsnq 
+-------------------------------------------|-------------------------------------------
+D                                          |D                                          
+SETN                                       |SETN                                       
+CLK                                        |CLK                                        
+Q                                          |Q                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__dffsnq_1 and gf180mcu_fd_sc_mcu7t5v0__dffsnq_1 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__aoi21_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__aoi21_ |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__aoi21_ 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+B                                          |B                                          
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__aoi21_1 and gf180mcu_fd_sc_mcu7t5v0__aoi21_1 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__aoi21_4 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__aoi21_ |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__aoi21_ 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+B                                          |B                                          
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__aoi21_4 and gf180mcu_fd_sc_mcu7t5v0__aoi21_4 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__dffrnq_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__dffrnq |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__dffrnq 
+-------------------------------------------|-------------------------------------------
+D                                          |D                                          
+RN                                         |RN                                         
+CLK                                        |CLK                                        
+Q                                          |Q                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__dffrnq_1 and gf180mcu_fd_sc_mcu7t5v0__dffrnq_1 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__mux2_2 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__mux2_2 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__mux2_2 
+-------------------------------------------|-------------------------------------------
+I0                                         |I0                                         
+I1                                         |I1                                         
+S                                          |S                                          
+Z                                          |Z                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__mux2_2 and gf180mcu_fd_sc_mcu7t5v0__mux2_2 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__xor2_2 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__xor2_2 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__xor2_2 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+Z                                          |Z                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__xor2_2 and gf180mcu_fd_sc_mcu7t5v0__xor2_2 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__clkinv_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__clkinv |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__clkinv 
+-------------------------------------------|-------------------------------------------
+I                                          |I                                          
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__clkinv_1 and gf180mcu_fd_sc_mcu7t5v0__clkinv_1 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__nand2_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__nand2_ |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__nand2_ 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__nand2_1 and gf180mcu_fd_sc_mcu7t5v0__nand2_1 are equivalent.
+
+Cell fill10_supplyDVDD (0) disconnected node: DVDD
+Cell fill10_supplyDVDD (0) disconnected node: VDD
+Cell fill10_supplyDVDD (0) disconnected node: DVSS
+Cell fill10_supplyDVDD (0) disconnected node: VSS
+Cell fill10_supplyDVDD (1) disconnected node: DVDD
+Cell fill10_supplyDVDD (1) disconnected node: DVSS
+Cell fill10_supplyDVDD (1) disconnected node: VDD
+Cell fill10_supplyDVDD (1) disconnected node: VSS
+
+Subcircuit pins:
+Circuit 1: fill10_supplyDVDD               |Circuit 2: fill10_supplyDVDD               
+-------------------------------------------|-------------------------------------------
+DVDD                                       |DVDD                                       
+VDD                                        |VDD                                        
+DVSS                                       |DVSS                                       
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes fill10_supplyDVDD and fill10_supplyDVDD are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__nor4_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__nor4_1 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__nor4_1 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+A3                                         |A3                                         
+A4                                         |A4                                         
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__nor4_1 and gf180mcu_fd_sc_mcu7t5v0__nor4_1 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_3 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__clkbuf |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__clkbuf 
+-------------------------------------------|-------------------------------------------
+I                                          |I                                          
+Z                                          |Z                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__clkbuf_3 and gf180mcu_fd_sc_mcu7t5v0__clkbuf_3 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__dffrnq_2 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__dffrnq |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__dffrnq 
+-------------------------------------------|-------------------------------------------
+D                                          |D                                          
+RN                                         |RN                                         
+CLK                                        |CLK                                        
+Q                                          |Q                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__dffrnq_2 and gf180mcu_fd_sc_mcu7t5v0__dffrnq_2 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__aoi22_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__aoi22_ |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__aoi22_ 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+B1                                         |B1                                         
+B2                                         |B2                                         
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__aoi22_1 and gf180mcu_fd_sc_mcu7t5v0__aoi22_1 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__tieh is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__tieh   |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__tieh   
+-------------------------------------------|-------------------------------------------
+Z                                          |Z                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__tieh and gf180mcu_fd_sc_mcu7t5v0__tieh are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__nand4_2 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__nand4_ |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__nand4_ 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+A3                                         |A3                                         
+A4                                         |A4                                         
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__nand4_2 and gf180mcu_fd_sc_mcu7t5v0__nand4_2 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__mux4_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__mux4_1 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__mux4_1 
+-------------------------------------------|-------------------------------------------
+I0                                         |I0                                         
+I1                                         |I1                                         
+I2                                         |I2                                         
+I3                                         |I3                                         
+S0                                         |S0                                         
+S1                                         |S1                                         
+Z                                          |Z                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__mux4_1 and gf180mcu_fd_sc_mcu7t5v0__mux4_1 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__oai221_4 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__oai221 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__oai221 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+B1                                         |B1                                         
+B2                                         |B2                                         
+C                                          |C                                          
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__oai221_4 and gf180mcu_fd_sc_mcu7t5v0__oai221_4 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__nor2_2 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__nor2_2 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__nor2_2 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__nor2_2 and gf180mcu_fd_sc_mcu7t5v0__nor2_2 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__aoi221_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__aoi221 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__aoi221 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+B1                                         |B1                                         
+B2                                         |B2                                         
+C                                          |C                                          
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__aoi221_1 and gf180mcu_fd_sc_mcu7t5v0__aoi221_1 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__xor2_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__xor2_1 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__xor2_1 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+Z                                          |Z                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__xor2_1 and gf180mcu_fd_sc_mcu7t5v0__xor2_1 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_8 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__clkbuf |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__clkbuf 
+-------------------------------------------|-------------------------------------------
+I                                          |I                                          
+Z                                          |Z                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__clkbuf_8 and gf180mcu_fd_sc_mcu7t5v0__clkbuf_8 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__buf_8 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__buf_8  |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__buf_8  
+-------------------------------------------|-------------------------------------------
+I                                          |I                                          
+Z                                          |Z                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__buf_8 and gf180mcu_fd_sc_mcu7t5v0__buf_8 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__or3_2 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__or3_2  |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__or3_2  
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+A3                                         |A3                                         
+Z                                          |Z                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__or3_2 and gf180mcu_fd_sc_mcu7t5v0__or3_2 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__dffnrnq_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__dffnrn |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__dffnrn 
+-------------------------------------------|-------------------------------------------
+D                                          |D                                          
+RN                                         |RN                                         
+CLKN                                       |CLKN                                       
+Q                                          |Q                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__dffnrnq_1 and gf180mcu_fd_sc_mcu7t5v0__dffnrnq_1 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__inv_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__inv_1  |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__inv_1  
+-------------------------------------------|-------------------------------------------
+I                                          |I                                          
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__inv_1 and gf180mcu_fd_sc_mcu7t5v0__inv_1 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__oai31_4 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__oai31_ |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__oai31_ 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+A3                                         |A3                                         
+B                                          |B                                          
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__oai31_4 and gf180mcu_fd_sc_mcu7t5v0__oai31_4 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__nand4_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__nand4_ |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__nand4_ 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+A3                                         |A3                                         
+A4                                         |A4                                         
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__nand4_1 and gf180mcu_fd_sc_mcu7t5v0__nand4_1 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__nand3_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__nand3_ |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__nand3_ 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+A3                                         |A3                                         
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__nand3_1 and gf180mcu_fd_sc_mcu7t5v0__nand3_1 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_2 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__clkbuf |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__clkbuf 
+-------------------------------------------|-------------------------------------------
+I                                          |I                                          
+Z                                          |Z                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__clkbuf_2 and gf180mcu_fd_sc_mcu7t5v0__clkbuf_2 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__oai21_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__oai21_ |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__oai21_ 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+B                                          |B                                          
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__oai21_1 and gf180mcu_fd_sc_mcu7t5v0__oai21_1 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__or3_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__or3_1  |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__or3_1  
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+A3                                         |A3                                         
+Z                                          |Z                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__or3_1 and gf180mcu_fd_sc_mcu7t5v0__or3_1 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__and3_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__and3_1 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__and3_1 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+A3                                         |A3                                         
+Z                                          |Z                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__and3_1 and gf180mcu_fd_sc_mcu7t5v0__and3_1 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__inv_8 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__inv_8  |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__inv_8  
+-------------------------------------------|-------------------------------------------
+I                                          |I                                          
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__inv_8 and gf180mcu_fd_sc_mcu7t5v0__inv_8 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__aoi211_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__aoi211 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__aoi211 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+B                                          |B                                          
+C                                          |C                                          
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__aoi211_1 and gf180mcu_fd_sc_mcu7t5v0__aoi211_1 are equivalent.
+
+
+Subcircuit pins:
+Circuit 1: MA_KYUNGTAE                     |Circuit 2: MA_KYUNGTAE                     
+-------------------------------------------|-------------------------------------------
+(no pins)                                  |(no pins)                                  
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes MA_KYUNGTAE and MA_KYUNGTAE are equivalent.
+
+Cell gf180mcu_fd_io__fillnc (0) disconnected node: DVDD
+Cell gf180mcu_fd_io__fillnc (0) disconnected node: DVSS
+Cell gf180mcu_fd_io__fillnc (0) disconnected node: VDD
+Cell gf180mcu_fd_io__fillnc (0) disconnected node: VSS
+Cell gf180mcu_fd_io__fillnc (1) disconnected node: DVDD
+Cell gf180mcu_fd_io__fillnc (1) disconnected node: DVSS
+Cell gf180mcu_fd_io__fillnc (1) disconnected node: VDD
+Cell gf180mcu_fd_io__fillnc (1) disconnected node: VSS
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_io__fillnc          |Circuit 2: gf180mcu_fd_io__fillnc          
+-------------------------------------------|-------------------------------------------
+DVDD                                       |DVDD                                       
+DVSS                                       |DVSS                                       
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_io__fillnc and gf180mcu_fd_io__fillnc are equivalent.
+
+Circuit 1 cell gf180mcu_fd_io__cor is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_io__cor             |Circuit 2: gf180mcu_fd_io__cor             
+-------------------------------------------|-------------------------------------------
+DVDD                                       |DVDD                                       
+DVSS                                       |DVSS                                       
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_io__cor and gf180mcu_fd_io__cor are equivalent.
+
+Circuit 1 cell gf180mcu_fd_io__in_c is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_io__in_c            |Circuit 2: gf180mcu_fd_io__in_c            
+-------------------------------------------|-------------------------------------------
+DVDD                                       |DVDD                                       
+DVSS                                       |DVSS                                       
+PAD                                        |PAD                                        
+PD                                         |PD                                         
+PU                                         |PU                                         
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+Y                                          |Y                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_io__in_c and gf180mcu_fd_io__in_c are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__nor3_2 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__nor3_2 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__nor3_2 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+A3                                         |A3                                         
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__nor3_2 and gf180mcu_fd_sc_mcu7t5v0__nor3_2 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__tiel is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__tiel   |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__tiel   
+-------------------------------------------|-------------------------------------------
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__tiel and gf180mcu_fd_sc_mcu7t5v0__tiel are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__clkinv_8 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__clkinv |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__clkinv 
+-------------------------------------------|-------------------------------------------
+I                                          |I                                          
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__clkinv_8 and gf180mcu_fd_sc_mcu7t5v0__clkinv_8 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__or2_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__or2_1  |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__or2_1  
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+Z                                          |Z                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__or2_1 and gf180mcu_fd_sc_mcu7t5v0__or2_1 are equivalent.
+
+
+Subcircuit pins:
+Circuit 1: gf180mcu_ws_ip__shuttle_id      |Circuit 2: gf180mcu_ws_ip__shuttle_id      
+-------------------------------------------|-------------------------------------------
+(no pins)                                  |(no pins)                                  
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_ws_ip__shuttle_id and gf180mcu_ws_ip__shuttle_id are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__and2_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__and2_1 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__and2_1 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+Z                                          |Z                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__and2_1 and gf180mcu_fd_sc_mcu7t5v0__and2_1 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__clkinv_2 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__clkinv |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__clkinv 
+-------------------------------------------|-------------------------------------------
+I                                          |I                                          
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__clkinv_2 and gf180mcu_fd_sc_mcu7t5v0__clkinv_2 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_io__in_s is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_io__in_s            |Circuit 2: gf180mcu_fd_io__in_s            
+-------------------------------------------|-------------------------------------------
+DVDD                                       |DVDD                                       
+DVSS                                       |DVSS                                       
+PAD                                        |PAD                                        
+PD                                         |PD                                         
+PU                                         |PU                                         
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+Y                                          |Y                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_io__in_s and gf180mcu_fd_io__in_s are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__xnor2_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__xnor2_ |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__xnor2_ 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__xnor2_1 and gf180mcu_fd_sc_mcu7t5v0__xnor2_1 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__oai21_4 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__oai21_ |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__oai21_ 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+B                                          |B                                          
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__oai21_4 and gf180mcu_fd_sc_mcu7t5v0__oai21_4 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__nand3_4 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__nand3_ |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__nand3_ 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+A3                                         |A3                                         
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__nand3_4 and gf180mcu_fd_sc_mcu7t5v0__nand3_4 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_4 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__clkbuf |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__clkbuf 
+-------------------------------------------|-------------------------------------------
+I                                          |I                                          
+Z                                          |Z                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__clkbuf_4 and gf180mcu_fd_sc_mcu7t5v0__clkbuf_4 are equivalent.
+
+Circuit 1 cell gf180mcu_gnss_io__afe_w is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_gnss_io__afe_w         |Circuit 2: gf180mcu_gnss_io__afe_w         
+-------------------------------------------|-------------------------------------------
+RF                                         |RF                                         
+REFIN                                      |REFIN                                      
+AFCOUT                                     |AFCOUT                                     
+VCTRL                                      |VCTRL                                      
+VDDA                                       |VDDA                                       
+VDDV                                       |VDDV                                       
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_gnss_io__afe_w and gf180mcu_gnss_io__afe_w are equivalent.
+
+Cell pad_noEMC (0) disconnected node: ASIG5V
+Cell pad_noEMC (0) disconnected node: DVSS
+Cell pad_noEMC (0) disconnected node: VSS
+Cell pad_noEMC (1) disconnected node: ASIG5V
+Cell pad_noEMC (1) disconnected node: DVSS
+Cell pad_noEMC (1) disconnected node: VSS
+
+Subcircuit pins:
+Circuit 1: pad_noEMC                       |Circuit 2: pad_noEMC                       
+-------------------------------------------|-------------------------------------------
+ASIG5V                                     |ASIG5V                                     
+DVSS                                       |DVSS                                       
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes pad_noEMC and pad_noEMC are equivalent.
+
+
+Subcircuit pins:
+Circuit 1: gf180mcu_ws_ip__project_id      |Circuit 2: gf180mcu_ws_ip__project_id      
+-------------------------------------------|-------------------------------------------
+(no pins)                                  |(no pins)                                  
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_ws_ip__project_id and gf180mcu_ws_ip__project_id are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__or2_2 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__or2_2  |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__or2_2  
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+Z                                          |Z                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__or2_2 and gf180mcu_fd_sc_mcu7t5v0__or2_2 are equivalent.
+
+Cell megabytebeat_macro (0) disconnected node: VDD_BB
+Cell megabytebeat_macro (0) disconnected node: VSS
+Cell megabytebeat_macro (0) disconnected node: adc_en
+Cell megabytebeat_macro (0) disconnected node: clk
+Cell megabytebeat_macro (0) disconnected node: ena
+Cell megabytebeat_macro (0) disconnected node: grain_down
+Cell megabytebeat_macro (0) disconnected node: grain_up
+Cell megabytebeat_macro (0) disconnected node: needle_en
+Cell megabytebeat_macro (0) disconnected node: rst_n
+Cell megabytebeat_macro (0) disconnected node: step_in
+Cell megabytebeat_macro (0) disconnected node: step_mode
+Cell megabytebeat_macro (0) disconnected node: t_reset
+Cell megabytebeat_macro (0) disconnected node: track_down
+Cell megabytebeat_macro (0) disconnected node: track_up
+Cell megabytebeat_macro (0) disconnected node: ua[0]
+Cell megabytebeat_macro (0) disconnected node: ua[1]
+Cell megabytebeat_macro (0) disconnected node: ua[2]
+Cell megabytebeat_macro (0) disconnected node: ua[3]
+Cell megabytebeat_macro (0) disconnected node: ua[4]
+Cell megabytebeat_macro (0) disconnected node: ua[5]
+Cell megabytebeat_macro (0) disconnected node: vdd_bb_hi_s
+Cell megabytebeat_macro (0) disconnected node: vss_lo_s
+
+Subcircuit pins:
+Circuit 1: megabytebeat_macro              |Circuit 2: megabytebeat_macro              
+-------------------------------------------|-------------------------------------------
+VDD_BB                                     |VDD_BB                                     
+VSS                                        |VSS                                        
+adc_en                                     |adc_en                                     
+clk                                        |clk                                        
+ena                                        |ena                                        
+grain_down                                 |grain_down                                 
+grain_up                                   |grain_up                                   
+needle_en                                  |needle_en                                  
+rst_n                                      |rst_n                                      
+step_in                                    |step_in                                    
+step_mode                                  |step_mode                                  
+t_reset                                    |t_reset                                    
+track_down                                 |track_down                                 
+track_up                                   |track_up                                   
+ua[0]                                      |ua[0]                                      
+ua[1]                                      |ua[1]                                      
+ua[2]                                      |ua[2]                                      
+ua[3]                                      |ua[3]                                      
+ua[4]                                      |ua[4]                                      
+ua[5]                                      |ua[5]                                      
+vdd_bb_hi_s                                |vdd_bb_hi_s                                
+vss_lo_s                                   |vss_lo_s                                   
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes megabytebeat_macro and megabytebeat_macro are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__dffnq_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__dffnq_ |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__dffnq_ 
+-------------------------------------------|-------------------------------------------
+D                                          |D                                          
+CLKN                                       |CLKN                                       
+Q                                          |Q                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__dffnq_1 and gf180mcu_fd_sc_mcu7t5v0__dffnq_1 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__oai21_2 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__oai21_ |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__oai21_ 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+B                                          |B                                          
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__oai21_2 and gf180mcu_fd_sc_mcu7t5v0__oai21_2 are equivalent.
+
+
+Subcircuit pins:
+Circuit 1: ISHI                            |Circuit 2: ISHI                            
+-------------------------------------------|-------------------------------------------
+(no pins)                                  |(no pins)                                  
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes ISHI and ISHI are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__or3_4 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__or3_4  |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__or3_4  
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+A3                                         |A3                                         
+Z                                          |Z                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__or3_4 and gf180mcu_fd_sc_mcu7t5v0__or3_4 are equivalent.
+
+Circuit 1 cell gf180mcu_gnss_io__vddx is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_gnss_io__vddx          |Circuit 2: gf180mcu_gnss_io__vddx          
+-------------------------------------------|-------------------------------------------
+VDDX                                       |VDDX                                       
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_gnss_io__vddx and gf180mcu_gnss_io__vddx are equivalent.
+
+
+Subcircuit pins:
+Circuit 1: gf180mcu_ws_ip__qrcode_id       |Circuit 2: gf180mcu_ws_ip__qrcode_id       
+-------------------------------------------|-------------------------------------------
+(no pins)                                  |(no pins)                                  
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_ws_ip__qrcode_id and gf180mcu_ws_ip__qrcode_id are equivalent.
+
+Circuit 1 cell gf180mcu_fd_io__bi_24t is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_io__bi_24t          |Circuit 2: gf180mcu_fd_io__bi_24t          
+-------------------------------------------|-------------------------------------------
+A                                          |A                                          
+CS                                         |CS                                         
+DVDD                                       |DVDD                                       
+DVSS                                       |DVSS                                       
+IE                                         |IE                                         
+OE                                         |OE                                         
+PAD                                        |PAD                                        
+PD                                         |PD                                         
+PU                                         |PU                                         
+SL                                         |SL                                         
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+Y                                          |Y                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_io__bi_24t and gf180mcu_fd_io__bi_24t are equivalent.
+
+
+Subcircuit pins:
+Circuit 1: gf180mcu_ws_ip__marker          |Circuit 2: gf180mcu_ws_ip__marker          
+-------------------------------------------|-------------------------------------------
+(no pins)                                  |(no pins)                                  
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_ws_ip__marker and gf180mcu_ws_ip__marker are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__or2_4 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__or2_4  |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__or2_4  
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+Z                                          |Z                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__or2_4 and gf180mcu_fd_sc_mcu7t5v0__or2_4 are equivalent.
+
+
+Subcircuit pins:
+Circuit 1: NORITSUNA                       |Circuit 2: NORITSUNA                       
+-------------------------------------------|-------------------------------------------
+(no pins)                                  |(no pins)                                  
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes NORITSUNA and NORITSUNA are equivalent.
+
+Cell gnss_afe_analog_r5 (0) disconnected node: VSS
+Cell gnss_afe_analog_r5 (0) disconnected node: VDDA
+Cell gnss_afe_analog_r5 (0) disconnected node: VDDV
+Cell gnss_afe_analog_r5 (0) disconnected node: RFIN
+Cell gnss_afe_analog_r5 (0) disconnected node: REFIN
+Cell gnss_afe_analog_r5 (0) disconnected node: AFCOUT
+Cell gnss_afe_analog_r5 (0) disconnected node: VCTRL
+Cell gnss_afe_analog_r5 (0) disconnected node: IG1A
+Cell gnss_afe_analog_r5 (0) disconnected node: IG1B
+Cell gnss_afe_analog_r5 (0) disconnected node: IG2A
+Cell gnss_afe_analog_r5 (0) disconnected node: IG2B
+Cell gnss_afe_analog_r5 (0) disconnected node: IG3A
+Cell gnss_afe_analog_r5 (0) disconnected node: IG3B
+Cell gnss_afe_analog_r5 (0) disconnected node: B0
+Cell gnss_afe_analog_r5 (0) disconnected node: B1
+Cell gnss_afe_analog_r5 (0) disconnected node: AFC0
+Cell gnss_afe_analog_r5 (0) disconnected node: AFC1
+Cell gnss_afe_analog_r5 (0) disconnected node: AFC2
+Cell gnss_afe_analog_r5 (0) disconnected node: AFC3
+Cell gnss_afe_analog_r5 (0) disconnected node: AFC4
+Cell gnss_afe_analog_r5 (0) disconnected node: AFC5
+Cell gnss_afe_analog_r5 (0) disconnected node: AFC6
+Cell gnss_afe_analog_r5 (0) disconnected node: AFC7
+Cell gnss_afe_analog_r5 (0) disconnected node: ICP2
+Cell gnss_afe_analog_r5 (0) disconnected node: BWK
+Cell gnss_afe_analog_r5 (0) disconnected node: BWN
+Cell gnss_afe_analog_r5 (0) disconnected node: TA0
+Cell gnss_afe_analog_r5 (0) disconnected node: TA1
+Cell gnss_afe_analog_r5 (0) disconnected node: TA2
+Cell gnss_afe_analog_r5 (0) disconnected node: AM0
+Cell gnss_afe_analog_r5 (0) disconnected node: AM1
+Cell gnss_afe_analog_r5 (0) disconnected node: AM2
+Cell gnss_afe_analog_r5 (0) disconnected node: AM3
+Cell gnss_afe_analog_r5 (0) disconnected node: I_SIGN
+Cell gnss_afe_analog_r5 (0) disconnected node: I_MAG
+Cell gnss_afe_analog_r5 (0) disconnected node: Q_SIGN
+Cell gnss_afe_analog_r5 (0) disconnected node: Q_MAG
+Cell gnss_afe_analog_r5 (0) disconnected node: CLKOUT
+Cell gnss_afe_analog_r5 (0) disconnected node: VC_HI
+Cell gnss_afe_analog_r5 (0) disconnected node: VC_LO
+Cell gnss_afe_analog_r5 (0) disconnected node: FBT
+Cell gnss_afe_analog_r5 (0) disconnected node: REFT
+Cell gnss_afe_analog_r5 (0) disconnected node: ATI
+Cell gnss_afe_analog_r5 (0) disconnected node: ATQ
+Cell gnss_afe_analog_r5 (0) disconnected node: AMUX
+Cell gnss_afe_analog_r5 (0) disconnected node: VBGT
+Cell gnss_afe_analog_r5 (0) disconnected node: IBIAS
+
+Subcircuit pins:
+Circuit 1: gnss_afe_analog_r5              |Circuit 2: gnss_afe_analog_r5              
+-------------------------------------------|-------------------------------------------
+VSS                                        |VSS                                        
+VDDA                                       |VDDA                                       
+VDDV                                       |VDDV                                       
+RFIN                                       |RFIN                                       
+REFIN                                      |REFIN                                      
+AFCOUT                                     |AFCOUT                                     
+VCTRL                                      |VCTRL                                      
+IG1A                                       |IG1A                                       
+IG1B                                       |IG1B                                       
+IG2A                                       |IG2A                                       
+IG2B                                       |IG2B                                       
+IG3A                                       |IG3A                                       
+IG3B                                       |IG3B                                       
+B0                                         |B0                                         
+B1                                         |B1                                         
+AFC0                                       |AFC0                                       
+AFC1                                       |AFC1                                       
+AFC2                                       |AFC2                                       
+AFC3                                       |AFC3                                       
+AFC4                                       |AFC4                                       
+AFC5                                       |AFC5                                       
+AFC6                                       |AFC6                                       
+AFC7                                       |AFC7                                       
+ICP2                                       |ICP2                                       
+BWK                                        |BWK                                        
+BWN                                        |BWN                                        
+TA0                                        |TA0                                        
+TA1                                        |TA1                                        
+TA2                                        |TA2                                        
+AM0                                        |AM0                                        
+AM1                                        |AM1                                        
+AM2                                        |AM2                                        
+AM3                                        |AM3                                        
+I_SIGN                                     |I_SIGN                                     
+I_MAG                                      |I_MAG                                      
+Q_SIGN                                     |Q_SIGN                                     
+Q_MAG                                      |Q_MAG                                      
+CLKOUT                                     |CLKOUT                                     
+VC_HI                                      |VC_HI                                      
+VC_LO                                      |VC_LO                                      
+FBT                                        |FBT                                        
+REFT                                       |REFT                                       
+ATI                                        |ATI                                        
+ATQ                                        |ATQ                                        
+AMUX                                       |AMUX                                       
+VBGT                                       |VBGT                                       
+IBIAS                                      |IBIAS                                      
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gnss_afe_analog_r5 and gnss_afe_analog_r5 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__or4_4 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__or4_4  |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__or4_4  
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+A3                                         |A3                                         
+A4                                         |A4                                         
+Z                                          |Z                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__or4_4 and gf180mcu_fd_sc_mcu7t5v0__or4_4 are equivalent.
+
+
+Subcircuit pins:
+Circuit 1: gf180mcu_ws_ip__logo            |Circuit 2: gf180mcu_ws_ip__logo            
+-------------------------------------------|-------------------------------------------
+(no pins)                                  |(no pins)                                  
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_ws_ip__logo and gf180mcu_ws_ip__logo are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__nand2_2 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__nand2_ |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__nand2_ 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__nand2_2 and gf180mcu_fd_sc_mcu7t5v0__nand2_2 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__aoi21_2 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__aoi21_ |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__aoi21_ 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+B                                          |B                                          
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__aoi21_2 and gf180mcu_fd_sc_mcu7t5v0__aoi21_2 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__and4_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__and4_1 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__and4_1 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+A3                                         |A3                                         
+A4                                         |A4                                         
+Z                                          |Z                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__and4_1 and gf180mcu_fd_sc_mcu7t5v0__and4_1 are equivalent.
+
+
+Subcircuit pins:
+Circuit 1: PROPPY                          |Circuit 2: PROPPY                          
+-------------------------------------------|-------------------------------------------
+(no pins)                                  |(no pins)                                  
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes PROPPY and PROPPY are equivalent.
+
+Cell ne555_core (0) disconnected node: ctrl
+Cell ne555_core (0) disconnected node: disch
+Cell ne555_core (0) disconnected node: out
+Cell ne555_core (0) disconnected node: reset
+Cell ne555_core (0) disconnected node: thresh
+Cell ne555_core (0) disconnected node: trig
+Cell ne555_core (0) disconnected node: vdd
+Cell ne555_core (0) disconnected node: vss
+
+Subcircuit pins:
+Circuit 1: ne555_core                      |Circuit 2: ne555_core                      
+-------------------------------------------|-------------------------------------------
+ctrl                                       |ctrl                                       
+disch                                      |disch                                      
+out                                        |out                                        
+reset                                      |reset                                      
+thresh                                     |thresh                                     
+trig                                       |trig                                       
+vdd                                        |vdd                                        
+vss                                        |vss                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes ne555_core and ne555_core are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__nor3_4 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__nor3_4 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__nor3_4 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+A3                                         |A3                                         
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__nor3_4 and gf180mcu_fd_sc_mcu7t5v0__nor3_4 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__aoi221_2 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__aoi221 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__aoi221 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+B1                                         |B1                                         
+B2                                         |B2                                         
+C                                          |C                                          
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__aoi221_2 and gf180mcu_fd_sc_mcu7t5v0__aoi221_2 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__xor3_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__xor3_1 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__xor3_1 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+A3                                         |A3                                         
+Z                                          |Z                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__xor3_1 and gf180mcu_fd_sc_mcu7t5v0__xor3_1 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__xnor3_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__xnor3_ |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__xnor3_ 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+A3                                         |A3                                         
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__xnor3_1 and gf180mcu_fd_sc_mcu7t5v0__xnor3_1 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__nor4_2 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__nor4_2 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__nor4_2 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+A3                                         |A3                                         
+A4                                         |A4                                         
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__nor4_2 and gf180mcu_fd_sc_mcu7t5v0__nor4_2 are equivalent.
+
+Cell teg7p_L9_open_short_gr_open (0) disconnected node: VSS
+Cell teg7p_L9_open_short_gr_open (0) disconnected node: L9_P1
+Cell teg7p_L9_open_short_gr_open (0) disconnected node: L9_P2
+
+Subcircuit pins:
+Circuit 1: teg7p_L9_open_short_gr_open     |Circuit 2: teg7p_L9_open_short_gr_open     
+-------------------------------------------|-------------------------------------------
+VSS                                        |VSS                                        
+L9_P1                                      |L9_P1                                      
+L9_P2                                      |L9_P2                                      
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes teg7p_L9_open_short_gr_open and teg7p_L9_open_short_gr_open are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__aoi22_2 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__aoi22_ |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__aoi22_ 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+B1                                         |B1                                         
+B2                                         |B2                                         
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__aoi22_2 and gf180mcu_fd_sc_mcu7t5v0__aoi22_2 are equivalent.
+
+Circuit 1 cell gf180mcu_fd_sc_mcu7t5v0__oai31_2 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__oai31_ |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__oai31_ 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+A3                                         |A3                                         
+B                                          |B                                          
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__oai31_2 and gf180mcu_fd_sc_mcu7t5v0__oai31_2 are equivalent.
+
+Cell chip_top (0) disconnected node: MA_KYUNGTAE:art_ma_kyungtae/(no pins)
+Cell chip_top (0) disconnected node: gf180mcu_ws_ip__shuttle_id:shuttle_id/(no pins)
+Cell chip_top (0) disconnected node: gf180mcu_ws_ip__project_id:project_id/(no pins)
+Cell chip_top (0) disconnected node: ISHI:art_ishi/(no pins)
+Cell chip_top (0) disconnected node: gf180mcu_ws_ip__qrcode_id:qrcode_id/(no pins)
+Cell chip_top (0) disconnected node: gf180mcu_ws_ip__marker:marker/(no pins)
+Cell chip_top (0) disconnected node: NORITSUNA:art_noritsuna/(no pins)
+Cell chip_top (0) disconnected node: gf180mcu_ws_ip__logo:wafer_space_logo/(no pins)
+Cell chip_top (0) disconnected node: PROPPY:art_proppy/(no pins)
+Cell chip_top (1) disconnected node: art_ishi/(no pins)
+Cell chip_top (1) disconnected node: art_ma_kyungtae/(no pins)
+Cell chip_top (1) disconnected node: art_noritsuna/(no pins)
+Cell chip_top (1) disconnected node: art_proppy/(no pins)
+Cell chip_top (1) disconnected node: marker/(no pins)
+Cell chip_top (1) disconnected node: project_id/(no pins)
+Cell chip_top (1) disconnected node: qrcode_id/(no pins)
+Cell chip_top (1) disconnected node: shuttle_id/(no pins)
+Cell chip_top (1) disconnected node: wafer_space_logo/(no pins)
+Class chip_top (0):  Merged 7613 parallel devices.
+Class chip_top (1):  Merged 7613 parallel devices.
+Cell chip_top (0) disconnected node: MA_KYUNGTAE:art_ma_kyungtae/(no pins)
+Cell chip_top (0) disconnected node: gf180mcu_ws_ip__shuttle_id:shuttle_id/(no pins)
+Cell chip_top (0) disconnected node: gf180mcu_ws_ip__project_id:project_id/(no pins)
+Cell chip_top (0) disconnected node: ISHI:art_ishi/(no pins)
+Cell chip_top (0) disconnected node: gf180mcu_ws_ip__qrcode_id:qrcode_id/(no pins)
+Cell chip_top (0) disconnected node: gf180mcu_ws_ip__marker:marker/(no pins)
+Cell chip_top (0) disconnected node: NORITSUNA:art_noritsuna/(no pins)
+Cell chip_top (0) disconnected node: gf180mcu_ws_ip__logo:wafer_space_logo/(no pins)
+Cell chip_top (0) disconnected node: PROPPY:art_proppy/(no pins)
+Cell chip_top (1) disconnected node: art_ishi/(no pins)
+Cell chip_top (1) disconnected node: art_ma_kyungtae/(no pins)
+Cell chip_top (1) disconnected node: art_noritsuna/(no pins)
+Cell chip_top (1) disconnected node: art_proppy/(no pins)
+Cell chip_top (1) disconnected node: marker/(no pins)
+Cell chip_top (1) disconnected node: project_id/(no pins)
+Cell chip_top (1) disconnected node: qrcode_id/(no pins)
+Cell chip_top (1) disconnected node: shuttle_id/(no pins)
+Cell chip_top (1) disconnected node: wafer_space_logo/(no pins)
+Subcircuit summary:
+Circuit 1: chip_top                        |Circuit 2: chip_top                        
+-------------------------------------------|-------------------------------------------
+gf180mcu_fd_sc_mcu7t5v0__fillcap_64 (3221- |gf180mcu_fd_sc_mcu7t5v0__fillcap_64 (3221- 
+gf180mcu_fd_sc_mcu7t5v0__fillcap_4 (3577-> |gf180mcu_fd_sc_mcu7t5v0__fillcap_4 (3577-> 
+gf180mcu_fd_sc_mcu7t5v0__fillcap_32 (420-> |gf180mcu_fd_sc_mcu7t5v0__fillcap_32 (420-> 
+gf180mcu_fd_sc_mcu7t5v0__buf_4 (154)       |gf180mcu_fd_sc_mcu7t5v0__buf_4 (154)       
+gf180mcu_fd_sc_mcu7t5v0__oai211_1 (4)      |gf180mcu_fd_sc_mcu7t5v0__oai211_1 (4)      
+gf180mcu_fd_sc_mcu7t5v0__nor3_1 (3)        |gf180mcu_fd_sc_mcu7t5v0__nor3_1 (3)        
+gf180mcu_fd_io__fill5 (16)                 |gf180mcu_fd_io__fill5 (16)                 
+gf180mcu_fd_io__fill1 (224)                |gf180mcu_fd_io__fill1 (224)                
+fill10_supplyVDD (11)                      |fill10_supplyVDD (11)                      
+gf180mcu_fd_sc_mcu7t5v0__fillcap_16 (163-> |gf180mcu_fd_sc_mcu7t5v0__fillcap_16 (163-> 
+gf180mcu_fd_sc_mcu7t5v0__buf_2 (168)       |gf180mcu_fd_sc_mcu7t5v0__buf_2 (168)       
+gf180mcu_fd_io__fill10 (328)               |gf180mcu_fd_io__fill10 (328)               
+gf180mcu_fd_sc_mcu7t5v0__buf_1 (447)       |gf180mcu_fd_sc_mcu7t5v0__buf_1 (447)       
+gf180mcu_fd_sc_mcu7t5v0__nor2_1 (20)       |gf180mcu_fd_sc_mcu7t5v0__nor2_1 (20)       
+gf180mcu_fd_sc_mcu7t5v0__fillcap_8 (237->1 |gf180mcu_fd_sc_mcu7t5v0__fillcap_8 (237->1 
+gf180mcu_fd_sc_mcu7t5v0__clkbuf_16 (22)    |gf180mcu_fd_sc_mcu7t5v0__clkbuf_16 (22)    
+gf180mcu_fd_sc_mcu7t5v0__clkbuf_1 (91)     |gf180mcu_fd_sc_mcu7t5v0__clkbuf_1 (91)     
+gf180mcu_fd_sc_mcu7t5v0__buf_3 (6)         |gf180mcu_fd_sc_mcu7t5v0__buf_3 (6)         
+gf180mcu_fd_sc_mcu7t5v0__dffsnq_2 (1)      |gf180mcu_fd_sc_mcu7t5v0__dffsnq_2 (1)      
+gf180mcu_fd_sc_mcu7t5v0__dffsnq_1 (5)      |gf180mcu_fd_sc_mcu7t5v0__dffsnq_1 (5)      
+gf180mcu_fd_sc_mcu7t5v0__aoi21_1 (13)      |gf180mcu_fd_sc_mcu7t5v0__aoi21_1 (13)      
+gf180mcu_fd_sc_mcu7t5v0__aoi21_4 (10)      |gf180mcu_fd_sc_mcu7t5v0__aoi21_4 (10)      
+gf180mcu_fd_sc_mcu7t5v0__dffrnq_1 (99)     |gf180mcu_fd_sc_mcu7t5v0__dffrnq_1 (99)     
+gf180mcu_fd_sc_mcu7t5v0__mux2_2 (38)       |gf180mcu_fd_sc_mcu7t5v0__mux2_2 (38)       
+gf180mcu_fd_sc_mcu7t5v0__xor2_2 (4)        |gf180mcu_fd_sc_mcu7t5v0__xor2_2 (4)        
+gf180mcu_fd_sc_mcu7t5v0__clkinv_1 (16)     |gf180mcu_fd_sc_mcu7t5v0__clkinv_1 (16)     
+gf180mcu_fd_sc_mcu7t5v0__nand2_1 (26)      |gf180mcu_fd_sc_mcu7t5v0__nand2_1 (26)      
+fill10_supplyDVDD (11)                     |fill10_supplyDVDD (11)                     
+gf180mcu_fd_sc_mcu7t5v0__nor4_1 (8)        |gf180mcu_fd_sc_mcu7t5v0__nor4_1 (8)        
+gf180mcu_fd_sc_mcu7t5v0__clkbuf_3 (1)      |gf180mcu_fd_sc_mcu7t5v0__clkbuf_3 (1)      
+gf180mcu_fd_sc_mcu7t5v0__dffrnq_2 (9)      |gf180mcu_fd_sc_mcu7t5v0__dffrnq_2 (9)      
+gf180mcu_fd_sc_mcu7t5v0__aoi22_1 (3)       |gf180mcu_fd_sc_mcu7t5v0__aoi22_1 (3)       
+gf180mcu_fd_sc_mcu7t5v0__tieh (18)         |gf180mcu_fd_sc_mcu7t5v0__tieh (18)         
+gf180mcu_fd_io__dvdd (4)                   |gf180mcu_fd_io__dvdd (4)                   
+gf180mcu_fd_sc_mcu7t5v0__nand4_2 (3)       |gf180mcu_fd_sc_mcu7t5v0__nand4_2 (3)       
+gf180mcu_fd_sc_mcu7t5v0__mux4_1 (5)        |gf180mcu_fd_sc_mcu7t5v0__mux4_1 (5)        
+gf180mcu_fd_sc_mcu7t5v0__oai221_4 (1)      |gf180mcu_fd_sc_mcu7t5v0__oai221_4 (1)      
+fill10_noVDD (21)                          |fill10_noVDD (21)                          
+gf180mcu_fd_sc_mcu7t5v0__nor2_2 (15)       |gf180mcu_fd_sc_mcu7t5v0__nor2_2 (15)       
+gf180mcu_fd_sc_mcu7t5v0__aoi221_1 (1)      |gf180mcu_fd_sc_mcu7t5v0__aoi221_1 (1)      
+gf180mcu_fd_sc_mcu7t5v0__xor2_1 (10)       |gf180mcu_fd_sc_mcu7t5v0__xor2_1 (10)       
+gf180mcu_fd_sc_mcu7t5v0__clkbuf_8 (10)     |gf180mcu_fd_sc_mcu7t5v0__clkbuf_8 (10)     
+gf180mcu_fd_sc_mcu7t5v0__buf_8 (2)         |gf180mcu_fd_sc_mcu7t5v0__buf_8 (2)         
+gf180mcu_fd_sc_mcu7t5v0__or3_2 (6)         |gf180mcu_fd_sc_mcu7t5v0__or3_2 (6)         
+gf180mcu_fd_sc_mcu7t5v0__dffnrnq_1 (5)     |gf180mcu_fd_sc_mcu7t5v0__dffnrnq_1 (5)     
+gf180mcu_fd_sc_mcu7t5v0__inv_1 (11)        |gf180mcu_fd_sc_mcu7t5v0__inv_1 (11)        
+gf180mcu_fd_sc_mcu7t5v0__oai31_4 (2)       |gf180mcu_fd_sc_mcu7t5v0__oai31_4 (2)       
+gf180mcu_fd_sc_mcu7t5v0__nand4_1 (5)       |gf180mcu_fd_sc_mcu7t5v0__nand4_1 (5)       
+gf180mcu_fd_sc_mcu7t5v0__nand3_1 (10)      |gf180mcu_fd_sc_mcu7t5v0__nand3_1 (10)      
+gf180mcu_fd_sc_mcu7t5v0__clkbuf_2 (8)      |gf180mcu_fd_sc_mcu7t5v0__clkbuf_2 (8)      
+gf180mcu_fd_sc_mcu7t5v0__oai21_1 (9)       |gf180mcu_fd_sc_mcu7t5v0__oai21_1 (9)       
+gf180mcu_fd_sc_mcu7t5v0__or3_1 (1)         |gf180mcu_fd_sc_mcu7t5v0__or3_1 (1)         
+gf180mcu_fd_sc_mcu7t5v0__and3_1 (4)        |gf180mcu_fd_sc_mcu7t5v0__and3_1 (4)        
+gf180mcu_fd_sc_mcu7t5v0__inv_8 (6)         |gf180mcu_fd_sc_mcu7t5v0__inv_8 (6)         
+gf180mcu_fd_sc_mcu7t5v0__aoi211_1 (3)      |gf180mcu_fd_sc_mcu7t5v0__aoi211_1 (3)      
+gf180mcu_fd_io__dvss (8)                   |gf180mcu_fd_io__dvss (8)                   
+MA_KYUNGTAE (1)                            |MA_KYUNGTAE (1)                            
+gf180mcu_fd_io__fillnc (20)                |gf180mcu_fd_io__fillnc (20)                
+gf180mcu_fd_io__cor (4)                    |gf180mcu_fd_io__cor (4)                    
+gf180mcu_fd_io__in_c (14)                  |gf180mcu_fd_io__in_c (14)                  
+gf180mcu_fd_sc_mcu7t5v0__nor3_2 (5)        |gf180mcu_fd_sc_mcu7t5v0__nor3_2 (5)        
+gf180mcu_fd_sc_mcu7t5v0__tiel (37)         |gf180mcu_fd_sc_mcu7t5v0__tiel (37)         
+gf180mcu_fd_sc_mcu7t5v0__clkinv_8 (3)      |gf180mcu_fd_sc_mcu7t5v0__clkinv_8 (3)      
+gf180mcu_fd_sc_mcu7t5v0__or2_1 (4)         |gf180mcu_fd_sc_mcu7t5v0__or2_1 (4)         
+gf180mcu_ws_ip__shuttle_id (1)             |gf180mcu_ws_ip__shuttle_id (1)             
+gf180mcu_fd_sc_mcu7t5v0__and2_1 (3)        |gf180mcu_fd_sc_mcu7t5v0__and2_1 (3)        
+gf180mcu_fd_sc_mcu7t5v0__clkinv_2 (3)      |gf180mcu_fd_sc_mcu7t5v0__clkinv_2 (3)      
+gf180mcu_fd_io__in_s (2)                   |gf180mcu_fd_io__in_s (2)                   
+gf180mcu_fd_sc_mcu7t5v0__xnor2_1 (4)       |gf180mcu_fd_sc_mcu7t5v0__xnor2_1 (4)       
+gf180mcu_fd_io__asig_5p0 (17)              |gf180mcu_fd_io__asig_5p0 (17)              
+gf180mcu_fd_sc_mcu7t5v0__oai21_4 (4)       |gf180mcu_fd_sc_mcu7t5v0__oai21_4 (4)       
+gf180mcu_fd_sc_mcu7t5v0__nand3_4 (2)       |gf180mcu_fd_sc_mcu7t5v0__nand3_4 (2)       
+gf180mcu_fd_sc_mcu7t5v0__clkbuf_4 (2)      |gf180mcu_fd_sc_mcu7t5v0__clkbuf_4 (2)      
+gf180mcu_gnss_io__afe_w (1)                |gf180mcu_gnss_io__afe_w (1)                
+pad_noEMC (3)                              |pad_noEMC (3)                              
+gf180mcu_ws_ip__project_id (1)             |gf180mcu_ws_ip__project_id (1)             
+gf180mcu_fd_sc_mcu7t5v0__or2_2 (2)         |gf180mcu_fd_sc_mcu7t5v0__or2_2 (2)         
+megabytebeat_macro (1)                     |megabytebeat_macro (1)                     
+gf180mcu_fd_sc_mcu7t5v0__dffnq_1 (2)       |gf180mcu_fd_sc_mcu7t5v0__dffnq_1 (2)       
+gf180mcu_fd_sc_mcu7t5v0__oai21_2 (3)       |gf180mcu_fd_sc_mcu7t5v0__oai21_2 (3)       
+ISHI (1)                                   |ISHI (1)                                   
+gf180mcu_fd_sc_mcu7t5v0__or3_4 (2)         |gf180mcu_fd_sc_mcu7t5v0__or3_4 (2)         
+gf180mcu_gnss_io__vddx (8)                 |gf180mcu_gnss_io__vddx (8)                 
+gf180mcu_ws_ip__qrcode_id (1)              |gf180mcu_ws_ip__qrcode_id (1)              
+gf180mcu_fd_io__bi_24t (8)                 |gf180mcu_fd_io__bi_24t (8)                 
+gf180mcu_ws_ip__marker (1)                 |gf180mcu_ws_ip__marker (1)                 
+gf180mcu_fd_sc_mcu7t5v0__or2_4 (1)         |gf180mcu_fd_sc_mcu7t5v0__or2_4 (1)         
+NORITSUNA (1)                              |NORITSUNA (1)                              
+gnss_afe_analog_r5 (1)                     |gnss_afe_analog_r5 (1)                     
+gf180mcu_fd_sc_mcu7t5v0__or4_4 (3)         |gf180mcu_fd_sc_mcu7t5v0__or4_4 (3)         
+gf180mcu_ws_ip__logo (1)                   |gf180mcu_ws_ip__logo (1)                   
+gf180mcu_fd_sc_mcu7t5v0__nand2_2 (3)       |gf180mcu_fd_sc_mcu7t5v0__nand2_2 (3)       
+gf180mcu_fd_sc_mcu7t5v0__aoi21_2 (2)       |gf180mcu_fd_sc_mcu7t5v0__aoi21_2 (2)       
+gf180mcu_fd_sc_mcu7t5v0__and4_1 (1)        |gf180mcu_fd_sc_mcu7t5v0__and4_1 (1)        
+PROPPY (1)                                 |PROPPY (1)                                 
+ne555_core (1)                             |ne555_core (1)                             
+gf180mcu_fd_sc_mcu7t5v0__nor3_4 (2)        |gf180mcu_fd_sc_mcu7t5v0__nor3_4 (2)        
+gf180mcu_fd_sc_mcu7t5v0__aoi221_2 (1)      |gf180mcu_fd_sc_mcu7t5v0__aoi221_2 (1)      
+gf180mcu_fd_sc_mcu7t5v0__xor3_1 (1)        |gf180mcu_fd_sc_mcu7t5v0__xor3_1 (1)        
+gf180mcu_fd_sc_mcu7t5v0__xnor3_1 (1)       |gf180mcu_fd_sc_mcu7t5v0__xnor3_1 (1)       
+gf180mcu_fd_sc_mcu7t5v0__nor4_2 (1)        |gf180mcu_fd_sc_mcu7t5v0__nor4_2 (1)        
+teg7p_L9_open_short_gr_open (1)            |teg7p_L9_open_short_gr_open (1)            
+gf180mcu_fd_sc_mcu7t5v0__aoi22_2 (1)       |gf180mcu_fd_sc_mcu7t5v0__aoi22_2 (1)       
+gf180mcu_fd_sc_mcu7t5v0__oai31_2 (1)       |gf180mcu_fd_sc_mcu7t5v0__oai31_2 (1)       
+Number of devices: 2095                    |Number of devices: 2095                    
+Number of nets: 1482                       |Number of nets: 1482                       
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Resolving symmetries by net name.
+Netlists match with 29 symmetries.
+
+Subcircuit pins:
+Circuit 1: chip_top                        |Circuit 2: chip_top                        
+-------------------------------------------|-------------------------------------------
+bb_clk_PAD                                 |bb_clk_PAD                                 
+bb_adc_en_PAD                              |bb_adc_en_PAD                              
+bb_t_reset_PAD                             |bb_t_reset_PAD                             
+bb_grain_up_PAD                            |bb_grain_up_PAD                            
+bb_step_mode_PAD                           |bb_step_mode_PAD                           
+bb_ena_PAD                                 |bb_ena_PAD                                 
+bb_track_up_PAD                            |bb_track_up_PAD                            
+bb_needle_en_PAD                           |bb_needle_en_PAD                           
+bb_step_in_PAD                             |bb_step_in_PAD                             
+bb_rst_n_PAD                               |bb_rst_n_PAD                               
+bb_track_down_PAD                          |bb_track_down_PAD                          
+bb_grain_down_PAD                          |bb_grain_down_PAD                          
+bidir_PAD[4]                               |bidir_PAD[4]                               
+bidir_PAD[1]                               |bidir_PAD[1]                               
+bidir_PAD[0]                               |bidir_PAD[0]                               
+bidir_PAD[2]                               |bidir_PAD[2]                               
+bidir_PAD[3]                               |bidir_PAD[3]                               
+bidir_PAD[5]                               |bidir_PAD[5]                               
+bidir_PAD[6]                               |bidir_PAD[6]                               
+bidir_PAD[7]                               |bidir_PAD[7]                               
+clk_PAD                                    |clk_PAD                                    
+input_PAD[1]                               |input_PAD[1]                               
+input_PAD[0]                               |input_PAD[0]                               
+rst_n_PAD                                  |rst_n_PAD                                  
+VDD_555                                    |VDD_555                                    
+VDD_BB                                     |VDD_BB                                     
+rf_PAD                                     |rf_PAD                                     
+analog_PAD[0]                              |analog_PAD[0]                              
+analog_PAD[1]                              |analog_PAD[1]                              
+analog_PAD[2]                              |analog_PAD[2]                              
+bb_ua_PAD[0]                               |bb_ua_PAD[0]                               
+bb_ua_PAD[1]                               |bb_ua_PAD[1]                               
+bb_ua_PAD[2]                               |bb_ua_PAD[2]                               
+bb_ua_PAD[3]                               |bb_ua_PAD[3]                               
+bb_ua_PAD[4]                               |bb_ua_PAD[4]                               
+bb_ua_PAD[5]                               |bb_ua_PAD[5]                               
+analog_PAD[3]                              |analog_PAD[3]                              
+analog_PAD[4]                              |analog_PAD[4]                              
+analog_PAD[5]                              |analog_PAD[5]                              
+analog_PAD[6]                              |analog_PAD[6]                              
+analog_PAD[7]                              |analog_PAD[7]                              
+ind_vss_PAD                                |ind_vss_PAD                                
+ind_p1_PAD                                 |ind_p1_PAD                                 
+ind_p2_PAD                                 |ind_p2_PAD                                 
+n555_sig_PAD[5]                            |n555_sig_PAD[5]                            
+n555_sig_PAD[3]                            |n555_sig_PAD[3]                            
+n555_sig_PAD[1]                            |n555_sig_PAD[1]                            
+n555_sig_PAD[0]                            |n555_sig_PAD[0]                            
+n555_sig_PAD[4]                            |n555_sig_PAD[4]                            
+n555_sig_PAD[2]                            |n555_sig_PAD[2]                            
+VSS                                        |VSS                                        
+VDD                                        |VDD                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes chip_top and chip_top are equivalent.
+
+The following subcircuits were treated as black boxes,
+and their contents were not compared:
+  Circuit (1): gf180mcu_fd_io__asig_5p0 gf180mcu_fd_io__fill10 gf180mcu_fd_io__dvdd gf180mcu_fd_io__dvss gf180mcu_fd_io__fill5 gf180mcu_fd_sc_mcu7t5v0__fillcap_64 gf180mcu_fd_sc_mcu7t5v0__fillcap_4 gf180mcu_fd_sc_mcu7t5v0__fillcap_32 gf180mcu_fd_sc_mcu7t5v0__buf_4 gf180mcu_fd_sc_mcu7t5v0__oai211_1 gf180mcu_fd_sc_mcu7t5v0__nor3_1 gf180mcu_fd_sc_mcu7t5v0__fillcap_16 gf180mcu_fd_sc_mcu7t5v0__buf_2 gf180mcu_fd_sc_mcu7t5v0__buf_1 gf180mcu_fd_sc_mcu7t5v0__nor2_1 gf180mcu_fd_sc_mcu7t5v0__fillcap_8 gf180mcu_fd_sc_mcu7t5v0__clkbuf_16 gf180mcu_fd_sc_mcu7t5v0__clkbuf_1 gf180mcu_fd_sc_mcu7t5v0__buf_3 gf180mcu_fd_sc_mcu7t5v0__dffsnq_2 gf180mcu_fd_sc_mcu7t5v0__dffsnq_1 gf180mcu_fd_sc_mcu7t5v0__aoi21_1 gf180mcu_fd_sc_mcu7t5v0__aoi21_4 gf180mcu_fd_sc_mcu7t5v0__dffrnq_1 gf180mcu_fd_sc_mcu7t5v0__mux2_2 gf180mcu_fd_sc_mcu7t5v0__xor2_2 gf180mcu_fd_sc_mcu7t5v0__clkinv_1 gf180mcu_fd_sc_mcu7t5v0__nand2_1 gf180mcu_fd_sc_mcu7t5v0__nor4_1 gf180mcu_fd_sc_mcu7t5v0__clkbuf_3 gf180mcu_fd_sc_mcu7t5v0__dffrnq_2 gf180mcu_fd_sc_mcu7t5v0__aoi22_1 gf180mcu_fd_sc_mcu7t5v0__tieh gf180mcu_fd_sc_mcu7t5v0__nand4_2 gf180mcu_fd_sc_mcu7t5v0__mux4_1 gf180mcu_fd_sc_mcu7t5v0__oai221_4 gf180mcu_fd_sc_mcu7t5v0__nor2_2 gf180mcu_fd_sc_mcu7t5v0__aoi221_1 gf180mcu_fd_sc_mcu7t5v0__xor2_1 gf180mcu_fd_sc_mcu7t5v0__clkbuf_8 gf180mcu_fd_sc_mcu7t5v0__buf_8 gf180mcu_fd_sc_mcu7t5v0__or3_2 gf180mcu_fd_sc_mcu7t5v0__dffnrnq_1 gf180mcu_fd_sc_mcu7t5v0__inv_1 gf180mcu_fd_sc_mcu7t5v0__oai31_4 gf180mcu_fd_sc_mcu7t5v0__nand4_1 gf180mcu_fd_sc_mcu7t5v0__nand3_1 gf180mcu_fd_sc_mcu7t5v0__clkbuf_2 gf180mcu_fd_sc_mcu7t5v0__oai21_1 gf180mcu_fd_sc_mcu7t5v0__or3_1 gf180mcu_fd_sc_mcu7t5v0__and3_1 gf180mcu_fd_sc_mcu7t5v0__inv_8 gf180mcu_fd_sc_mcu7t5v0__aoi211_1 gf180mcu_fd_io__cor gf180mcu_fd_io__in_c gf180mcu_fd_sc_mcu7t5v0__nor3_2 gf180mcu_fd_sc_mcu7t5v0__tiel gf180mcu_fd_sc_mcu7t5v0__clkinv_8 gf180mcu_fd_sc_mcu7t5v0__or2_1 gf180mcu_fd_sc_mcu7t5v0__and2_1 gf180mcu_fd_sc_mcu7t5v0__clkinv_2 gf180mcu_fd_io__in_s gf180mcu_fd_sc_mcu7t5v0__xnor2_1 gf180mcu_fd_sc_mcu7t5v0__oai21_4 gf180mcu_fd_sc_mcu7t5v0__nand3_4 gf180mcu_fd_sc_mcu7t5v0__clkbuf_4 gf180mcu_gnss_io__afe_w gf180mcu_fd_sc_mcu7t5v0__or2_2 gf180mcu_fd_sc_mcu7t5v0__dffnq_1 gf180mcu_fd_sc_mcu7t5v0__oai21_2 gf180mcu_fd_sc_mcu7t5v0__or3_4 gf180mcu_gnss_io__vddx gf180mcu_fd_io__bi_24t gf180mcu_fd_sc_mcu7t5v0__or2_4 gf180mcu_fd_sc_mcu7t5v0__or4_4 gf180mcu_fd_sc_mcu7t5v0__nand2_2 gf180mcu_fd_sc_mcu7t5v0__aoi21_2 gf180mcu_fd_sc_mcu7t5v0__and4_1 gf180mcu_fd_sc_mcu7t5v0__nor3_4 gf180mcu_fd_sc_mcu7t5v0__aoi221_2 gf180mcu_fd_sc_mcu7t5v0__xor3_1 gf180mcu_fd_sc_mcu7t5v0__xnor3_1 gf180mcu_fd_sc_mcu7t5v0__nor4_2 gf180mcu_fd_sc_mcu7t5v0__aoi22_2 gf180mcu_fd_sc_mcu7t5v0__oai31_2
+
+Final result: Circuits match uniquely.
+.

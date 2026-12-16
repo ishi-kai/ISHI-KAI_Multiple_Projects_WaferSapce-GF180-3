@@ -1,0 +1,73 @@
+pad_num,side,x_um,y_um,instance,cell,project,signal,vdd_domain,notes
+1,S,482.5,58.0,clk_pad,gf180mcu_fd_io__in_s,GNSS_r5c,SCLK,VDD,
+2,S,611.5,58.0,inputs[1].pad,gf180mcu_fd_io__in_c,GNSS_r5c,CS_N,VDD,
+3,S,740.5,58.0,inputs[0].pad,gf180mcu_fd_io__in_c,GNSS_r5c,SDI,VDD,
+4,S,869.5,58.0,bidir[5].pad,gf180mcu_fd_io__bi_24t,GNSS_r5c,SDO,VDD,
+5,S,998.5,58.0,gnss_dvss_s5,gf180mcu_fd_io__dvss,GNSS_r5c,VSS,VDD,COB GND position
+6,S,1127.5,58.0,cobvdd[2].pad,gf180mcu_gnss_io__vddx,COB_NC,COB_VDD (cut off x2),ISOL,COB supply position; cut off by fill10_noVDD on both sides
+7,S,1256.5,58.0,tpad[1].pad,gf180mcu_fd_io__asig_5p0,GNSS_r5c,ATQ (test),VDD,
+8,S,1385.5,58.0,rst_n_pad,gf180mcu_fd_io__in_c,GNSS_r5c,RST_N,VDD,
+9,S,1514.5,58.0,bidir[6].pad,gf180mcu_fd_io__bi_24t,GNSS_r5c,REFCK_T (test clock),VDD,
+10,S,1643.5,58.0,bidir[7].pad,gf180mcu_fd_io__bi_24t,GNSS_r5c,FB_T (test clock),VDD,
+11,S,1772.5,58.0,bidir[4].pad,gf180mcu_fd_io__bi_24t,GNSS_r5c,CLKOUT,VDD,
+12,S,1901.5,58.0,tpad[0].pad,gf180mcu_fd_io__asig_5p0,GNSS_r5c,ATI (test),VDD,
+13,S,2030.5,58.0,bidir[0].pad,gf180mcu_fd_io__bi_24t,GNSS_r5c,I_SIGN,VDD,
+14,S,2159.5,58.0,bidir[1].pad,gf180mcu_fd_io__bi_24t,GNSS_r5c,I_MAG,VDD,
+15,S,2288.5,58.0,bidir[2].pad,gf180mcu_fd_io__bi_24t,GNSS_r5c,Q_SIGN,VDD,
+16,S,2417.5,58.0,bidir[3].pad,gf180mcu_fd_io__bi_24t,GNSS_r5c,Q_MAG,VDD,brk_s_gb above (GNSS | VDD_BB)
+17,S,2546.5,58.0,bb_ua[5].pad,gf180mcu_fd_io__asig_5p0,megabytebeat,ua[5] (audio DAC out),VDD_BB,
+18,S,2675.5,58.0,bb_ua[4].pad,gf180mcu_fd_io__asig_5p0,megabytebeat,ua[4] (track needle),VDD_BB,
+19,S,2804.5,58.0,bb_dvss_s,gf180mcu_fd_io__dvss,megabytebeat,VSS,VDD_BB,COB GND position; megabytebeat VSS feeder
+20,S,2933.5,58.0,cobvdd[3].pad,gf180mcu_gnss_io__vddx,COB_NC,COB_VDD (cut off x2),ISOL,COB supply position; cut off by fill10_noVDD on both sides
+21,S,3062.5,58.0,bb_ua[3].pad,gf180mcu_fd_io__asig_5p0,megabytebeat,ua[3] (CV d),VDD_BB,
+22,S,3191.5,58.0,bb_ua[2].pad,gf180mcu_fd_io__asig_5p0,megabytebeat,ua[2] (CV c),VDD_BB,
+23,S,3320.5,58.0,bb_ua[1].pad,gf180mcu_fd_io__asig_5p0,megabytebeat,ua[1] (CV b),VDD_BB,
+24,S,3449.5,58.0,bb_ua[0].pad,gf180mcu_fd_io__asig_5p0,megabytebeat,ua[0] (CV a),VDD_BB,
+25,E,3874.0,490.0,bb_dvss_e1,gf180mcu_fd_io__dvss,megabytebeat,VSS,VDD_BB,COB GND position
+26,E,3874.0,631.0,cobvdd[4].pad,gf180mcu_gnss_io__vddx,COB_NC,COB_VDD (cut off x2),ISOL,COB supply position; cut off by fill10_noVDD on both sides
+27,E,3874.0,772.0,bb_dvdd_pad,gf180mcu_fd_io__dvdd,megabytebeat,VDD_BB (5.0 V),VDD_BB,megabytebeat supply
+28,E,3874.0,913.0,bb_step_mode_pad,gf180mcu_fd_io__in_c,megabytebeat,step_mode,VDD_BB,PD=vdd_bb_hi_s
+29,E,3874.0,1054.0,bb_t_reset_pad,gf180mcu_fd_io__in_c,megabytebeat,t_reset,VDD_BB,PD=vdd_bb_hi_s
+30,E,3874.0,1195.0,bb_grain_up_pad,gf180mcu_fd_io__in_c,megabytebeat,grain_up,VDD_BB,PD=vdd_bb_hi_s
+31,E,3874.0,1336.0,bb_grain_down_pad,gf180mcu_fd_io__in_c,megabytebeat,grain_down,VDD_BB,PD=vdd_bb_hi_s
+32,E,3874.0,1477.0,bb_adc_en_pad,gf180mcu_fd_io__in_c,megabytebeat,adc_en,VDD_BB,PD=vdd_bb_hi_s
+33,E,3874.0,1618.0,bb_needle_en_pad,gf180mcu_fd_io__in_c,megabytebeat,needle_en,VDD_BB,PD=vdd_bb_hi_s
+34,E,3874.0,1759.0,bb_track_up_pad,gf180mcu_fd_io__in_c,megabytebeat,track_up,VDD_BB,PD=vdd_bb_hi_s
+35,E,3874.0,1900.0,bb_dvss_e11,gf180mcu_fd_io__dvss,megabytebeat,VSS,VDD_BB,COB GND position
+36,E,3874.0,2041.0,cobvdd[5].pad,gf180mcu_gnss_io__vddx,COB_NC,COB_VDD (cut off x2),ISOL,COB supply position; cut off by fill10_noVDD on both sides
+37,N,3449.5,2473.0,bb_track_down_pad,gf180mcu_fd_io__in_c,megabytebeat,track_down,VDD_BB,PD=vdd_bb_hi_s
+38,N,3320.5,2473.0,bb_dvss_n23,gf180mcu_fd_io__dvss,megabytebeat,VSS,VDD_BB,
+39,N,3191.5,2473.0,ind_p2_pad,pad_noEMC,Inductor_TEG,L9_P2,NO_ESD,ESD-free pad_noEMC
+40,N,3062.5,2473.0,ind_p1_pad,pad_noEMC,Inductor_TEG,L9_P1,NO_ESD,ESD-free pad_noEMC
+41,N,2933.5,2473.0,cobvdd[7].pad,gf180mcu_gnss_io__vddx,COB_NC,COB_VDD (cut off x2),ISOL,COB supply position; cut off by fill10_noVDD on both sides
+42,N,2804.5,2473.0,ind_vss_pad,pad_noEMC,Inductor_TEG,TEG VSS (L9 guard ring),NO_ESD,COB GND position; ESD-free pad_noEMC
+43,N,2675.5,2473.0,bb_step_in_pad,gf180mcu_fd_io__in_c,megabytebeat,step_in,VDD_BB,PD=vdd_bb_hi_s
+44,N,2546.5,2473.0,bb_ena_pad,gf180mcu_fd_io__in_c,megabytebeat,ena,VDD_BB,PD=vdd_bb_hi_s
+45,N,2417.5,2473.0,bb_rst_n_pad,gf180mcu_fd_io__in_c,megabytebeat,rst_n,VDD_BB,PD=vdd_bb_hi_s
+46,N,2288.5,2473.0,bb_clk_pad,gf180mcu_fd_io__in_s,megabytebeat,clk (8 MHz),VDD_BB,Schmitt input; PD=vdd_bb_hi_s
+47,N,2159.5,2473.0,tpad[2].pad,gf180mcu_fd_io__asig_5p0,GNSS_r5c,AMUX (test),VDD,own GNSS ring piece; brk_n_gb above
+48,N,2030.5,2473.0,n555_sig[0].pad,gf180mcu_fd_io__asig_5p0,NE555,RESET (active HIGH),VDD_555,NE555 pin 4; brk_n_5g above
+49,N,1901.5,2473.0,n555_sig[1].pad,gf180mcu_fd_io__asig_5p0,NE555,OUT,VDD_555,NE555 pin 3
+50,N,1772.5,2473.0,n555_sig[2].pad,gf180mcu_fd_io__asig_5p0,NE555,TRIG,VDD_555,NE555 pin 2
+51,N,1643.5,2473.0,n555_sig[3].pad,gf180mcu_fd_io__asig_5p0,NE555,DISCH,VDD_555,NE555 pin 7
+52,N,1514.5,2473.0,n555_sig[4].pad,gf180mcu_fd_io__asig_5p0,NE555,THRESH,VDD_555,NE555 pin 6
+53,N,1385.5,2473.0,n555_sig[5].pad,gf180mcu_fd_io__asig_5p0,NE555,CTRL,VDD_555,NE555 pin 5
+54,N,1256.5,2473.0,n555_dvdd_pad,gf180mcu_fd_io__dvdd,NE555,"VDD_555 (VCC, 3.3 V)",VDD_555,NE555 pin 8
+55,N,1127.5,2473.0,cobvdd[6].pad,gf180mcu_gnss_io__vddx,COB_NC,COB_VDD (cut off x2),ISOL,COB supply position; cut off by fill10_noVDD on both sides
+56,N,998.5,2473.0,gnss_dvss_n5,gf180mcu_fd_io__dvss,GNSS_r5c,VSS,VDD,COB GND position
+57,N,869.5,2473.0,tpad[4].pad,gf180mcu_fd_io__asig_5p0,GNSS_r5c,IBIAS (test),VDD,
+58,N,740.5,2473.0,tpad[3].pad,gf180mcu_fd_io__asig_5p0,GNSS_r5c,VBGT (test),VDD,
+59,N,611.5,2473.0,dvdd_pads[1].pad,gf180mcu_fd_io__dvdd,GNSS_r5c,VDD (GNSS digital 3.3 V),VDD,
+60,N,482.5,2473.0,dvdd_pads[0].pad,gf180mcu_fd_io__dvdd,GNSS_r5c,VDD (GNSS digital 3.3 V),VDD,
+61,W,58.0,2041.0,cobvdd[1].pad,gf180mcu_gnss_io__vddx,COB_NC,COB_VDD (cut off x2),ISOL,COB supply position; cut off by fill10_noVDD on both sides
+62,W,58.0,1900.0,gnss_dvss_w11,gf180mcu_fd_io__dvss,GNSS_r5c,VSS,VDD,COB GND position
+63,W,58.0,1759.0,afe_w_pad,gf180mcu_gnss_io__afe_w,GNSS_r5c,VSS (RF ground),VDDA,west analog block position 7
+64,W,58.0,1618.0,afe_w_pad,gf180mcu_gnss_io__afe_w,GNSS_r5c,RF (RFIN 50 ohm),VDDA,west analog block position 6
+65,W,58.0,1477.0,afe_w_pad,gf180mcu_gnss_io__afe_w,GNSS_r5c,VDDA,VDDA,west analog block position 5
+66,W,58.0,1336.0,afe_w_pad,gf180mcu_gnss_io__afe_w,GNSS_r5c,VCTRL (test),VDDV,west analog block position 4
+67,W,58.0,1195.0,afe_w_pad,gf180mcu_gnss_io__afe_w,GNSS_r5c,VSS (VCO ground),VDDV,west analog block position 3
+68,W,58.0,1054.0,afe_w_pad,gf180mcu_gnss_io__afe_w,GNSS_r5c,VDDV,VDDV,west analog block position 2
+69,W,58.0,913.0,afe_w_pad,gf180mcu_gnss_io__afe_w,GNSS_r5c,AFCOUT,VDDV,west analog block position 1
+70,W,58.0,772.0,afe_w_pad,gf180mcu_gnss_io__afe_w,GNSS_r5c,REFIN,VDDV,west analog block position 0
+71,W,58.0,631.0,cobvdd[0].pad,gf180mcu_gnss_io__vddx,COB_NC,COB_VDD (cut off x2),ISOL,COB supply position; cut off by fill10_noVDD on both sides
+72,W,58.0,490.0,gnss_dvss_w1,gf180mcu_fd_io__dvss,GNSS_r5c,VSS,VDD,COB GND position

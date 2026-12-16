@@ -1,0 +1,37 @@
+warning: ignoring untrusted flake configuration setting 'extra-substituters'.
+Pass '--accept-flake-config' to trust it
+warning: ignoring untrusted flake configuration setting 'extra-trusted-public-keys'.
+Pass '--accept-flake-config' to trust it
+Writing src/generated_defines.svh
+cd cocotb; GL=1 FINAL=final_r5_1x0p5_v4 PDK_ROOT=/home/noritsuna/pdk PDK=gf180mcuD SLOT=1x0p5 PAD=gf180mcu_fd_io SCL=gf180mcu_fd_sc_mcu7t5v0 SRAM=gf180mcu_fd_ip_sram python3 gnss_spi_r5_tb.py
+/home/noritsuna/pdk/ciel/gf180mcu/versions/354ca965b3ea7bc881dc849e27f00d1e1d7a2376/gf180mcuD/libs.ref/gf180mcu_fd_ip_sram/verilog/gf180mcu_fd_ip_sram__sram512x8m8wm1.v:132: warning: Choosing typ expression.
+/home/noritsuna/pdk/ciel/gf180mcu/versions/354ca965b3ea7bc881dc849e27f00d1e1d7a2376/gf180mcuD/libs.ref/gf180mcu_fd_ip_sram/verilog/gf180mcu_fd_ip_sram__sram512x8m8wm1.v:133: warning: Choosing typ expression.
+/home/noritsuna/pdk/ciel/gf180mcu/versions/354ca965b3ea7bc881dc849e27f00d1e1d7a2376/gf180mcuD/libs.ref/gf180mcu_fd_ip_sram/verilog/gf180mcu_fd_ip_sram__sram512x8m8wm1.v:134: warning: Choosing typ expression.
+/home/noritsuna/pdk/ciel/gf180mcu/versions/354ca965b3ea7bc881dc849e27f00d1e1d7a2376/gf180mcuD/libs.ref/gf180mcu_fd_ip_sram/verilog/gf180mcu_fd_ip_sram__sram512x8m8wm1.v:136: warning: Choosing typ expression.
+/home/noritsuna/pdk/ciel/gf180mcu/versions/354ca965b3ea7bc881dc849e27f00d1e1d7a2376/gf180mcuD/libs.ref/gf180mcu_fd_ip_sram/verilog/gf180mcu_fd_ip_sram__sram512x8m8wm1.v:137: warning: Choosing typ expression.
+/home/noritsuna/pdk/ciel/gf180mcu/versions/354ca965b3ea7bc881dc849e27f00d1e1d7a2376/gf180mcuD/libs.ref/gf180mcu_fd_ip_sram/verilog/gf180mcu_fd_ip_sram__sram512x8m8wm1.v:138: warning: Choosing typ expression.
+/home/noritsuna/pdk/ciel/gf180mcu/versions/354ca965b3ea7bc881dc849e27f00d1e1d7a2376/gf180mcuD/libs.ref/gf180mcu_fd_ip_sram/verilog/gf180mcu_fd_ip_sram__sram512x8m8wm1.v:139: warning: Choosing typ expression.
+/home/noritsuna/pdk/ciel/gf180mcu/versions/354ca965b3ea7bc881dc849e27f00d1e1d7a2376/gf180mcuD/libs.ref/gf180mcu_fd_ip_sram/verilog/gf180mcu_fd_ip_sram__sram512x8m8wm1.v:140: warning: Choosing typ expression.
+/home/noritsuna/pdk/ciel/gf180mcu/versions/354ca965b3ea7bc881dc849e27f00d1e1d7a2376/gf180mcuD/libs.ref/gf180mcu_fd_ip_sram/verilog/gf180mcu_fd_ip_sram__sram512x8m8wm1.v:142: warning: Choosing typ expression.
+/home/noritsuna/pdk/ciel/gf180mcu/versions/354ca965b3ea7bc881dc849e27f00d1e1d7a2376/gf180mcuD/libs.ref/gf180mcu_fd_ip_sram/verilog/gf180mcu_fd_ip_sram__sram512x8m8wm1.v:143: warning: Choosing typ expression.
+     -.--ns INFO     gpi                                ..mbed/gpi_embed.cpp:93   in _embed_init_python              Using Python 3.13.13 interpreter at /nix/store/xbg9hbh2d5nhi35q94xc55cvi51b2x28-devshell-dir/bin/python3
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:79   in gpi_print_registered_impl       VPI registered
+     0.00ns INFO     cocotb                             Running on Icarus Verilog version 13.0 (stable)
+     0.00ns INFO     cocotb                             Seeding Python random module with 1797384881
+     0.00ns INFO     cocotb                             Initialized cocotb v2.0.1 from /nix/store/567cm63ppvwxhwl448rbaicr21wv6qpf-python3-3.13.13-env/lib/python3.13/site-packages/cocotb
+     0.00ns INFO     cocotb.regression                  pytest not found, install it to enable better AssertionError messages
+     0.00ns INFO     cocotb                             Running tests
+     0.00ns INFO     cocotb.regression                  running gnss_spi_r5_tb.test_spi_r5 (1/1)
+   500.00ns WARNING  py.warnings                        /home/noritsuna/ISHI-KAI_MPW/rev5_hybrid_r5c_mproj_1x0p5/chip/cocotb/gnss_spi_r5_tb.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/home/noritsuna/ISHI-KAI_MPW/rev5_hybrid_r5c_mproj_1x0p5/chip/cocotb/../final_r5_1x0p5_v4/pnl/chip_top.pnl.v' mode='r' encoding='UTF-8'>
+                                                          t = open(PNL).read(); t = t[t.index(" gnss_afe_analog_r5 \\i_chip_core.i_afe "):]; t = t[:t.index(";")]
+   500.00ns WARNING  py.warnings                        /home/noritsuna/ISHI-KAI_MPW/rev5_hybrid_r5c_mproj_1x0p5/chip/cocotb/gnss_spi_r5_tb.py:37: DeprecationWarning: Use `handle[child_name]` syntax instead. If extended identifiers are needed simply add a '\' character before and after the name.
+                                                          return self.dut._id(n, extended=False)
+40375140.00ns INFO     cocotb.chip_top                    rev.5 SPI + BWK/BWN + AGC + VCO test PASSED (gate level)
+40375140.00ns INFO     cocotb.regression                  gnss_spi_r5_tb.test_spi_r5 passed
+40375140.00ns INFO     cocotb.regression                  **************************************************************************************
+                                                          ** TEST                          STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                          **************************************************************************************
+                                                          ** gnss_spi_r5_tb.test_spi_r5     PASS    40375140.00          16.90    2388418.02  **
+                                                          **************************************************************************************
+                                                          ** TESTS=1 PASS=1 FAIL=0 SKIP=0           40375140.00          16.91    2388162.20  **
+                                                          **************************************************************************************

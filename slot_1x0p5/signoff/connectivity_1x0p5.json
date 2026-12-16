@@ -1,0 +1,272 @@
+{
+ "groups": {
+  "VDD": {
+   "nets": [
+    105
+   ],
+   "pins": 26
+  },
+  "VDDA": {
+   "nets": [
+    5038
+   ],
+   "pins": 2
+  },
+  "VDDV": {
+   "nets": [
+    4928
+   ],
+   "pins": 2
+  },
+  "VDD_BB": {
+   "nets": [
+    155
+   ],
+   "pins": 26
+  },
+  "VDD_555": {
+   "nets": [
+    5134
+   ],
+   "pins": 6
+  },
+  "VSS": {
+   "nets": [
+    5
+   ],
+   "pins": 12
+  },
+  "TEG_VSS": {
+   "nets": [
+    5276
+   ],
+   "pins": 2
+  },
+  "RF": {
+   "nets": [
+    5066
+   ],
+   "pins": 2
+  },
+  "REFIN": {
+   "nets": [
+    4599
+   ],
+   "pins": 2
+  },
+  "AFCOUT": {
+   "nets": [
+    4923
+   ],
+   "pins": 2
+  },
+  "VCTRL": {
+   "nets": [
+    4644
+   ],
+   "pins": 2
+  },
+  "ATI": {
+   "nets": [
+    11
+   ],
+   "pins": 2
+  },
+  "ATQ": {
+   "nets": [
+    6
+   ],
+   "pins": 2
+  },
+  "AMUX": {
+   "nets": [
+    5108
+   ],
+   "pins": 2
+  },
+  "VBGT": {
+   "nets": [
+    5107
+   ],
+   "pins": 2
+  },
+  "IBIAS": {
+   "nets": [
+    5106
+   ],
+   "pins": 2
+  },
+  "L9_P1": {
+   "nets": [
+    5149
+   ],
+   "pins": 2
+  },
+  "L9_P2": {
+   "nets": [
+    5149
+   ],
+   "pins": 2
+  },
+  "ua[0]": {
+   "nets": [
+    22
+   ],
+   "pins": 2
+  },
+  "ua[1]": {
+   "nets": [
+    21
+   ],
+   "pins": 2
+  },
+  "ua[2]": {
+   "nets": [
+    20
+   ],
+   "pins": 2
+  },
+  "ua[3]": {
+   "nets": [
+    19
+   ],
+   "pins": 2
+  },
+  "ua[4]": {
+   "nets": [
+    17
+   ],
+   "pins": 2
+  },
+  "ua[5]": {
+   "nets": [
+    16
+   ],
+   "pins": 2
+  },
+  "n555_reset": {
+   "nets": [
+    5141
+   ],
+   "pins": 2
+  },
+  "n555_out": {
+   "nets": [
+    5140
+   ],
+   "pins": 2
+  },
+  "n555_trig": {
+   "nets": [
+    5139
+   ],
+   "pins": 2
+  },
+  "n555_disch": {
+   "nets": [
+    5138
+   ],
+   "pins": 2
+  },
+  "n555_thresh": {
+   "nets": [
+    5137
+   ],
+   "pins": 2
+  },
+  "n555_ctrl": {
+   "nets": [
+    5135
+   ],
+   "pins": 2
+  },
+  "bb_clk": {
+   "nets": [
+    5116
+   ],
+   "pins": 2
+  },
+  "bb_rst_n": {
+   "nets": [
+    5019
+   ],
+   "pins": 2
+  },
+  "bb_ena": {
+   "nets": [
+    5025
+   ],
+   "pins": 2
+  },
+  "bb_step_in": {
+   "nets": [
+    5018
+   ],
+   "pins": 2
+  },
+  "bb_step_mode": {
+   "nets": [
+    4933
+   ],
+   "pins": 2
+  },
+  "bb_t_reset": {
+   "nets": [
+    4964
+   ],
+   "pins": 2
+  },
+  "bb_grain_up": {
+   "nets": [
+    4988
+   ],
+   "pins": 2
+  },
+  "bb_grain_down": {
+   "nets": [
+    5044
+   ],
+   "pins": 2
+  },
+  "bb_adc_en": {
+   "nets": [
+    5061
+   ],
+   "pins": 2
+  },
+  "bb_needle_en": {
+   "nets": [
+    5015
+   ],
+   "pins": 2
+  },
+  "bb_track_up": {
+   "nets": [
+    5064
+   ],
+   "pins": 2
+  },
+  "bb_track_down": {
+   "nets": [
+    5012
+   ],
+   "pins": 2
+  },
+  "bb_vdd_hi_s": {
+   "nets": [
+    4925
+   ],
+   "pins": 13
+  },
+  "bb_vss_lo_s": {
+   "nets": [
+    4924
+   ],
+   "pins": 13
+  }
+ },
+ "errors": [],
+ "notes": [
+  "L9_P1 and L9_P2 are one DC net through the inductor coil"
+ ]
+}

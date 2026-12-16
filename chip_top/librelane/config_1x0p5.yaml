@@ -1,0 +1,57 @@
+# Slot 1x0p5 overrides of config.yaml (read after it).
+# Multi-project slot 1x0p5 (ISHI-KAI Run 3, 1x0p5 variant): GNSS AFE rev.5c (west, macro rotated FW), megabytebeat and
+# inductor TEG (east column), NE555 and silicon art (north band).  See slots/slot_1x0p5.yaml.
+
+# No rows within 40 um of the analog macro on any side: the west strip carries the pad straps, the east strip the
+# macro-pin routing, and the north strip ends at the core top (rows only in the band south of the macro).
+FP_MACRO_HORIZONTAL_HALO: 40
+FP_MACRO_VERTICAL_HALO: 40
+
+# macro at [469.4, 754.3] FW: 2098.7 x 1013.9 um on the die -> keep the core grid off it (+10 um)
+PDN_OBSTRUCTIONS:
+- [Metal1, 459.4, 744.3, 2578.1, 1778.2]
+- [Metal2, 459.4, 744.3, 2578.1, 1778.2]
+- [Metal3, 459.4, 744.3, 2578.1, 1778.2]
+- [Metal4, 459.4, 744.3, 2578.1, 1778.2]
+- [Metal5, 459.4, 744.3, 2578.1, 1778.2]
+
+# Global connections are registered in pad_cfg.tcl after the pad ring (only for GNSS cells), so the isolated domains
+# (VDD_BB, VDD_555, the TEG pads) are not tied to the GNSS VDD
+PDN_ENABLE_GLOBAL_CONNECTIONS: False
+
+# vertical core ring 10 um wide (the east ring sits between the macro routing strip and megabytebeat)
+PDN_CORE_RING_VWIDTH: 10
+
+# Protect GNSS macro antenna pins AND all isolated nets/macros of the other projects from GNSS-VDD resizer buffering
+RSZ_DONT_TOUCH_RX: 'i_chip_core\.(vc_lo_m|i_sign_m|i_mag_m|q_sign_m|q_mag_m)$|^(bb_|n555_|ind_|i_megabytebeat|i_ne555|i_ind_teg|art_)'
+RSZ_DONT_TOUCH_LIST:
+- i_chip_core.u_vc_lo_in
+- i_chip_core.u_isign_in
+- i_chip_core.u_imag_in
+- i_chip_core.u_qsign_in
+- i_chip_core.u_qmag_in
+- i_megabytebeat
+- i_ne555
+- i_ind_teg
+- art_ma_kyungtae
+- art_proppy
+- art_noritsuna
+- art_ishi
+
+IGNORE_DISCONNECTED_MODULES:
+- gf180mcu_fd_io__bi_24t
+- gf180mcu_ws_ip__qrcode_id
+- gf180mcu_ws_ip__shuttle_id
+- gf180mcu_ws_ip__project_id
+- gf180mcu_ws_ip__logo
+- gf180mcu_ws_ip__marker
+- gf180mcu_gnss_io__vddx
+- gf180mcu_gnss_io__afe_w
+- pad_noEMC
+- megabytebeat_macro
+- ne555_core
+- teg7p_L9_open_short_gr_open
+- MA_KYUNGTAE
+- PROPPY
+- NORITSUNA
+- ISHI

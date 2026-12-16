@@ -1,0 +1,1 @@
+/nix/store/dirzjcqkqzjsx3pacrzxv6i7s7vw6b9k-devshell-dir/bin/python3 /home/noritsuna/tools/gf180mcu-precheck/scripts/klayout/read_layout.py /home/noritsuna/ISHI-KAI_MPW/rev5_hybrid_r5c_mproj_1x0p5/chip/post_1x0p5_v4/chip_top.gds /home/noritsuna/ISHI-KAI_MPW/rev5_hybrid_r5c_mproj_1x0p5/chip/precheck_1x0p5_v4/runs/RUN_2026-12-16_10-35-37/01-klayout-readlayout/chip_top.gds

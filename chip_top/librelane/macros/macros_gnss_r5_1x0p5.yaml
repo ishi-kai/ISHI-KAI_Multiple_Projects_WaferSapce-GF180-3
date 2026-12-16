@@ -1,0 +1,226 @@
+MACROS:
+  # required: will be replaced with actual content
+  gf180mcu_ws_ip__qrcode_id:
+    gds:
+      - dir::../ip/gf180mcu_ws_ip__qrcode_id/gds/gf180mcu_ws_ip__qrcode_id.gds
+    lef:
+      - dir::../ip/gf180mcu_ws_ip__qrcode_id/lef/gf180mcu_ws_ip__qrcode_id.lef
+    vh:
+      - dir::../ip/gf180mcu_ws_ip__qrcode_id/vh/gf180mcu_ws_ip__qrcode_id.v
+    lib:
+      "*":
+        - dir::../ip/gf180mcu_ws_ip__qrcode_id/lib/gf180mcu_ws_ip__qrcode_id.lib
+    instances:
+      qrcode_id:
+        location: [26, 26]
+        orientation: N
+
+  gf180mcu_ws_ip__shuttle_id:
+    gds:
+      - dir::../ip/gf180mcu_ws_ip__shuttle_id/gds/gf180mcu_ws_ip__shuttle_id.gds
+    lef:
+      - dir::../ip/gf180mcu_ws_ip__shuttle_id/lef/gf180mcu_ws_ip__shuttle_id.lef
+    vh:
+      - dir::../ip/gf180mcu_ws_ip__shuttle_id/vh/gf180mcu_ws_ip__shuttle_id.v
+    lib:
+      "*":
+        - dir::../ip/gf180mcu_ws_ip__shuttle_id/lib/gf180mcu_ws_ip__shuttle_id.lib
+    instances:
+      shuttle_id:
+        location: [26, 175.6]
+        orientation: E
+
+  gf180mcu_ws_ip__project_id:
+    gds:
+      - dir::../ip/gf180mcu_ws_ip__project_id/gds/gf180mcu_ws_ip__project_id.gds
+    lef:
+      - dir::../ip/gf180mcu_ws_ip__project_id/lef/gf180mcu_ws_ip__project_id.lef
+    vh:
+      - dir::../ip/gf180mcu_ws_ip__project_id/vh/gf180mcu_ws_ip__project_id.v
+    lib:
+      "*":
+        - dir::../ip/gf180mcu_ws_ip__project_id/lib/gf180mcu_ws_ip__project_id.lib
+    instances:
+      project_id:
+        location: [175.6, 26]
+        orientation: N
+
+  gf180mcu_ws_ip__marker:
+    gds:
+      - dir::../ip/gf180mcu_ws_ip__marker/gds/gf180mcu_ws_ip__marker.gds
+    lef:
+      - dir::../ip/gf180mcu_ws_ip__marker/lef/gf180mcu_ws_ip__marker.lef
+    vh:
+      - dir::../ip/gf180mcu_ws_ip__marker/vh/gf180mcu_ws_ip__marker.v
+    lib:
+      "*":
+        - dir::../ip/gf180mcu_ws_ip__marker/lib/gf180mcu_ws_ip__marker.lib
+    instances:
+      marker:
+        location: ["expr::($DIE_AREA[2] - (245 + 36))", "expr::($DIE_AREA[3] - (245 + 36))"]
+        orientation: N
+
+  gf180mcu_ws_ip__logo:
+    gds:
+      - dir::../ip/gf180mcu_ws_ip__logo/gds/gf180mcu_ws_ip__logo.gds
+    lef:
+      - dir::../ip/gf180mcu_ws_ip__logo/lef/gf180mcu_ws_ip__logo.lef
+    vh:
+      - dir::../ip/gf180mcu_ws_ip__logo/vh/gf180mcu_ws_ip__logo.v
+    lib:
+      "*":
+        - dir::../ip/gf180mcu_ws_ip__logo/lib/gf180mcu_ws_ip__logo.lib
+    instances:
+      wafer_space_logo:
+        location: [26, "expr::$DIE_AREA[3] - 169.25"]
+        orientation: N
+
+  # West: GNSS AFE rev.5c analog hard macro (1013.9 x 2098.7 um, UNCHANGED), view ip/gnss_afe_analog_r5_1x0p5 has the FW rotation built in (2098.7 x 1013.9 um), placed N: RF edge faces the west pad block
+  gnss_afe_analog_r5:
+    gds:
+      - dir::../ip/gnss_afe_analog_r5_1x0p5/gds/gnss_afe_analog_r5.gds
+    lef:
+      - dir::../ip/gnss_afe_analog_r5_1x0p5/lef/gnss_afe_analog_r5.lef
+    vh:
+      - dir::../src/gnss_afe_analog_r5.v
+    spice:
+      - dir::../ip/gnss_afe_analog_r5_1x0p5/spice/gnss_afe_analog_r5.spice
+    instances:
+      i_chip_core.i_afe:
+        location: [469.4, 754.3]
+        orientation: N
+
+  # East column, bottom: proppy/ttgf-megabytebeat ishikai-run3-rc5 (896.00 x 760.48 um), ua[] to south pads
+  megabytebeat_macro:
+    gds:
+      - dir::../ip/megabytebeat_macro/gds/megabytebeat_macro.gds
+    lef:
+      - dir::../ip/megabytebeat_macro/lef/megabytebeat_macro.lef
+    vh:
+      - dir::../ip/megabytebeat_macro/vh/megabytebeat_macro.vh
+    spice:
+      - dir::../ip/megabytebeat_macro/spice/megabytebeat_macro.spice
+    instances:
+      i_megabytebeat:
+        location: [2625.0, 500.0]
+        orientation: N
+
+  # North band: NE555 analog macro (120.30 x 204.45 um), pins up to north pads N7..N13
+  ne555_core:
+    gds:
+      - dir::../ip/ne555_core/gds/ne555_core.gds
+    lef:
+      - dir::../ip/ne555_core/lef/ne555_core.lef
+    vh:
+      - dir::../ip/ne555_core/vh/ne555_core.v
+    spice:
+      - dir::../ip/ne555_core/spice/ne555_core.spice
+    instances:
+      i_ne555:
+        location: [1640.0, 1880.0]
+        orientation: N
+
+  # East column, top: Inductor TEG teg7p_L9_open_short_gr_open (696.00 x 541.30 um)
+  # Flipped FS so the VSS / L9_P1 / L9_P2 Metal5 pins face north (N19 / N21 / N22)
+  teg7p_L9_open_short_gr_open:
+    gds:
+      - dir::../ip/teg7p_L9_open_short_gr_open/gds/teg7p_L9_open_short_gr_open.gds
+    lef:
+      - dir::../ip/teg7p_L9_open_short_gr_open/lef/teg7p_L9_open_short_gr_open.lef
+    vh:
+      - dir::../ip/teg7p_L9_open_short_gr_open/vh/teg7p_L9_open_short_gr_open.v
+    spice:
+      - dir::../ip/teg7p_L9_open_short_gr_open/spice/teg7p_L9_open_short_gr_open.spice
+    instances:
+      i_ind_teg:
+        location: [2757.5, 1563.7]
+        orientation: FS
+
+  # North band: 4 silicon art cells at full size (ISHI, then PROPPY / MA_KYUNGTAE / NORITSUNA stacked as on 0p5x1)
+  PROPPY:
+    gds:
+      - dir::../ip/art_PROPPY/gds/PROPPY.gds
+    lef:
+      - dir::../ip/art_PROPPY/lef/PROPPY.lef
+    vh:
+      - dir::../ip/art_PROPPY/vh/PROPPY.v
+    lib:
+      "*":
+        - dir::../ip/art_PROPPY/lib/PROPPY.lib
+    spice:
+      - dir::../ip/art_PROPPY/spice/PROPPY.spice
+    instances:
+      art_proppy:
+        location: [1376.46, 1915.00]
+        orientation: N
+
+  MA_KYUNGTAE:
+    gds:
+      - dir::../ip/art_MA_KYUNGTAE/gds/MA_KYUNGTAE.gds
+    lef:
+      - dir::../ip/art_MA_KYUNGTAE/lef/MA_KYUNGTAE.lef
+    vh:
+      - dir::../ip/art_MA_KYUNGTAE/vh/MA_KYUNGTAE.v
+    lib:
+      "*":
+        - dir::../ip/art_MA_KYUNGTAE/lib/MA_KYUNGTAE.lib
+    spice:
+      - dir::../ip/art_MA_KYUNGTAE/spice/MA_KYUNGTAE.spice
+    instances:
+      art_ma_kyungtae:
+        location: [1350.00, 1947.20]
+        orientation: N
+
+  NORITSUNA:
+    gds:
+      - dir::../ip/art_NORITSUNA/gds/NORITSUNA.gds
+    lef:
+      - dir::../ip/art_NORITSUNA/lef/NORITSUNA.lef
+    vh:
+      - dir::../ip/art_NORITSUNA/vh/NORITSUNA.v
+    lib:
+      "*":
+        - dir::../ip/art_NORITSUNA/lib/NORITSUNA.lib
+    spice:
+      - dir::../ip/art_NORITSUNA/spice/NORITSUNA.spice
+    instances:
+      art_noritsuna:
+        location: [1362.03, 1979.40]
+        orientation: N
+
+  ISHI:
+    gds:
+      - dir::../ip/art_ISHI/gds/ISHI.gds
+    lef:
+      - dir::../ip/art_ISHI/lef/ISHI.lef
+    vh:
+      - dir::../ip/art_ISHI/vh/ISHI.v
+    lib:
+      "*":
+        - dir::../ip/art_ISHI/lib/ISHI.lib
+    spice:
+      - dir::../ip/art_ISHI/spice/ISHI.spice
+    instances:
+      art_ishi:
+        location: [1000.00, 1880.00]
+        orientation: N
+
+# Custom padring cells (west analog pad block, VDD cut fill, VDD/DVDD supply fills, ESD-free pad_noEMC)
+EXTRA_LEFS:
+  - dir::../ip/gf180mcu_gnss_io/lef/fill10_noVDD.lef
+  - dir::../ip/gf180mcu_gnss_io/lef/fill10_supplyVDD.lef
+  - dir::../ip/gf180mcu_gnss_io/lef/fill10_supplyDVDD.lef
+  - dir::../ip/gf180mcu_gnss_io/lef/gf180mcu_gnss_io__afe_w.lef
+  - dir::../ip/gf180mcu_gnss_io/lef/gf180mcu_gnss_io__vddx.lef
+  - dir::../ip/gf180mcu_gnss_io/lef/pad_noEMC.lef
+EXTRA_GDS:
+  - dir::../ip/gf180mcu_gnss_io/gds/fill10_noVDD.gds
+  - dir::../ip/gf180mcu_gnss_io/gds/fill10_supplyVDD.gds
+  - dir::../ip/gf180mcu_gnss_io/gds/fill10_supplyDVDD.gds
+  - dir::../ip/gf180mcu_gnss_io/gds/gf180mcu_gnss_io__afe_w.gds
+  - dir::../ip/gf180mcu_gnss_io/gds/gf180mcu_gnss_io__vddx.gds
+  - dir::../ip/gf180mcu_gnss_io/gds/pad_noEMC.gds
+EXTRA_VERILOG_MODELS:
+  - dir::../ip/gf180mcu_gnss_io/vh/gf180mcu_gnss_io.v
+EXTRA_SPICE_MODELS:
+  - dir::../ip/gf180mcu_gnss_io/spice/gf180mcu_gnss_io.spice
