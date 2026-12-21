@@ -1,0 +1,13 @@
+* Compact Yue-Wong Pi-Model extracted from OpenEMS 3D FDTD
+* Cell: teg_l9os_L9_refplane_align | Fit frequency: 3.128 GHz
+.subckt teg_l9os_L9_refplane_align_pi p1 p2 gnd
+Rs    p1   n_mid 4.3500
+Ls    n_mid p2   2.6685n
+Cp    p1   p2    2.00f
+Cox1  p1   n_s1  179.05f
+Rsub1 n_s1 gnd   170.9
+Csub1 n_s1 gnd   53.72f
+Cox2  p2   n_s2  178.82f
+Rsub2 n_s2 gnd   171.3
+Csub2 n_s2 gnd   53.65f
+.ends teg_l9os_L9_refplane_align_pi

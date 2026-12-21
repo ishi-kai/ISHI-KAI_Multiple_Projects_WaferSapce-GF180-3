@@ -1,0 +1,36 @@
+v {xschem version=3.4.5 file_version=1.2}
+G {}
+K {type=subcircuit
+format="@name @pinlist @symname"
+template="name=x1"
+}
+V {}
+S {}
+E {}
+B 4 -90 -60 90 60 {}
+B 5 -112.5 -42.5 -107.5 -37.5 {name=REFCK dir=in}
+B 5 -112.5 -22.5 -107.5 -17.5 {name=IREF dir=in}
+B 5 -112.5 -2.5 -107.5 2.5 {name=VCM dir=in}
+B 5 -112.5 17.5 -107.5 22.5 {name=BWK dir=in}
+B 5 -112.5 37.5 -107.5 42.5 {name=BWN dir=in}
+B 5 107.5 -42.5 112.5 -37.5 {name=VTN dir=out}
+B 5 107.5 -22.5 112.5 -17.5 {name=VDD dir=inout}
+B 5 107.5 -2.5 112.5 2.5 {name=VSS dir=inout}
+L 4 -110 -40 -90 -40 {}
+T {REFCK} -85 -46 0 0 0.2 0.2 {}
+L 4 -110 -20 -90 -20 {}
+T {IREF} -85 -26 0 0 0.2 0.2 {}
+L 4 -110 0 -90 0 {}
+T {VCM} -85 -6 0 0 0.2 0.2 {}
+L 4 -110 20 -90 20 {}
+T {BWK} -85 14 0 0 0.2 0.2 {}
+L 4 -110 40 -90 40 {}
+T {BWN} -85 34 0 0 0.2 0.2 {}
+L 4 110 -40 90 -40 {}
+T {VTN} 85 -46 0 1 0.2 0.2 {}
+L 4 110 -20 90 -20 {}
+T {VDD} 85 -26 0 1 0.2 0.2 {}
+L 4 110 0 90 0 {}
+T {VSS} 85 -6 0 1 0.2 0.2 {}
+T {@symname} 0 -90 0 0 0.25 0.25 {hcenter=true}
+T {@name} 0 65 0 0 0.25 0.25 {hcenter=true}

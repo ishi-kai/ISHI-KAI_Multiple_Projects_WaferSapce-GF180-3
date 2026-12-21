@@ -1,0 +1,70 @@
+{
+  "cell_name": "teg_l9os_L9_refplane",
+  "gds_path": "/home/noritsuna/GPS/inductor/gps_vco_ind/teg_l9_os/em/teg_l9os_L9_refplane.gds",
+  "shape": "oct",
+  "topology": "sym",
+  "turns": 3,
+  "width_um": 14.0,
+  "space_um": 3.0,
+  "inner_diam_um": 160.0,
+  "outer_diam_um": 256.0,
+  "feed_len_um": 61.0,
+  "feed_layer": "m4",
+  "center_tap": true,
+  "guard_ring": "open",
+  "guard_stack": "m5",
+  "shunt": "m4m3",
+  "guard_gap_um": 40.0,
+  "guard_width_um": 5.0,
+  "blk_margin_um": 10.0,
+  "via4_count": 25838,
+  "via3_count": 23454,
+  "via2_count": 4192,
+  "via1_count": 4192,
+  "contact_count": 6465,
+  "bbox_um": [
+    -198.0,
+    -189.0,
+    193.0,
+    197.0
+  ],
+  "ports_um": {
+    "P1": {
+      "layer": "Metal4",
+      "box": [
+        -17.0,
+        -189.0,
+        -3.0,
+        -187.0
+      ]
+    },
+    "P2": {
+      "layer": "Metal4",
+      "box": [
+        3.0,
+        -189.0,
+        17.0,
+        -187.0
+      ]
+    },
+    "GND": {
+      "layer": "Metal1",
+      "box": [
+        -5.0,
+        -173.0,
+        5.0,
+        -168.0
+      ]
+    }
+  },
+  "analytical_estimate": {
+    "L_mohan_nH": 2.901,
+    "d_in_um": 160.0,
+    "d_out_um": 256.0,
+    "d_avg_um": 208.0,
+    "fill_ratio": 0.231,
+    "total_len_um": 2067.8,
+    "Rdc_est_30k_ohm": 1.625,
+    "Rdc_est_9k_ohm": 5.908
+  }
+}

@@ -1,0 +1,108 @@
+# Floorplanning — Multi-Project Slot 0p5x1 (ISHIR3V1)
+#   - North half (y >= 2438.08 um): GNSS AFE rev.5c (UNCHANGED + East #22 VSS VDD isolation)
+#   - South half (y <  2438.08 um):
+#       1) ttgf-megabytebeat (ishikai-run3-rc5, VDD_BB, South/SW/SE)
+#       2) NE555 timer (VDD_555, Mid-East + SE GND #11)
+#       3) Inductor TEG teg7p_L9_open_short_gr_open (Center-West, 3x pad_noEMC #59/#60/#61)
+#       4) 4 Silicon Arts (PROPPY, MA_KYUNGTAE, NORITSUNA, ISHI, centered at x=968 um)
+FP_SIZING: absolute
+DIE_AREA: [0, 0, 1936, 5122]
+CORE_AREA: [410, 2438.08, 1526, 4680]
+
+VERILOG_DEFINES: ["SLOT_0P5X1"]
+
+# South (west -> east, 8 pads, #1..#8):
+#   ua[5], ua[4], ua[3], SW GND (VDD_BB), COB VDD #4 (cut), ua[2], ua[1], ua[0]
+PAD_SOUTH: [
+    "bb_ua\\[5\\].pad",
+    "bb_ua\\[4\\].pad",
+    "bb_ua\\[3\\].pad",
+    bb_dvss_s,
+    "cobvdd\\[4\\].pad",
+    "bb_ua\\[2\\].pad",
+    "bb_ua\\[1\\].pad",
+    "bb_ua\\[0\\].pad"
+]
+
+# East (south -> north, 28 pads, #9..#36):
+#   #9..#10  bb_adc_en, bb_needle_en (VDD_BB) | bb_se_vss_brk_e
+#   #11      n555_dvss_se (SE GND, VDD_555 via sup_555_{vdd,dvdd}_se)
+#   #12      cobvdd[6] (cut x2)
+#   #13..#14 bb_track_up, bb_track_down (VDD_BB via sup_bb_{vdd,dvdd}_me) | bb_555_brk_e
+#   #15..#21 n555_dvdd_pad, n555_sig[0..5] (reset, out, trig, disch, thresh, ctrl, VDD_555) | gnss_south_brk_e
+#   #22      gnss_dvss_e_s (GNSS southmost East VSS, VDD/DVDD fed from GNSS VDD via sup_{vdd,dvdd}_es)
+#   #23      cobvdd[3] (cut x2)
+#   #24..#36 GNSS AFE rev.5c East pads (UNCHANGED)
+PAD_EAST: [
+    bb_adc_en_pad,
+    bb_needle_en_pad,
+    n555_dvss_se,
+    "cobvdd\\[6\\].pad",
+    bb_track_up_pad,
+    bb_track_down_pad,
+    n555_dvdd_pad,
+    "n555_sig\\[0\\].pad",
+    "n555_sig\\[1\\].pad",
+    "n555_sig\\[2\\].pad",
+    "n555_sig\\[3\\].pad",
+    "n555_sig\\[4\\].pad",
+    "n555_sig\\[5\\].pad",
+    gnss_dvss_e_s,
+    "cobvdd\\[3\\].pad",
+    "bidir\\[7\\].pad",
+    "tpad\\[4\\].pad",
+    "tpad\\[3\\].pad",
+    "tpad\\[2\\].pad",
+    "dvdd_pads\\[3\\].pad",
+    "bidir\\[4\\].pad",
+    "bidir\\[3\\].pad",
+    "bidir\\[2\\].pad",
+    "bidir\\[1\\].pad",
+    "dvss_pads\\[1\\].pad",
+    "cobvdd\\[1\\].pad",
+    "dvdd_pads\\[1\\].pad",
+    "bidir\\[0\\].pad"
+]
+
+# North (west -> east, 8 pads in afe_n_pad): GNSS AFE rev.5c (UNCHANGED)
+PAD_NORTH: [
+    afe_n_pad
+]
+
+# West (south -> north, 28 pads, #72..#45):
+#   #72..#69 bb_dvdd_pad, bb_clk, bb_rst_n, bb_dvss_w (SW GND, VDD_BB)
+#   #68      cobvdd[5] (cut x2)
+#   #67..#62 bb_ena, bb_step_in, bb_step_mode, bb_t_reset, bb_grain_up, bb_grain_down (VDD_BB) | bb_top_brk_w
+#   #61..#59 ind_p2_pad, ind_p1_pad, ind_vss_pad (3x pad_noEMC; #59 stolen West GNSS VSS -> teg7p Kelvin VSS)
+#   #58      cobvdd[2] (cut x2)
+#   #57..#45 GNSS AFE rev.5c West pads (UNCHANGED)
+PAD_WEST: [
+    bb_dvdd_pad,
+    bb_clk_pad,
+    bb_rst_n_pad,
+    bb_dvss_w,
+    "cobvdd\\[5\\].pad",
+    bb_ena_pad,
+    bb_step_in_pad,
+    bb_step_mode_pad,
+    bb_t_reset_pad,
+    bb_grain_up_pad,
+    bb_grain_down_pad,
+    ind_p2_pad,
+    ind_p1_pad,
+    ind_vss_pad,
+    "cobvdd\\[2\\].pad",
+    "bidir\\[6\\].pad",
+    "tpad\\[1\\].pad",
+    "tpad\\[0\\].pad",
+    "dvdd_pads\\[2\\].pad",
+    rst_n_pad,
+    "bidir\\[5\\].pad",
+    "inputs\\[0\\].pad",
+    "inputs\\[1\\].pad",
+    clk_pad,
+    "dvss_pads\\[0\\].pad",
+    "cobvdd\\[0\\].pad",
+    "dvdd_pads\\[0\\].pad",
+    vctrl_pad
+]

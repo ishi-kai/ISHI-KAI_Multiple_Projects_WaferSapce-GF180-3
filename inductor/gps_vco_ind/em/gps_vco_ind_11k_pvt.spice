@@ -1,0 +1,39 @@
+* GF180MCU 11kA PVT-Aware Yue-Wong Pi-Model for gps_vco_ind (oct 3T W14 S3 D160, M5||M4||M3)
+* Calibrated to OpenEMS 3D FDTD anisotropic-via 2-port EM (2.905 nH, R=7.50 ohm, Q=7.61, Rp=440 ohm @ 3.13 GHz)
+* AND exact DC resistance R_DC(27C, TT) = 4.733 ohm with GF180MCU PDK metal corner & TC1 (sm141064.spice):
+*   corner_rsh = 1.000 (TT: 40||90||90 = 20.57 mOhm/sq)
+*   corner_rsh = 1.215 (SS: 49||102||102 = 24.99 mOhm/sq, +21.5%)
+*   corner_rsh = 0.840 (FF: 31||78||78 = 17.27 mOhm/sq, -16.0%)
+*   tc1 = 3.52e-3 /C (Al M5 11kA 3.7e-3 || M4/M3 3.33e-3, tnom=27C)
+*   Rsub tc1 = 6.0e-3 /C (10 ohm-cm P-Si substrate mobility tempco)
+*
+* Usage (Complementary CMOS LC-VCO, CT open):
+*   XLIND vp vn 0 gps_vco_ind_11k_pvt corner_rsh=1.215
+* Usage (NMOS-only + 1.8V LDO LC-VCO, CT tied to VDD_LDO):
+*   XLIND vp vn vdd_ldo 0 gps_vco_ind_11k_ct_pvt corner_rsh=1.215
+
+.subckt gps_vco_ind_11k_pvt p1 p2 gnd corner_rsh=1.0
+Rs    p1   n_mid {4.733 * corner_rsh} tc1=3.52e-3
+Ls    n_mid p2   2.715n
+Cp    p1   p2    2.00f
+Cox1  p1   n_s1  180.9f
+Rsub1 n_s1 gnd   169.3 tc1=6.0e-3
+Csub1 n_s1 gnd   54.3f
+Cox2  p2   n_s2  180.9f
+Rsub2 n_s2 gnd   169.3 tc1=6.0e-3
+Csub2 n_s2 gnd   54.3f
+.ends gps_vco_ind_11k_pvt
+
+.subckt gps_vco_ind_11k_ct_pvt p1 p2 ct gnd corner_rsh=1.0
+Rs1   p1   n1    {2.3665 * corner_rsh} tc1=3.52e-3
+Ls1   n1   ct    1.3575n
+Rs2   p2   n2    {2.3665 * corner_rsh} tc1=3.52e-3
+Ls2   n2   ct    1.3575n
+Cp    p1   p2    2.00f
+Cox1  p1   n_s1  180.9f
+Rsub1 n_s1 gnd   169.3 tc1=6.0e-3
+Csub1 n_s1 gnd   54.3f
+Cox2  p2   n_s2  180.9f
+Rsub2 n_s2 gnd   169.3 tc1=6.0e-3
+Csub2 n_s2 gnd   54.3f
+.ends gps_vco_ind_11k_ct_pvt

@@ -1,0 +1,97 @@
+{
+  "name": "teg7p_L9_open_short_gr_open",
+  "gds_path": "/home/noritsuna/GPS/inductor/gps_vco_ind/teg_l9_os/teg7p_L9_open_short_gr_open.gds",
+  "size_um": [
+    696.0,
+    541.3
+  ],
+  "pads": [
+    {
+      "index": 0,
+      "pin": "VSS",
+      "center_um": [
+        48.0,
+        87.3
+      ]
+    },
+    {
+      "index": 1,
+      "pin": "L9_P1",
+      "center_um": [
+        148.0,
+        87.3
+      ]
+    },
+    {
+      "index": 2,
+      "pin": "L9_P2",
+      "center_um": [
+        248.0,
+        87.3
+      ]
+    },
+    {
+      "index": 3,
+      "pin": "OPEN_P1",
+      "center_um": [
+        348.0,
+        87.3
+      ]
+    },
+    {
+      "index": 4,
+      "pin": "OPEN_P2",
+      "center_um": [
+        448.0,
+        87.3
+      ]
+    },
+    {
+      "index": 5,
+      "pin": "SHORT_P1",
+      "center_um": [
+        548.0,
+        87.3
+      ]
+    },
+    {
+      "index": 6,
+      "pin": "SHORT_P2",
+      "center_um": [
+        648.0,
+        87.3
+      ]
+    }
+  ],
+  "offset_um": [
+    348.0,
+    87.3
+  ],
+  "ref_plane_y_um": 155.3,
+  "pair_center_x_um": {
+    "L9": 198.0,
+    "OPEN": 398.0,
+    "SHORT": 598.0
+  },
+  "L9": {
+    "coil_center_um": [
+      198.0,
+      344.3
+    ],
+    "outer_diam_um": 256.0,
+    "guard": "open M1-M5, gap 40 um, w 5 um",
+    "shunt": "m4m3",
+    "center_tap": "stub only, not bonded (open)",
+    "analytical_estimate": {
+      "L_mohan_nH": 2.901,
+      "d_in_um": 160.0,
+      "d_out_um": 256.0,
+      "d_avg_um": 208.0,
+      "fill_ratio": 0.231,
+      "total_len_um": 2067.8,
+      "Rdc_est_30k_ohm": 1.625,
+      "Rdc_est_9k_ohm": 5.908
+    }
+  },
+  "measurement": "2-port, ground = Pad0 (VSS). Ports on (L9_P1, L9_P2), (OPEN_P1, OPEN_P2), (SHORT_P1, SHORT_P2). Open-Short de-embedding, evaluate the differential impedance."
+}

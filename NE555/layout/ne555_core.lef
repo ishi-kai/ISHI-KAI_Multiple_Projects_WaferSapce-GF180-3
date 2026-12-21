@@ -1,0 +1,77 @@
+VERSION 5.8 ;
+BUSBITCHARS "[]" ;
+DIVIDERCHAR "/" ;
+
+MACRO ne555_core
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  FOREIGN ne555_core 0 0 ;
+  SIZE 120.300 BY 204.450 ;
+  SYMMETRY X Y ;
+  PIN ctrl
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+        RECT 7.000 182.800 8.000 183.800 ;
+    END
+  END ctrl
+  PIN disch
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+        RECT 76.000 182.800 77.000 183.800 ;
+    END
+  END disch
+  PIN out
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+        RECT 95.000 182.800 96.000 183.800 ;
+    END
+  END out
+  PIN reset
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+        RECT 114.000 182.800 115.000 183.800 ;
+    END
+  END reset
+  PIN thresh
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+        RECT 19.000 182.800 20.000 183.800 ;
+    END
+  END thresh
+  PIN trig
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+        RECT 84.000 182.800 85.000 183.800 ;
+    END
+  END trig
+  PIN vdd
+    DIRECTION INOUT ;
+    USE POWER ;
+    PORT
+      LAYER Metal2 ;
+        RECT 0.000 182.800 1.000 183.800 ;
+    END
+  END vdd
+  PIN vss
+    DIRECTION INOUT ;
+    USE POWER ;
+    PORT
+      LAYER Metal2 ;
+        RECT 10.000 182.800 11.000 183.800 ;
+    END
+  END vss
+END ne555_core
+
+END LIBRARY

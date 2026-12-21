@@ -1,0 +1,11 @@
+# decompressed copies of the *.gds.gz files (run restore_large_files.sh)
+gds/chip_top.gds
+GPS_FrontEnd/macro/gnss_afe_analog_r5.gds
+chip_top/ip/gnss_afe_analog_r5_0p5x1/gds/gnss_afe_analog_r5.gds
+# build / simulation outputs
+chip_top/librelane/runs/
+chip_top/final*/
+chip_top/cocotb/sim_build*/
+__pycache__/
+*.pyc
+NE555/sim/out/

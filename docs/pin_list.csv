@@ -1,0 +1,73 @@
+pad_num,side,x_um,y_um,instance,cell,project,signal,vdd_domain,notes
+1,S,485.0,56.0,bb_ua[5].pad,gf180mcu_fd_io__asig_5p0,megabytebeat,bb_ua_PAD[5] (ua[5]),VDD_BB,Isolated VDD_BB; SW segment
+2,S,623.0,56.0,bb_ua[4].pad,gf180mcu_fd_io__asig_5p0,megabytebeat,bb_ua_PAD[4] (ua[4]),VDD_BB,Isolated VDD_BB; SW segment
+3,S,761.0,56.0,bb_ua[3].pad,gf180mcu_fd_io__asig_5p0,megabytebeat,bb_ua_PAD[3] (ua[3]),VDD_BB,Isolated VDD_BB; SW segment
+4,S,899.0,56.0,bb_dvss_s,gf180mcu_fd_io__dvss,megabytebeat,VSS (SW COB GND),VDD_BB,Common VSS; ESD/ring VDD fed by VDD_BB
+5,S,1037.0,56.0,cobvdd[4].pad,gf180mcu_gnss_io__vddx,COB_NC,COB_VDD (cut off x2),ISOL,Cut off by fill10_noVDD on both sides
+6,S,1175.0,56.0,bb_ua[2].pad,gf180mcu_fd_io__asig_5p0,megabytebeat,bb_ua_PAD[2] (ua[2]),VDD_BB,Isolated VDD_BB; SE segment
+7,S,1313.0,56.0,bb_ua[1].pad,gf180mcu_fd_io__asig_5p0,megabytebeat,bb_ua_PAD[1] (ua[1]),VDD_BB,Isolated VDD_BB; SE segment
+8,S,1451.0,56.0,bb_ua[0].pad,gf180mcu_fd_io__asig_5p0,megabytebeat,bb_ua_PAD[0] (ua[0]),VDD_BB,Isolated VDD_BB; SE segment
+9,E,1880.0,509.0,bb_adc_en_pad,gf180mcu_fd_io__in_c,megabytebeat,bb_adc_en_PAD,VDD_BB,"PD=vdd_bb_hi_s; sup_bb_{vdd,dvdd}_se above"
+10,E,1880.0,661.0,bb_needle_en_pad,gf180mcu_fd_io__in_c,megabytebeat,bb_needle_en_PAD,VDD_BB,PD=vdd_bb_hi_s; bb_se_vss_brk_e above
+11,E,1880.0,813.0,n555_dvss_se,gf180mcu_fd_io__dvss,NE555,VSS (SE COB GND),VDD_555,"Common VSS; ESD/ring VDD fed by VDD_555 via sup_555_{vdd,dvdd}_se"
+12,E,1880.0,965.0,cobvdd[6].pad,gf180mcu_gnss_io__vddx,COB_NC,COB_VDD (cut off x2),ISOL,Cut off by fill10_noVDD on both sides
+13,E,1880.0,1117.0,bb_track_up_pad,gf180mcu_fd_io__in_c,megabytebeat,bb_track_up_PAD,VDD_BB,"PD=vdd_bb_hi_s; sup_bb_{vdd,dvdd}_me below"
+14,E,1880.0,1269.0,bb_track_down_pad,gf180mcu_fd_io__in_c,megabytebeat,bb_track_down_PAD,VDD_BB,PD=vdd_bb_hi_s; bb_555_brk_e above
+15,E,1880.0,1421.0,n555_dvdd_pad,gf180mcu_fd_io__dvdd,NE555,VDD_555 (VCC),VDD_555,"Isolated NE555 supply; sup_555_{vdd,dvdd}_e above"
+16,E,1880.0,1573.0,n555_sig[0].pad,gf180mcu_fd_io__asig_5p0,NE555,n555_sig_PAD[0] (RESET),VDD_555,NE555 pin 4
+17,E,1880.0,1725.0,n555_sig[1].pad,gf180mcu_fd_io__asig_5p0,NE555,n555_sig_PAD[1] (OUT),VDD_555,NE555 pin 3
+18,E,1880.0,1877.0,n555_sig[2].pad,gf180mcu_fd_io__asig_5p0,NE555,n555_sig_PAD[2] (TRIG),VDD_555,NE555 pin 2
+19,E,1880.0,2029.0,n555_sig[3].pad,gf180mcu_fd_io__asig_5p0,NE555,n555_sig_PAD[3] (DISCH),VDD_555,NE555 pin 7
+20,E,1880.0,2181.0,n555_sig[4].pad,gf180mcu_fd_io__asig_5p0,NE555,n555_sig_PAD[4] (THRESH),VDD_555,NE555 pin 6
+21,E,1880.0,2333.0,n555_sig[5].pad,gf180mcu_fd_io__asig_5p0,NE555,n555_sig_PAD[5] (CTRL),VDD_555,NE555 pin 5; gnss_south_brk_e above at y=2430.5
+22,E,1880.0,2485.0,gnss_dvss_e_s,gf180mcu_fd_io__dvss,GNSS_r5c,VSS (GNSS East-S GND),VDD,"GNSS VDD/DVDD fed via sup_{vdd,dvdd}_es (y=2562.5/2572.5)"
+23,E,1880.0,2637.0,cobvdd[3].pad,gf180mcu_gnss_io__vddx,COB_NC,COB_VDD (cut off x2),ISOL,Cut off by fill10_noVDD on both sides
+24,E,1880.0,2789.0,bidir[7].pad,gf180mcu_fd_io__bi_24t,GNSS_r5c,FB (test clock),VDD,GNSS rev.5c unchanged
+25,E,1880.0,2941.0,tpad[4].pad,gf180mcu_fd_io__asig_5p0,GNSS_r5c,IBIAS (test),VDD,GNSS rev.5c unchanged
+26,E,1880.0,3093.0,tpad[3].pad,gf180mcu_fd_io__asig_5p0,GNSS_r5c,VBGT (test),VDD,GNSS rev.5c unchanged
+27,E,1880.0,3245.0,tpad[2].pad,gf180mcu_fd_io__asig_5p0,GNSS_r5c,AMUX (test),VDD,GNSS rev.5c unchanged
+28,E,1880.0,3397.0,dvdd_pads[3].pad,gf180mcu_fd_io__dvdd,GNSS_r5c,VDD (GNSS East-Mid),VDD,GNSS rev.5c unchanged
+29,E,1880.0,3549.0,bidir[4].pad,gf180mcu_fd_io__bi_24t,GNSS_r5c,CLKOUT,VDD,GNSS rev.5c unchanged
+30,E,1880.0,3701.0,bidir[3].pad,gf180mcu_fd_io__bi_24t,GNSS_r5c,Q_MAG,VDD,GNSS rev.5c unchanged
+31,E,1880.0,3853.0,bidir[2].pad,gf180mcu_fd_io__bi_24t,GNSS_r5c,Q_SIGN,VDD,GNSS rev.5c unchanged
+32,E,1880.0,4005.0,bidir[1].pad,gf180mcu_fd_io__bi_24t,GNSS_r5c,I_MAG,VDD,GNSS rev.5c unchanged
+33,E,1880.0,4157.0,dvss_pads[1].pad,gf180mcu_fd_io__dvss,GNSS_r5c,VSS (GNSS East-N GND),VDD,GNSS rev.5c unchanged
+34,E,1880.0,4309.0,cobvdd[1].pad,gf180mcu_gnss_io__vddx,COB_NC,COB_VDD (cut off x2),ISOL,Cut off by fill10_noVDD on both sides
+35,E,1880.0,4461.0,dvdd_pads[1].pad,gf180mcu_fd_io__dvdd,GNSS_r5c,VDD (GNSS East-North),VDD,GNSS rev.5c unchanged
+36,E,1880.0,4613.0,bidir[0].pad,gf180mcu_fd_io__bi_24t,GNSS_r5c,I_SIGN,VDD,GNSS rev.5c unchanged
+37,N,1451.0,5066.0,afe_n_pad,gf180mcu_gnss_io__afe_n,GNSS_r5c,VSS (RF GND),VDDA,GNSS rev.5c unchanged
+38,N,1313.0,5066.0,afe_n_pad,gf180mcu_gnss_io__afe_n,GNSS_r5c,RF (RFIN 50 ohm),VDDA,GNSS rev.5c unchanged
+39,N,1175.0,5066.0,afe_n_pad,gf180mcu_gnss_io__afe_n,GNSS_r5c,VDDA,VDDA,GNSS rev.5c isolated analog supply
+40,N,1037.0,5066.0,afe_n_pad,gf180mcu_gnss_io__afe_n,COB_NC,COB_VDD (cut off),ISOL,Cut off inside afe_n_pad
+41,N,899.0,5066.0,afe_n_pad,gf180mcu_gnss_io__afe_n,GNSS_r5c,VSS (VCO COB GND),VDDV,GNSS rev.5c unchanged
+42,N,761.0,5066.0,afe_n_pad,gf180mcu_gnss_io__afe_n,GNSS_r5c,VDDV,VDDV,GNSS rev.5c isolated VCO supply
+43,N,623.0,5066.0,afe_n_pad,gf180mcu_gnss_io__afe_n,GNSS_r5c,AFCOUT,VDDV,GNSS rev.5c unchanged
+44,N,485.0,5066.0,afe_n_pad,gf180mcu_gnss_io__afe_n,GNSS_r5c,REFIN,VDDV,GNSS rev.5c unchanged
+45,W,56.0,4613.0,vctrl_pad,gf180mcu_fd_io__asig_5p0,GNSS_r5c,VCTRL,VDD,GNSS rev.5c unchanged
+46,W,56.0,4461.0,dvdd_pads[0].pad,gf180mcu_fd_io__dvdd,GNSS_r5c,VDD (GNSS West-North),VDD,GNSS rev.5c unchanged
+47,W,56.0,4309.0,cobvdd[0].pad,gf180mcu_gnss_io__vddx,COB_NC,COB_VDD (cut off x2),ISOL,Cut off by fill10_noVDD on both sides
+48,W,56.0,4157.0,dvss_pads[0].pad,gf180mcu_fd_io__dvss,GNSS_r5c,VSS (GNSS West-N GND),VDD,GNSS rev.5c unchanged
+49,W,56.0,4005.0,clk_pad,gf180mcu_fd_io__in_s,GNSS_r5c,SCLK (clk_PAD),VDD,GNSS rev.5c unchanged
+50,W,56.0,3853.0,inputs[1].pad,gf180mcu_fd_io__in_c,GNSS_r5c,CS_N,VDD,GNSS rev.5c unchanged
+51,W,56.0,3701.0,inputs[0].pad,gf180mcu_fd_io__in_c,GNSS_r5c,SDI,VDD,GNSS rev.5c unchanged
+52,W,56.0,3549.0,bidir[5].pad,gf180mcu_fd_io__bi_24t,GNSS_r5c,SDO,VDD,GNSS rev.5c unchanged
+53,W,56.0,3397.0,rst_n_pad,gf180mcu_fd_io__in_c,GNSS_r5c,RST_N,VDD,GNSS rev.5c unchanged
+54,W,56.0,3245.0,dvdd_pads[2].pad,gf180mcu_fd_io__dvdd,GNSS_r5c,VDD (GNSS West-Mid),VDD,GNSS rev.5c unchanged
+55,W,56.0,3093.0,tpad[0].pad,gf180mcu_fd_io__asig_5p0,GNSS_r5c,ATI (test),VDD,GNSS rev.5c unchanged
+56,W,56.0,2941.0,tpad[1].pad,gf180mcu_fd_io__asig_5p0,GNSS_r5c,ATQ (test),VDD,GNSS rev.5c unchanged
+57,W,56.0,2789.0,bidir[6].pad,gf180mcu_fd_io__bi_24t,GNSS_r5c,REFCK (test clock),VDD,GNSS rev.5c unchanged; zone_brk_w below
+58,W,56.0,2637.0,cobvdd[2].pad,gf180mcu_gnss_io__vddx,COB_NC,COB_VDD (cut off x2),ISOL,Cut off by fill10_noVDD on both sides
+59,W,56.0,2485.0,ind_vss_pad,pad_noEMC,Inductor_TEG,ind_vss_PAD (teg7p VSS),NO_ESD,Replaced West GNSS VSS with ESD-free pad_noEMC; Kelvin guard ring
+60,W,56.0,2333.0,ind_p1_pad,pad_noEMC,Inductor_TEG,ind_p1_PAD (L9_P1),NO_ESD,ESD-free pad_noEMC; planar Metal5 strap
+61,W,56.0,2181.0,ind_p2_pad,pad_noEMC,Inductor_TEG,ind_p2_PAD (L9_P2),NO_ESD,ESD-free pad_noEMC; planar Metal5 strap
+62,W,56.0,2029.0,bb_grain_down_pad,gf180mcu_fd_io__in_c,megabytebeat,bb_grain_down_PAD,VDD_BB,PD=vdd_bb_hi_s; bb_top_brk_w above
+63,W,56.0,1877.0,bb_grain_up_pad,gf180mcu_fd_io__in_c,megabytebeat,bb_grain_up_PAD,VDD_BB,PD=vdd_bb_hi_s
+64,W,56.0,1725.0,bb_t_reset_pad,gf180mcu_fd_io__in_c,megabytebeat,bb_t_reset_PAD,VDD_BB,PD=vdd_bb_hi_s
+65,W,56.0,1573.0,bb_step_mode_pad,gf180mcu_fd_io__in_c,megabytebeat,bb_step_mode_PAD,VDD_BB,PD=vdd_bb_hi_s
+66,W,56.0,1421.0,bb_step_in_pad,gf180mcu_fd_io__in_c,megabytebeat,bb_step_in_PAD,VDD_BB,PD=vdd_bb_hi_s
+67,W,56.0,1269.0,bb_ena_pad,gf180mcu_fd_io__in_c,megabytebeat,bb_ena_PAD,VDD_BB,"PD=vdd_bb_hi_s; sup_bb_{vdd,dvdd}_mw below"
+68,W,56.0,1117.0,cobvdd[5].pad,gf180mcu_gnss_io__vddx,COB_NC,COB_VDD (cut off x2),ISOL,Cut off by fill10_noVDD on both sides
+69,W,56.0,965.0,bb_dvss_w,gf180mcu_fd_io__dvss,megabytebeat,VSS (SW COB GND),VDD_BB,Common VSS; ESD/ring VDD fed by VDD_BB
+70,W,56.0,813.0,bb_rst_n_pad,gf180mcu_fd_io__in_c,megabytebeat,bb_rst_n_PAD,VDD_BB,"PD=vdd_bb_hi_s (handoff rev3 INT-P1-3; open = held in reset)"
+71,W,56.0,661.0,bb_clk_pad,gf180mcu_fd_io__in_s,megabytebeat,bb_clk_PAD,VDD_BB,"Schmitt input; PD=vdd_bb_hi_s (handoff rev3 INT-P1-3)"
+72,W,56.0,509.0,bb_dvdd_pad,gf180mcu_fd_io__dvdd,megabytebeat,VDD_BB,VDD_BB,"Isolated megabytebeat supply; sup_bb_{vdd,dvdd}_sw above"

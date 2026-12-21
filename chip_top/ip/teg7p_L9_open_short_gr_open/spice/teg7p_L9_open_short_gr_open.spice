@@ -1,0 +1,2 @@
+.SUBCKT teg7p_L9_open_short_gr_open VSS L9_P1 L9_P2
+.ENDS

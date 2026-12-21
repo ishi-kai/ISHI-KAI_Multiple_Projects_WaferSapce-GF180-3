@@ -1,0 +1,198 @@
+* custom gnss AFE rev.5 padring cells (P1-3: REFIN/AFCOUT/VCTRL isolated from digital DVDD)
+.SUBCKT gf180mcu_gnss_io__vdda DVDD DVSS VDD VSS
+X0 n6 n7 VDD VDD pfet_06v0 m=1.0 w=15e-6 l=700e-9 nf=1.0 as=6.6e-12 ad=6.6e-12
++ ps=30.88e-6 pd=30.88e-6 nrd=29.333e-3 nrs=29.333e-3 sa=440e-9 sb=440e-9
++ sd=0.0 dtemp=0.0 par=1
+X1 n7 n8 VDD VDD pfet_06v0 m=1.0 w=20e-6 l=700e-9 nf=1.0 as=8.8e-12 ad=8.8e-12
++ ps=40.88e-6 pd=40.88e-6 nrd=22e-3 nrs=22e-3 sa=440e-9 sb=440e-9 sd=0.0
++ dtemp=0.0 par=1
+X2 n4 n6 VDD VDD pfet_06v0 m=1.0 w=120e-6 l=700e-9 nf=2.0 as=52.8e-12 ad=31.2e-12
++ ps=241.76e-6 pd=121.04e-6 nrd=2.167e-3 nrs=3.667e-3 sa=440e-9 sb=440e-9
++ sd=520e-9 dtemp=0.0 par=1
+X3 n8 DVSS cap_nmos_06v0 m=8.0 c_length=10e-6 c_width=25e-6
+X4 n11 n15 VDD ppolyf_u r_width=800e-9 r_length=63.855e-6 m=1.0 r=29.999e3 par=1
+X5 n10 n11 VDD ppolyf_u r_width=800e-9 r_length=63.855e-6 m=1.0 r=29.999e3 par=1
+X6 n19 n10 VDD ppolyf_u r_width=800e-9 r_length=63.855e-6 m=1.0 r=29.999e3 par=1
+X7 n21 n19 VDD ppolyf_u r_width=800e-9 r_length=63.855e-6 m=1.0 r=29.999e3 par=1
+X8 n17 n21 VDD ppolyf_u r_width=800e-9 r_length=63.855e-6 m=1.0 r=29.999e3 par=1
+X9 n20 n8 VDD ppolyf_u r_width=800e-9 r_length=63.855e-6 m=1.0 r=29.999e3 par=1
+X10 n22 n20 VDD ppolyf_u r_width=800e-9 r_length=63.855e-6 m=1.0 r=29.999e3 par=1
+X11 n18 n22 VDD ppolyf_u r_width=800e-9 r_length=63.855e-6 m=1.0 r=29.999e3 par=1
+X12 n13 n18 VDD ppolyf_u r_width=800e-9 r_length=63.855e-6 m=1.0 r=29.999e3 par=1
+X13 n12 n13 VDD ppolyf_u r_width=800e-9 r_length=63.855e-6 m=1.0 r=29.999e3 par=1
+X14 n15 n12 VDD ppolyf_u r_width=800e-9 r_length=63.855e-6 m=1.0 r=29.999e3 par=1
+X15 VDD n17 VDD ppolyf_u r_width=800e-9 r_length=63.855e-6 m=1.0 r=29.999e3 par=1
+X16 n7 n8 DVSS DVSS nfet_06v0 m=1.0 w=5e-6 l=700e-9 nf=1.0 as=2.2e-12 ad=2.2e-12
++ ps=10.88e-6 pd=10.88e-6 nrd=88e-3 nrs=88e-3 sa=440e-9 sb=440e-9 sd=0.0
++ dtemp=0.0 par=1
+X17 VDD n4 DVSS DVSS nfet_06v0 m=1.0 w=4e-3 l=700e-9 nf=80.0 as=1.058e-9 ad=1.04e-9
++ ps=4.14232e-3 pd=4.0416e-3 nrd=65e-6 nrs=66e-6 sa=440e-9 sb=440e-9 sd=520e-9
++ dtemp=0.0 par=1
+X18 n4 n6 DVSS DVSS nfet_06v0 m=1.0 w=30e-6 l=700e-9 nf=1.0 as=13.2e-12 ad=13.2e-12
++ ps=60.88e-6 pd=60.88e-6 nrd=14.667e-3 nrs=14.667e-3 sa=440e-9 sb=440e-9
++ sd=0.0 dtemp=0.0 par=1
+X19 n6 n7 DVSS DVSS nfet_06v0 m=1.0 w=30e-6 l=700e-9 nf=1.0 as=13.2e-12 ad=13.2e-12
++ ps=60.88e-6 pd=60.88e-6 nrd=14.667e-3 nrs=14.667e-3 sa=440e-9 sb=440e-9
++ sd=0.0 dtemp=0.0 par=1
+D20 DVSS VDD diode_nd2ps_06v0 m=4.0 area=40e-12 pj=82e-6
+X21 VDD DVSS cap_nmos_06v0 m=4.0 c_length=15e-6 c_width=15e-6
+.ENDS
+
+.SUBCKT gf180mcu_gnss_io__fill1_novdd DVDD DVSS VSS
+.ENDS
+
+.SUBCKT fill10_noVDD DVSS VSS
+.ENDS
+
+.SUBCKT fill10_supplyVDD DVDD DVSS VDD VSS
+.ENDS
+
+.SUBCKT fill10_supplyDVDD DVDD DVSS VDD VSS
+.ENDS
+
+.SUBCKT gf180mcu_gnss_io__afe_rf RF VCTRL VDDA VDDV VSS
+X0 VCTRL VDDV VSS VDDV VSS gf180mcu_fd_io__asig_5p0
+X1 VDDV VSS VDDV VSS gf180mcu_fd_io__fill10
+X2 VDDV VSS VDDV VSS gf180mcu_fd_io__fill10
+X3 VDDV VSS VDDV VSS gf180mcu_fd_io__fill5
+X4 VDDV VSS VDDV VSS gf180mcu_fd_io__fill1
+X5 VDDV VSS VDDV VSS gf180mcu_fd_io__fill1
+X6 VDDV VSS VDDV VSS gf180mcu_fd_io__fill1
+X7 VDDV VSS VDDV VSS gf180mcu_fd_io__fill1
+X8 VDDV VSS VSS gf180mcu_fd_io__dvdd
+X9 VDDV VSS VDDV VSS gf180mcu_fd_io__fill5
+X10 VDDV VSS VDDV VSS gf180mcu_fd_io__fill1
+X11 VDDV VSS VDDV VSS gf180mcu_fd_io__fill1
+X12 VDDV VSS VDDV VSS gf180mcu_fd_io__fill1
+X13 VDDV VSS VDDV VSS gf180mcu_fd_io__fill1
+X14 VSS VSS fill10_noVDD
+X15 VDDA VSS VDDA VSS gf180mcu_fd_io__fill10
+X16 VDDA VSS VDDA gf180mcu_fd_io__dvss
+X17 VDDA VSS VDDA VSS gf180mcu_fd_io__fill10
+X18 VDDA VSS VDDA VSS gf180mcu_fd_io__fill10
+X19 VDDA VSS VDDA VSS gf180mcu_fd_io__fill5
+X20 VDDA VSS VDDA VSS gf180mcu_fd_io__fill1
+X21 VDDA VSS VDDA VSS gf180mcu_fd_io__fill1
+X22 VDDA VSS VDDA VSS gf180mcu_fd_io__fill1
+X23 VDDA VSS VDDA VSS gf180mcu_fd_io__fill1
+X24 VDDA VSS VSS gf180mcu_fd_io__dvdd
+X25 VDDA VSS VDDA VSS gf180mcu_fd_io__fill10
+X26 VDDA VSS VDDA VSS gf180mcu_fd_io__fill10
+X27 VDDA VSS VDDA VSS gf180mcu_fd_io__fill5
+X28 VDDA VSS VDDA VSS gf180mcu_fd_io__fill1
+X29 VDDA VSS VDDA VSS gf180mcu_fd_io__fill1
+X30 VDDA VSS VDDA VSS gf180mcu_fd_io__fill1
+X31 VDDA VSS VDDA VSS gf180mcu_fd_io__fill1
+X32 VDDA VSS VDDA gf180mcu_fd_io__dvss
+X33 VDDA VSS VDDA VSS gf180mcu_fd_io__fill10
+X34 VDDA VSS VDDA VSS gf180mcu_fd_io__fill10
+X35 VDDA VSS VDDA VSS gf180mcu_fd_io__fill5
+X36 VDDA VSS VDDA VSS gf180mcu_fd_io__fill1
+X37 VDDA VSS VDDA VSS gf180mcu_fd_io__fill1
+X38 VDDA VSS VDDA VSS gf180mcu_fd_io__fill1
+X39 VDDA VSS VDDA VSS gf180mcu_fd_io__fill1
+X40 RF VDDA VSS VDDA VSS gf180mcu_fd_io__asig_5p0
+X41 VDDA VSS VDDA VSS gf180mcu_fd_io__fill10
+X42 VDDA VSS VDDA VSS gf180mcu_fd_io__fill10
+X43 VDDA VSS VDDA VSS gf180mcu_fd_io__fill5
+X44 VDDA VSS VDDA VSS gf180mcu_fd_io__fill1
+X45 VDDA VSS VDDA VSS gf180mcu_fd_io__fill1
+X46 VDDA VSS VDDA VSS gf180mcu_fd_io__fill1
+X47 VDDA VSS VDDA VSS gf180mcu_fd_io__fill1
+X48 VDDA VSS VDDA gf180mcu_fd_io__dvss
+.ENDS
+
+.SUBCKT gf180mcu_gnss_io__afe_aux REFIN AFCOUT VDDA VDDV VSS
+X0 REFIN VDDV VSS VDDV VSS gf180mcu_fd_io__asig_5p0
+X1 VDDV VSS VDDV VSS gf180mcu_fd_io__fill5
+X2 VDDV VSS VDDV VSS gf180mcu_fd_io__fill1
+X3 VDDV VSS VDDV VSS gf180mcu_fd_io__fill1
+X4 VDDV VSS VDDV VSS gf180mcu_fd_io__fill1
+X5 VDDV VSS VDDV VSS gf180mcu_fd_io__fill1
+X6 VSS VSS fill10_noVDD
+X7 VDDA VSS VDDA VSS gf180mcu_fd_io__fill10
+X8 AFCOUT VDDA VSS VDDA VSS gf180mcu_fd_io__asig_5p0
+.ENDS
+
+.SUBCKT gf180mcu_gnss_io__afe_n RF REFIN AFCOUT VDDC VDDA VDDV VSS
+X0 REFIN VDDV VSS VDDV VSS gf180mcu_fd_io__asig_5p0
+X1 VDDV VSS VDDV VSS gf180mcu_fd_io__fill10
+X2 VDDV VSS VDDV VSS gf180mcu_fd_io__fill10
+X3 VDDV VSS VDDV VSS gf180mcu_fd_io__fill10
+X4 VDDV VSS VDDV VSS gf180mcu_fd_io__fill10
+X5 VDDV VSS VDDV VSS gf180mcu_fd_io__fill10
+X6 VDDV VSS VDDV VSS gf180mcu_fd_io__fill10
+X7 VDDV VSS VDDV VSS gf180mcu_fd_io__fill1
+X8 VDDV VSS VDDV VSS gf180mcu_fd_io__fill1
+X9 VDDV VSS VDDV VSS gf180mcu_fd_io__fill1
+X10 AFCOUT VDDV VSS VDDV VSS gf180mcu_fd_io__asig_5p0
+X11 VDDV VSS VDDV VSS gf180mcu_fd_io__fill10
+X12 VDDV VSS VDDV VSS gf180mcu_fd_io__fill10
+X13 VDDV VSS VDDV VSS gf180mcu_fd_io__fill10
+X14 VDDV VSS VDDV VSS gf180mcu_fd_io__fill10
+X15 VDDV VSS VDDV VSS gf180mcu_fd_io__fill10
+X16 VDDV VSS VDDV VSS gf180mcu_fd_io__fill10
+X17 VDDV VSS VDDV VSS gf180mcu_fd_io__fill1
+X18 VDDV VSS VDDV VSS gf180mcu_fd_io__fill1
+X19 VDDV VSS VDDV VSS gf180mcu_fd_io__fill1
+X20 VDDV VSS VSS gf180mcu_fd_io__dvdd
+X21 VDDV VSS VDDV VSS gf180mcu_fd_io__fill10
+X22 VDDV VSS VDDV VSS gf180mcu_fd_io__fill10
+X23 VDDV VSS VDDV VSS gf180mcu_fd_io__fill10
+X24 VDDV VSS VDDV VSS gf180mcu_fd_io__fill10
+X25 VDDV VSS VDDV VSS gf180mcu_fd_io__fill10
+X26 VDDV VSS VDDV VSS gf180mcu_fd_io__fill10
+X27 VDDV VSS VDDV VSS gf180mcu_fd_io__fill1
+X28 VDDV VSS VDDV VSS gf180mcu_fd_io__fill1
+X29 VDDV VSS VDDV VSS gf180mcu_fd_io__fill1
+X30 VDDV VSS VDDV gf180mcu_fd_io__dvss
+X31 VDDV VSS VDDV VSS gf180mcu_fd_io__fill10
+X32 VDDV VSS VDDV VSS gf180mcu_fd_io__fill10
+X33 VDDV VSS VDDV VSS gf180mcu_fd_io__fill5
+X34 VDDV VSS VDDV VSS gf180mcu_fd_io__fill1
+X35 VSS VSS fill10_noVDD
+X36 VDDC VSS VDDC VSS gf180mcu_fd_io__fill10
+X37 VDDC VSS VDDC VSS gf180mcu_fd_io__fill10
+X38 VDDC VSS VDDC VSS gf180mcu_fd_io__fill5
+X39 VDDC VSS VDDC VSS gf180mcu_fd_io__fill1
+X40 VDDC VSS VDDC VSS gf180mcu_fd_io__fill1
+X41 VDDC VSS VSS gf180mcu_fd_io__dvdd
+X42 VDDC VSS VDDC VSS gf180mcu_fd_io__fill10
+X43 VDDC VSS VDDC VSS gf180mcu_fd_io__fill10
+X44 VDDC VSS VDDC VSS gf180mcu_fd_io__fill5
+X45 VDDC VSS VDDC VSS gf180mcu_fd_io__fill1
+X46 VSS VSS fill10_noVDD
+X47 VDDA VSS VDDA VSS gf180mcu_fd_io__fill10
+X48 VDDA VSS VDDA VSS gf180mcu_fd_io__fill10
+X49 VDDA VSS VDDA VSS gf180mcu_fd_io__fill5
+X50 VDDA VSS VDDA VSS gf180mcu_fd_io__fill1
+X51 VDDA VSS VDDA VSS gf180mcu_fd_io__fill1
+X52 VDDA VSS VSS gf180mcu_fd_io__dvdd
+X53 VDDA VSS VDDA VSS gf180mcu_fd_io__fill10
+X54 VDDA VSS VDDA VSS gf180mcu_fd_io__fill10
+X55 VDDA VSS VDDA VSS gf180mcu_fd_io__fill10
+X56 VDDA VSS VDDA VSS gf180mcu_fd_io__fill10
+X57 VDDA VSS VDDA VSS gf180mcu_fd_io__fill10
+X58 VDDA VSS VDDA VSS gf180mcu_fd_io__fill10
+X59 VDDA VSS VDDA VSS gf180mcu_fd_io__fill1
+X60 VDDA VSS VDDA VSS gf180mcu_fd_io__fill1
+X61 VDDA VSS VDDA VSS gf180mcu_fd_io__fill1
+X62 RF VDDA VSS VDDA VSS gf180mcu_fd_io__asig_5p0
+X63 VDDA VSS VDDA VSS gf180mcu_fd_io__fill10
+X64 VDDA VSS VDDA VSS gf180mcu_fd_io__fill10
+X65 VDDA VSS VDDA VSS gf180mcu_fd_io__fill10
+X66 VDDA VSS VDDA VSS gf180mcu_fd_io__fill10
+X67 VDDA VSS VDDA VSS gf180mcu_fd_io__fill10
+X68 VDDA VSS VDDA VSS gf180mcu_fd_io__fill10
+X69 VDDA VSS VDDA VSS gf180mcu_fd_io__fill1
+X70 VDDA VSS VDDA VSS gf180mcu_fd_io__fill1
+X71 VDDA VSS VDDA VSS gf180mcu_fd_io__fill1
+X72 VDDA VSS VDDA gf180mcu_fd_io__dvss
+.ENDS
+
+.SUBCKT gf180mcu_gnss_io__vddx VDDX VSS
+X0 VDDX VSS VSS gf180mcu_fd_io__dvdd
+.ENDS
+
+.SUBCKT pad_noEMC ASIG5V DVSS VSS
+.ENDS
